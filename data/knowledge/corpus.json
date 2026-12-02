@@ -1,0 +1,266 @@
+[
+ {
+  "id": "TF-01",
+  "lang": "en",
+  "collection": "telecom",
+  "title": "Prepaid and postpaid plans",
+  "q": "What is the difference between prepaid and postpaid mobile plans?",
+  "text": "A prepaid plan is paid before use: the customer buys a bundle or credit and service stops or slows when it runs out, which gives spending control and suits visitors and budget-conscious users. A postpaid plan is billed after use on a monthly cycle, usually under a contract, and suits residents who want continuity and higher allowances. Prepaid plans need simple activation and top-up journeys; postpaid plans depend on identity checks and credit assessment."
+ },
+ {
+  "id": "TF-02",
+  "lang": "en",
+  "collection": "telecom",
+  "title": "SIM and eSIM activation",
+  "q": "How does eSIM activation differ from a physical SIM?",
+  "text": "A physical SIM is a removable card that is usually collected at a store or kiosk and inserted into the phone. An eSIM is a programmable chip built into the device: the operator profile is downloaded, typically by scanning a QR code or through an app, so a traveller can activate before arrival. eSIM only works on compatible, unlocked devices, so offering both paths avoids excluding customers with older or mid-range phones."
+ },
+ {
+  "id": "TF-03",
+  "lang": "en",
+  "collection": "telecom",
+  "title": "4G and 5G",
+  "q": "What does 5G add compared with 4G?",
+  "text": "4G (LTE) delivers mobile broadband with IP-based voice and data. 5G adds higher peak capacity, lower latency and new capabilities such as network slicing, which reserves logical network resources for specific services, and edge computing, which processes data closer to users. For crowded events, the practical benefit depends on spectrum, site density and how traffic is managed, not only on the generation label."
+ },
+ {
+  "id": "TF-04",
+  "lang": "en",
+  "collection": "telecom",
+  "title": "Network congestion",
+  "q": "Why does network congestion happen during large events?",
+  "text": "Congestion occurs when many users in the same cells demand capacity at the same time, for example during pilgrimage rituals, stadium events or holidays. Symptoms include slower data, failed calls and delayed activation. Operators mitigate it with temporary sites, additional carriers, traffic prioritisation and offloading to Wi-Fi. From a product perspective, congestion lowers perceived reliability, so offers for peak periods should set honest expectations."
+ },
+ {
+  "id": "TF-05",
+  "lang": "en",
+  "collection": "telecom",
+  "title": "Roaming",
+  "q": "What is international roaming and why do visitors avoid it?",
+  "text": "International roaming lets a customer use their home operator abroad through a partner network. Visitors often avoid it because daily roaming charges can be high and unpredictable. Many instead buy a local SIM or eSIM bundle, rely on Wi-Fi, or combine both. For an operator, visitor bundles compete with roaming and with Wi-Fi-only behaviour."
+ },
+ {
+  "id": "TF-06",
+  "lang": "en",
+  "collection": "telecom",
+  "title": "Shared-data packages",
+  "q": "How do shared data pools work for groups and families?",
+  "text": "A shared-data package gives one pool of data to several lines. It can lower the cost per person and simplify management for families, travel groups and small businesses. The risks are unequal consumption, where heavy users exhaust the pool for everyone, and confusion about who pays. Allocation rules such as equal per-member limits, alerts and top-ups reduce these risks."
+ },
+ {
+  "id": "TF-07",
+  "lang": "en",
+  "collection": "telecom",
+  "title": "Validity periods",
+  "q": "Why do validity periods matter for short stays?",
+  "text": "Validity is how long a bundle remains usable. If validity is shorter than the stay, customers must renew, which adds cost and effort; if it is much longer, they pay for unused time. Matching validity options to typical stay lengths, such as one, two or four weeks, is a simple way to improve plan fit for visitors."
+ },
+ {
+  "id": "TF-08",
+  "lang": "en",
+  "collection": "telecom",
+  "title": "Telecom pricing basics",
+  "q": "What makes telecom pricing feel fair to customers?",
+  "text": "Customers judge price against their budget, the allowance they will actually use and alternatives such as roaming or competitor bundles. Clear total cost, no surprise charges, spending caps and right-sized allowances improve perceived fairness. Operators must also cover variable costs such as data delivery, activation and support, which is why revenue and contribution differ."
+ },
+ {
+  "id": "TF-09",
+  "lang": "en",
+  "collection": "telecom",
+  "title": "Customer support channels",
+  "q": "Which support channels help customers with low digital literacy?",
+  "text": "Digital self-service is efficient for confident users, but customers with low digital literacy, older customers and people activating in an unfamiliar language often need assisted channels such as a hotline or in-person help. Multilingual support and accessible design reduce failed activations and repeat contacts."
+ },
+ {
+  "id": "TF-10",
+  "lang": "en",
+  "collection": "telecom",
+  "title": "Service reliability and coverage",
+  "q": "What is the difference between coverage and reliability?",
+  "text": "Coverage describes where a signal is available. Reliability describes whether service works consistently when it is needed, including under load. A location can have coverage but poor reliability during peaks. Customers who depend on connectivity for coordination or safety weigh reliability heavily."
+ },
+ {
+  "id": "TF-11",
+  "lang": "en",
+  "collection": "telecom",
+  "title": "Voice connectivity",
+  "q": "Do visitors still need voice minutes?",
+  "text": "Many visitors use internet-based calling, but traditional voice minutes still matter for local services, emergencies, group coordination when data is congested, and for customers with basic phones. Bundles usually include a modest voice allowance alongside data."
+ },
+ {
+  "id": "CN-01",
+  "lang": "en",
+  "collection": "customer",
+  "title": "Customer segmentation",
+  "q": "Why segment customers instead of designing for the average customer?",
+  "text": "Averages hide groups with very different budgets, usage, languages and devices. Segmentation groups customers with similar needs so that products, prices and journeys can be matched to them. Segments should be validated with real data; clusters found in synthetic data are only hypotheses."
+ },
+ {
+  "id": "CN-02",
+  "lang": "en",
+  "collection": "customer",
+  "title": "Unmet needs",
+  "q": "What is an unmet customer need?",
+  "text": "An unmet need is a recurring gap between what customers require and what available offers provide, for example a missing group option, a validity period that does not fit, or activation that is unavailable in the customer’s language. Needs are prioritised by how many customers are affected and how severe the gap is."
+ },
+ {
+  "id": "CN-03",
+  "lang": "en",
+  "collection": "customer",
+  "title": "Customer journeys",
+  "q": "What is a customer journey map used for?",
+  "text": "A customer journey map lays out the steps a customer goes through, such as discovering an offer, buying, activating, using, topping up and getting support, and marks where friction occurs. It helps teams fix the moments that cause abandonment rather than only adjusting price."
+ },
+ {
+  "id": "CN-04",
+  "lang": "en",
+  "collection": "customer",
+  "title": "Affordability",
+  "q": "How should affordability be assessed for a telecom offer?",
+  "text": "Affordability compares the effective cost per person, including renewals and shared-group splits, with what the customer is able and willing to spend. A product can look cheap per line yet be unaffordable for low-budget members of a group. Assessing affordability by subgroup prevents averages from hiding harm."
+ },
+ {
+  "id": "CN-05",
+  "lang": "en",
+  "collection": "customer",
+  "title": "Switching behaviour",
+  "q": "What drives customers to switch operators?",
+  "text": "Switching depends on the perceived gain versus the effort and risk of changing: price differences, data needs, service quality, loyalty and switching costs such as number porting or contract terms. New visitors have no incumbent operator, while residents compare new offers against their existing plan."
+ },
+ {
+  "id": "CN-06",
+  "lang": "en",
+  "collection": "customer",
+  "title": "Customer research methods",
+  "q": "Which research methods validate a new telecom product idea?",
+  "text": "Interviews and focus groups explore motivations; surveys estimate prevalence; conjoint studies estimate trade-offs between price and features; usability tests reveal activation friction; controlled pricing experiments and pilots measure real behaviour. Synthetic simulations can prioritise which questions to research, but they cannot replace these methods."
+ },
+ {
+  "id": "CN-07",
+  "lang": "en",
+  "collection": "customer",
+  "title": "Accessibility",
+  "q": "Why is accessibility part of telecom product design?",
+  "text": "Customers with visual, hearing, motor or cognitive needs, and many older customers, can be excluded by small text, complex flows or voice-only support. Accessible activation, clear pricing and assisted support make products usable for more people and reduce support costs."
+ },
+ {
+  "id": "CN-08",
+  "lang": "en",
+  "collection": "customer",
+  "title": "Customer satisfaction and retention",
+  "q": "How are satisfaction and retention related?",
+  "text": "Satisfaction reflects whether the experience met expectations; retention reflects whether the customer stays or returns. Data running out early, failed activation and unclear charges reduce satisfaction. Retention for visitors often means returning on the next trip or recommending the offer to others."
+ },
+ {
+  "id": "SA-01",
+  "lang": "en",
+  "collection": "saudi",
+  "title": "Connectivity needs of pilgrim groups",
+  "q": "What connectivity needs do international pilgrim groups typically have?",
+  "text": "Pilgrim groups often travel together for a fixed stay, coordinate through messaging, come from many countries and languages, and use a mix of new and older phones. These characteristics suggest hypotheses about group sharing, multilingual onboarding, predictable spending and reliability during peak rituals. They must be validated with real research before product decisions."
+ },
+ {
+  "id": "SA-02",
+  "lang": "en",
+  "collection": "saudi",
+  "title": "Seasonal demand in Saudi Arabia",
+  "q": "Why is seasonality important for Saudi telecom products?",
+  "text": "Seasons such as Hajj, Ramadan and major events change demand, congestion and visitor numbers within weeks. Products and capacity plans that work in normal months may fail in peaks, so scenario testing across seasons is essential."
+ },
+ {
+  "id": "GV-01",
+  "lang": "en",
+  "collection": "governance",
+  "title": "Synthetic data limits",
+  "q": "Can synthetic simulation results prove that customers will buy a product?",
+  "text": "No. Synthetic simulations show what would happen under stated assumptions. They are useful for exploring options and prioritising research, but they do not prove real customer behaviour. Decisions to launch need validated evidence from real customers obtained through approved research."
+ },
+ {
+  "id": "GV-02",
+  "lang": "en",
+  "collection": "governance",
+  "title": "Personal data in research",
+  "q": "What principles apply when real customer data is used for research?",
+  "text": "Use only the data needed, for a stated purpose, with consent or another lawful basis, appropriate access controls, retention limits and pseudonymisation where possible. Saudi Arabia’s Personal Data Protection Law and organisational policies apply; legal review is needed before any real data is processed."
+ },
+ {
+  "id": "TF-01-AR",
+  "lang": "ar",
+  "collection": "telecom",
+  "title": "الباقات المسبقة الدفع والآجلة الدفع",
+  "q": "ما الفرق بين الباقات المسبقة الدفع والباقات الآجلة الدفع؟",
+  "text": "الباقة المسبقة الدفع يدفع العميل قيمتها قبل الاستخدام، وتتوقف الخدمة أو تتباطأ عند نفاد الرصيد، مما يمنحه تحكماً في الإنفاق ويناسب الزوار والعملاء الحريصين على الميزانية. أما الباقة الآجلة الدفع فتُحتسب فاتورتها بعد الاستخدام شهرياً وغالباً بعقد، وتناسب المقيمين الذين يحتاجون إلى استمرارية وحصص أكبر."
+ },
+ {
+  "id": "TF-02-AR",
+  "lang": "ar",
+  "collection": "telecom",
+  "title": "الشريحة التقليدية والشريحة الإلكترونية",
+  "q": "كيف يختلف تفعيل الشريحة الإلكترونية (eSIM) عن الشريحة التقليدية؟",
+  "text": "الشريحة التقليدية بطاقة تُستلم عادة من متجر أو منفذ بيع وتُركّب في الجوال. أما الشريحة الإلكترونية فهي مدمجة في الجهاز ويُنزَّل ملف المشغّل إليها غالباً عبر رمز QR أو تطبيق، فيستطيع المسافر التفعيل قبل وصوله. ولا تعمل إلا على الأجهزة المتوافقة، لذا فإن توفير الطريقتين معاً يمنع استبعاد أصحاب الأجهزة الأقدم."
+ },
+ {
+  "id": "TF-04-AR",
+  "lang": "ar",
+  "collection": "telecom",
+  "title": "الازدحام على الشبكة",
+  "q": "لماذا يحدث الازدحام على شبكة الجوال في المواسم والفعاليات الكبرى؟",
+  "text": "يحدث الازدحام عندما يطلب عدد كبير من المستخدمين في الخلايا نفسها سعة الشبكة في الوقت ذاته، كما في المشاعر المقدسة أو الفعاليات الكبرى. وتظهر آثاره في بطء البيانات وتعثّر المكالمات وتأخر التفعيل. ويخفف المشغّلون من ذلك بمواقع مؤقتة وسعات إضافية وإدارة لحركة البيانات وتحويل جزء منها إلى شبكات الواي فاي."
+ },
+ {
+  "id": "TF-06-AR",
+  "lang": "ar",
+  "collection": "telecom",
+  "title": "باقات البيانات المشتركة",
+  "q": "كيف تعمل باقات البيانات المشتركة للمجموعات والعائلات؟",
+  "text": "تمنح الباقة المشتركة رصيداً واحداً من البيانات لعدة خطوط، فتخفض التكلفة على الفرد وتسهّل الإدارة للعائلات ومجموعات السفر والمنشآت الصغيرة. ومن مخاطرها تفاوت الاستهلاك، إذ قد يستنفد المستخدم الكثيف الرصيد على الجميع. وتحدّ قواعد التوزيع العادلة والتنبيهات وإعادة الشحن من هذه المخاطر."
+ },
+ {
+  "id": "TF-07-AR",
+  "lang": "ar",
+  "collection": "telecom",
+  "title": "مدة صلاحية الباقة",
+  "q": "لماذا تهم مدة صلاحية الباقة في الإقامات القصيرة؟",
+  "text": "إذا كانت الصلاحية أقصر من مدة الإقامة اضطر العميل إلى التجديد بتكلفة وجهد إضافيين، وإذا كانت أطول بكثير دفع مقابل وقت لا يستخدمه. ومواءمة خيارات الصلاحية مع مدد الإقامة المعتادة، مثل أسبوع أو أسبوعين أو أربعة أسابيع، تحسّن ملاءمة الباقة للزوار."
+ },
+ {
+  "id": "TF-09-AR",
+  "lang": "ar",
+  "collection": "telecom",
+  "title": "قنوات دعم العملاء",
+  "q": "ما قنوات الدعم المناسبة للعملاء محدودي المهارات الرقمية؟",
+  "text": "الخدمة الذاتية الرقمية فعّالة للمستخدمين المتمكنين، لكن العملاء محدودي المهارات الرقمية وكبار السن ومن يفعّلون الخدمة بلغة غير مألوفة يحتاجون غالباً إلى دعم مباشر عبر الهاتف أو في منافذ الخدمة. ويقلل الدعم متعدد اللغات والتصميم الميسّر من حالات إخفاق التفعيل."
+ },
+ {
+  "id": "CN-02-AR",
+  "lang": "ar",
+  "collection": "customer",
+  "title": "الاحتياجات غير الملباة",
+  "q": "ما المقصود بالاحتياج غير الملبّى لدى العملاء؟",
+  "text": "الاحتياج غير الملبّى فجوة متكررة بين ما يحتاجه العملاء وما توفره العروض الحالية، مثل غياب خيار للمجموعات أو صلاحية لا تناسب مدة الإقامة أو تفعيل غير متاح بلغة العميل. وتُرتَّب الاحتياجات حسب عدد المتأثرين وشدة الفجوة."
+ },
+ {
+  "id": "CN-06-AR",
+  "lang": "ar",
+  "collection": "customer",
+  "title": "أساليب أبحاث العملاء",
+  "q": "ما أساليب البحث التي تتحقق من فكرة منتج اتصالات جديد؟",
+  "text": "تكشف المقابلات ومجموعات النقاش الدوافع، وتقدّر الاستبانات مدى انتشار الاحتياج، وتقيس دراسات المفاضلة الموازنة بين السعر والمزايا، وتكشف اختبارات الاستخدام صعوبات التفعيل، فيما تقيس تجارب التسعير المضبوطة والتجارب الميدانية السلوك الفعلي. أما المحاكاة الاصطناعية فتساعد على ترتيب أولويات البحث ولا تغني عنه."
+ },
+ {
+  "id": "SA-01-AR",
+  "lang": "ar",
+  "collection": "saudi",
+  "title": "احتياجات مجموعات الحجاج من الاتصال",
+  "q": "ما احتياجات الاتصال المتوقعة لدى مجموعات الحجاج الدوليين؟",
+  "text": "تسافر مجموعات الحجاج غالباً معاً لمدة إقامة محددة، وتتواصل عبر تطبيقات المراسلة، وتأتي من دول ولغات متعددة، وتستخدم أجهزة حديثة وأخرى أقدم. وتشير هذه الخصائص إلى فرضيات حول مشاركة البيانات والتفعيل متعدد اللغات والإنفاق المتوقع والموثوقية وقت الذروة، ويجب التحقق منها بأبحاث فعلية قبل أي قرار."
+ },
+ {
+  "id": "GV-01-AR",
+  "lang": "ar",
+  "collection": "governance",
+  "title": "حدود البيانات الاصطناعية",
+  "q": "هل تثبت نتائج المحاكاة الاصطناعية أن العملاء سيشترون المنتج؟",
+  "text": "لا. تبيّن المحاكاة الاصطناعية ما يمكن أن يحدث وفق افتراضات محددة، وهي مفيدة لاستكشاف الخيارات وترتيب أولويات البحث، لكنها لا تثبت السلوك الفعلي للعملاء. ويتطلب قرار الإطلاق أدلة موثّقة من عملاء حقيقيين عبر أبحاث معتمدة."
+ }
+]

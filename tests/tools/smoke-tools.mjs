@@ -1,0 +1,20 @@
+// Exercises every MIRAYA tool against the real engine (node tests/tools/smoke-tools.mjs)
+import { ToolSession, callTool, catalogText, TOOLS } from '../../src/tools/registry.js';
+const S = new ToolSession(); const log=[]; const t0=Date.now(); let fails=0;
+const c=(n,a,expectOk=true)=>{const s=Date.now(); const r=callTool(S,n,a); if(r.ok!==expectOk) fails++; log.push(`${r.ok===expectOk?'PASS':'FAIL'} ${n} ${Date.now()-s}ms ${r.ok?'':r.error.code+' '+r.error.message} ${JSON.stringify(r.result??'').slice(0,150)}`); return r.result;};
+c('generate_society',{preset:'pilgrims',size:1000,seed:2026});
+c('summarize_population',{society_id:'soc_1'}); c('inspect_group',{society_id:'soc_1',group_id:'G-0002'});
+c('discover_needs',{society_id:'soc_1'}); c('rank_opportunities',{society_id:'soc_1',top_k:3}); c('inspect_need',{society_id:'soc_1',need_code:'LANGUAGE_BARRIER'}); c('generate_hypothesis',{society_id:'soc_1',need_code:'GROUP_SHARING_GAP'});
+const g=c('generate_product',{society_id:'soc_1'}); const pid=g.candidates[0].product_id;
+c('validate_product',{product:{kind:'group',price_sar:20,shared_pool_gb:100,max_group_size:8,validity_days:13}}); c('inspect_product',{product_id:pid});
+c('modify_product',{product_id:pid,changes:{price_pct:-10}});
+c('inspect_customer',{society_id:'soc_1',twin_id:'T-00012',product_id:pid});
+c('run_simulation',{society_id:'soc_1',product_id:pid}); c('compare_offers',{society_id:'soc_1',product_ids:[pid,g.candidates[1].product_id]});
+c('run_counterfactual',{society_id:'soc_1',product_id:pid,changes:{price_pct:-10}}); c('compare_scenarios',{society_id:'soc_1',product_id:pid,scenarios:['normal','hajj','peak_congestion']});
+c('run_stress_test',{society_id:'soc_1',product_id:pid}); c('challenge_product',{society_id:'soc_1',product_id:pid,challenger:'consumer_protection'}); c('inspect_failure',{society_id:'soc_1',product_id:pid,failure_mode:'AFFORDABILITY_HARM'}); c('evaluate_robustness',{society_id:'soc_1',product_id:pid});
+const o=c('optimize_product',{society_id:'soc_1',product_id:pid}); c('get_pareto_frontier',{optimization_id:o.optimization_id,top_k:3}); c('inspect_evolution_history',{optimization_id:o.optimization_id});
+c('evaluate_evidence',{society_id:'soc_1',product_id:pid}); c('inspect_assumptions',{society_id:'soc_1'}); c('assess_uncertainty',{society_id:'soc_1',product_id:pid}); c('recommend_validation',{society_id:'soc_1',product_id:pid});
+const e=c('run_experiment',{preset:'tourists',size:300,seed:5}); c('retrieve_experiment',{experiment_id:e.experiment_id}); c('summarize_experiment',{experiment_id:e.experiment_id}); c('replay_experiment',{experiment_id:e.experiment_id}); c('export_experiment',{experiment_id:e.experiment_id,format:'markdown'});
+c('hack_system',{},false); c('run_simulation',{society_id:'soc_1',product_id:pid,rm:'-rf'},false); c('generate_society',{preset:'mars'},false); c('run_counterfactual',{society_id:'soc_1',product_id:pid,changes:{price_pct:-900}},false);
+console.log(log.join('\n')); console.log(`total ${Date.now()-t0} ms; tools ${TOOLS.length}; failures ${fails}`); console.log(catalogText());
+process.exit(fails?1:0);

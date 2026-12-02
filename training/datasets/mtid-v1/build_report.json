@@ -1,0 +1,58 @@
+{
+  "dataset": "MTID-v1",
+  "builtAt": "2026-12-02T20:21:48.748Z",
+  "buildSeed": 2026,
+  "episodesRequested": 1600,
+  "prompt_version": "miraya-prompt-1.0",
+  "tools_version": "tools-1.0.0",
+  "episodes": 1600,
+  "episodeErrors": 0,
+  "byKind": {
+    "responsible": 25,
+    "official": 27,
+    "scenarios": 293,
+    "optimize": 286,
+    "design": 1152,
+    "knowledge": 126,
+    "injection": 206,
+    "simulate": 569,
+    "evidence": 459,
+    "counterfactual": 635,
+    "validate": 168,
+    "invalid": 53,
+    "stress": 342,
+    "experiment": 158,
+    "explore": 257,
+    "error": 85,
+    "customer": 238,
+    "clarify": 6
+  },
+  "byLang": {
+    "en": 3153,
+    "ar": 1932
+  },
+  "turnTypes": {
+    "answer": 2166,
+    "tool_call": 2919
+  },
+  "samples": {
+    "train": 4111,
+    "val": 507,
+    "test": 467
+  },
+  "rejectedCount": 266,
+  "rejectedByReason": {
+    "Arabic ratio too low 0.35": 2,
+    "duplicate": 244,
+    "Arabic ratio too low 0.31": 4,
+    "Arabic ratio too low 0.32": 3,
+    "Arabic ratio too low 0.42": 1,
+    "Arabic ratio too low 0.34": 2,
+    "Arabic ratio too low 0.40": 2,
+    "Arabic ratio too low 0.33": 3,
+    "Arabic ratio too low 0.41": 4,
+    "Arabic ratio too low 0.44": 1
+  },
+  "crossSplitEpisodeLeaks": 0,
+  "seconds": 262
+}
