@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MIRAYA — performance measurements</title>
+<link rel="stylesheet" href="../../assets/css/miraya.css"></head>
+<body style="padding:24px;max-width:1200px;margin:0 auto">
+<h1>MIRAYA performance measurements</h1>
+<p class="muted">Measured live on this machine. Population generation and one market simulation run on the main thread; the full eight-agent pipeline runs in the same Web Worker the lab uses, while the main thread records its longest frame gap (responsiveness).</p>
+<p id="summary" class="card" role="status">Measuring…</p>
+<div id="out"></div>
+<script type="module" src="./perf.js"></script>
+</body></html>

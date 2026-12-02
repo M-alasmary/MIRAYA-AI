@@ -1,0 +1,20 @@
+# Environments & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+.next/
+# Large / generated model artefacts
+models/**/checkpoints/
+models/**/base/
+models/**/*.gguf
+models/**/merged/
+training/checkpoints/
+training/runs/
+*.safetensors.tmp
+# Local databases & logs
+*.db
+*.sqlite
+training/logs/*.tmp
+.env

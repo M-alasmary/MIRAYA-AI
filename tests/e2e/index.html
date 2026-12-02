@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MIRAYA — browser end-to-end tests</title>
+<link rel="stylesheet" href="../../assets/css/miraya.css"></head>
+<body style="padding:24px">
+<h1>MIRAYA browser end-to-end tests</h1>
+<p class="muted">Drives the real homepage and Decision Lab (same origin) through the judge journey. The lab runs in the frame below. <a href="../">Unit &amp; integration tests</a></p>
+<p id="summary" class="card" role="status">Running…</p>
+<div id="out"></div>
+<iframe id="frame" title="System under test" style="width:1280px;max-width:100%;height:760px;border:1px solid #26324a;border-radius:8px;margin-top:16px;background:#080F1E"></iframe>
+<script type="module" src="./e2e.js"></script>
+</body></html>

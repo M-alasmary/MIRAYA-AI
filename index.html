@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MIRAYA AI | مرايا — Autonomous Customer Societies & Self-Evolving Telecom Innovation</title>
+<meta name="description" content="MIRAYA is an autonomous telecom innovation laboratory: synthetic customer societies, needs discovery, product generation, market simulation, adversarial testing, evolutionary optimisation and evidence-aware decisions.">
+<link rel="icon" href="assets/brand/favicon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/brand/favicon/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/brand/favicon/favicon-180.png">
+<link rel="stylesheet" href="assets/css/miraya.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="logo" href="./" aria-label="MIRAYA AI home"><img src="assets/brand/logo/miraya-horizontal-on-dark.svg" alt="MIRAYA AI | مرايا" width="187" height="30"></a>
+    <button class="btn btn-ghost btn-sm nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <a href="#home" aria-current="page">Home</a>
+      <a href="#intelligence">Intelligence</a>
+      <a href="#how">How It Works</a>
+      <a href="#use-cases">Use Cases</a>
+      <a href="#responsible">Responsible AI</a>
+      <a class="btn btn-primary btn-sm" href="lab/">Decision Lab</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="home">
+    <div class="wrap inner">
+      <div>
+        <div class="brandline"><span>MIRAYA AI</span><span aria-hidden="true">|</span><span class="ar" lang="ar" dir="rtl">مرايا</span></div>
+        <h1>Autonomous Customer Societies &amp; Self-Evolving Telecom Innovation</h1>
+        <p class="slogan">Discover the Unspoken. Engineer the Future.</p>
+        <p class="slogan-ar" lang="ar" dir="rtl">اكتشف ما لم يُقَل، وابتكر ما لم يوجد بعد.</p>
+        <p class="desc">MIRAYA builds seeded societies of synthetic customer digital twins, lets them make transparent, mathematically modeled decisions about telecom offers, and uses what it observes to discover potential unmet needs, design new products, test them against alternative futures and adversaries, evolve better configurations — and then tells you exactly which hypotheses still need real customer research.</p>
+        <div class="cta">
+          <a class="btn btn-primary btn-lg" href="lab/">Launch the Decision Lab</a>
+          <a class="btn btn-lg" href="#intelligence">Explore the Intelligence Architecture</a>
+        </div>
+        <p class="tiny faint" style="margin-top:18px">Telethon 2026 · Customer Needs Analysis · Research prototype using synthetic data only</p>
+      </div>
+      <aside class="hero-panel" aria-label="The MIRAYA lifecycle">
+        <h3>ONE INTEGRATED LIFECYCLE</h3>
+        <ol class="loop">
+          <li><b>DISCOVER</b> Unmet needs from twin–offer mismatches</li>
+          <li><b>DESIGN</b> Typed products from a product grammar</li>
+          <li><b>SIMULATE</b> Discrete-choice markets, many scenarios</li>
+          <li><b>CHALLENGE</b> Ten adversarial challengers</li>
+          <li><b>OPTIMIZE</b> Constrained NSGA-II Pareto search</li>
+          <li><b>VALIDATE</b> Evidence, variability, sensitivity</li>
+          <li><b>RECOMMEND</b> Trade-offs and research priorities</li>
+          <li><b>LEARN</b> Versioned, approved model updates</li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+
+  <section class="light" id="problem">
+    <div class="wrap">
+      <span class="eyebrow">The problem</span>
+      <h2 class="title">Historical data cannot describe needs that have not appeared yet.</h2>
+      <p class="lead">Telecom teams rely on transactions, CRM records, surveys and usage statistics. These are valuable — but they look backwards, and they average away the customers who are hardest to see.</p>
+      <div class="problem-list">
+        <div class="card"><h3>No history to learn from</h3><p>New subscribers and visitors arrive with no usage record at all.</p></div>
+        <div class="card"><h3>Seasons rewrite needs</h3><p>Hajj, Ramadan and travel peaks change demand, congestion and budgets within weeks.</p></div>
+        <div class="card"><h3>Emerging needs are invisible</h3><p>Aggregate statistics can hide group behaviour, language barriers and affordability gaps.</p></div>
+        <div class="card"><h3>Needs are hard to articulate</h3><p>Customers often cannot say what connectivity they will need before they need it.</p></div>
+        <div class="card"><h3>Pilots are expensive</h3><p>Teams need a safe way to explore alternatives before committing to real-world experiments.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <span class="eyebrow">How it works</span>
+      <h2 class="title">A computational laboratory for telecom products.</h2>
+      <div class="split">
+        <div>
+          <p class="lead">Each experiment creates a configurable synthetic market. Every digital twin has a budget, data demand, device, language, digital literacy, group membership and behavioural tendencies. Twins compare offers with an interpretable utility model, so every acceptance or rejection can be traced to price, data, validity, language, activation, reliability or group convenience.</p>
+          <ul class="ticks">
+            <li>Same seed, same inputs, same model version → same core results, verified by hash on replay.</li>
+            <li>Common random numbers make baseline, candidate and counterfactual comparisons fair.</li>
+            <li>Groups decide collectively, with shared data pools and unequal consumption.</li>
+            <li>No external AI service, API key or real customer data is needed.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>What a twin's decision looks like</h3>
+          <p class="small muted">U<sub>ij</sub> = affordability + data sufficiency + validity + language + accessibility + activation + reliability + group convenience + predictability + switching</p>
+          <p class="small muted">P(i chooses j) = exp(U<sub>ij</sub>) / Σ<sub>k</sub> exp(U<sub>ik</sub>), including “keep fallback / existing plan” and “delay” alternatives.</p>
+          <p class="small" style="margin:0">Reason codes such as <span class="mono">PRICE_ABOVE_BUDGET</span>, <span class="mono">LANGUAGE_SUPPORT_MISMATCH</span> or <span class="mono">SHARED_POOL_INSUFFICIENT</span> are derived from these components — never written afterwards by a language model.</p>
+        </div>
+      </div>
+      <div class="lifecycle" aria-label="Lifecycle">
+        <div class="step"><b>Discover</b><span>RADAR</span></div><div class="step"><b>Design</b><span>GENESIS</span></div>
+        <div class="step"><b>Simulate</b><span>MULTIVERSE</span></div><div class="step"><b>Challenge</b><span>ARENA</span></div>
+        <div class="step"><b>Optimize</b><span>EVOLUTION</span></div><div class="step"><b>Validate</b><span>TRUTH</span></div>
+        <div class="step"><b>Recommend</b><span>BOARDROOM</span></div><div class="step"><b>Learn</b><span>Memory &amp; registry</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="intelligence" style="padding-top:24px">
+    <div class="wrap">
+      <span class="eyebrow">Intelligence architecture</span>
+      <h2 class="title">Eight cooperating agents. One MIRAYA Core.</h2>
+      <p class="lead">Each agent has a typed contract, a version, tests and real computational logic. The orchestrator validates every hand-off and records an execution timeline of actual work.</p>
+      <div class="agents">
+        <div class="agent-card"><div class="no">AGENT 01</div><h3>WORLD</h3><div class="role">Customer societies</div><p>Generates seeded synthetic twins in groups from preset distributions, with explainable k-means segmentation.</p></div>
+        <div class="agent-card"><div class="no">AGENT 02</div><h3>RADAR</h3><div class="role">Needs discovery</div><p>Gap analysis against the catalog: frequency, severity, bootstrap intervals, contributing variables and hypotheses.</p></div>
+        <div class="agent-card"><div class="no">AGENT 03</div><h3>GENESIS</h3><div class="role">Product innovation</div><p>Turns needs into typed products through a product grammar, 13 explicit constraints and simulation-scored price search.</p></div>
+        <div class="agent-card"><div class="no">AGENT 04</div><h3>MULTIVERSE</h3><div class="role">Market simulation</div><p>Discrete-choice simulation across twelve configurable scenarios, plus counterfactuals on identical random draws.</p></div>
+        <div class="agent-card"><div class="no">AGENT 05</div><h3>ARENA</h3><div class="role">Adversarial testing</div><p>Ten challengers — from price-sensitive customers to a consumer-protection reviewer — with thresholds and mitigations.</p></div>
+        <div class="agent-card"><div class="no">AGENT 06</div><h3>EVOLUTION</h3><div class="role">Product optimisation</div><p>Constrained NSGA-II over a product genome with five objectives, benchmarked against random search.</p></div>
+        <div class="agent-card"><div class="no">AGENT 07</div><h3>TRUTH</h3><div class="role">Evidence &amp; governance</div><p>Cohort variability, sensitivity, coverage and disparity — and a non-overridable customer-validation hold.</p></div>
+        <div class="agent-card"><div class="no">AGENT 08</div><h3>BOARDROOM</h3><div class="role">Decision intelligence</div><p>Executive and technical views across customer, business, operational and responsible-AI dimensions.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="light" id="use-cases">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Flagship use case</span>
+        <h2 class="title">Pilgrim Connect — Adaptive Group Connectivity</h2>
+        <p class="lead">An illustrative short-duration group product hypothesis for international Hajj and Umrah pilgrims, who may travel in groups with different languages, devices, budgets and levels of digital literacy.</p>
+        <ul class="ticks">
+          <li><b>Short-duration group connectivity</b> sized to modeled stay lengths.</li>
+          <li><b>Shared data pools</b> with free or equal allocation and modeled exhaustion.</li>
+          <li><b>Predictable spending</b> through optional spending caps.</li>
+          <li><b>Multilingual activation</b> and accessibility support where needs are discovered.</li>
+          <li><b>Group-level decision modeling</b> — the group chooses together, members still differ.</li>
+        </ul>
+        <p class="small muted" style="margin-top:20px">Pilgrim Connect is a research hypothesis generated in a synthetic laboratory. It is not a product offered by any telecom operator, and its prices are illustrative.</p>
+      </div>
+      <div>
+        <div class="card">
+          <h3>More customer societies</h3>
+          <p class="small muted">Each preset uses genuinely different assumptions — not renamed copies.</p>
+          <table>
+            <thead><tr><th>Society</th><th>What changes</th></tr></thead>
+            <tbody>
+              <tr><td>International tourists</td><td>Shorter trips, smaller parties, high eSIM readiness</td></tr>
+              <tr><td>University students</td><td>Tight budgets, heavy video, existing plan to beat</td></tr>
+              <tr><td>Mobile gamers</td><td>High data, strong reliability preference</td></tr>
+              <tr><td>Families</td><td>Shared budgets, unequal usage, spending control</td></tr>
+              <tr><td>Small businesses</td><td>Teams, predictable costs, multilingual staff</td></tr>
+            </tbody>
+          </table>
+          <p class="cta" style="margin-top:18px"><a class="btn btn-primary" href="lab/?preset=pilgrims">Run the pilgrim experiment</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="responsible">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Responsible AI</span>
+        <h2 class="title">A simulated observation is not a validated fact.</h2>
+        <p class="lead">MIRAYA is a hypothesis-discovery and decision-experimentation platform. It does not replace real customers, validated market research or controlled commercial experiments.</p>
+        <ul class="ticks">
+          <li><b>Synthetic data only.</b> Every twin is labeled synthetic; no subscriber records are used.</li>
+          <li><b>Illustrative assumptions.</b> Coefficients, prices and costs are declared and inspectable.</li>
+          <li><b>Reproducibility.</b> Seeds, model versions and hashes make every run replayable.</li>
+          <li><b>Uncertainty.</b> Cohort variability is separated from sensitivity to assumptions.</li>
+          <li><b>Evidence limits.</b> Synthetic-only results trigger <b>HOLD FOR CUSTOMER VALIDATION</b>.</li>
+          <li><b>Real validation.</b> TRUTH ranks the research that would most improve the decision.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="hold"><div><strong>HOLD FOR CUSTOMER VALIDATION</strong><p>Shown whenever evidence is entirely synthetic — even when simulated results look excellent. Neither executive preference nor the optimiser can override it.</p></div></div>
+        <hr>
+        <p class="small muted">Design principles draw on the NIST AI Risk Management Framework, ISO/IEC 42001, ISO/IEC 23894 and the Saudi Personal Data Protection Law. MIRAYA claims no certification, regulatory approval or verified legal compliance.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="light" id="team" style="padding:64px 0">
+    <div class="wrap">
+      <span class="eyebrow">Competition identity</span>
+      <div class="identity">
+        <div class="card"><h3>Telethon 2026</h3><p class="small muted" style="margin:0">Competition entry</p></div>
+        <div class="card"><h3>Customer Needs Analysis</h3><p class="small muted" style="margin:0">Track</p></div>
+        <div class="card"><h3>Mohammed Alasmary</h3><p class="small muted" style="margin:0">Team lead</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img src="assets/brand/logo/miraya-horizontal-on-dark.svg" alt="MIRAYA AI | مرايا" height="26" style="height:26px;margin-bottom:12px">
+        <p>Autonomous Customer Societies &amp; Self-Evolving Telecom Innovation.<br>Initial market: Kingdom of Saudi Arabia.</p>
+      </div>
+      <div><b style="color:var(--text)">Explore</b><a href="#intelligence">Intelligence</a><a href="#how">How It Works</a><a href="#use-cases">Use Cases</a><a href="#responsible">Responsible AI</a></div>
+      <div><b style="color:var(--text)">Laboratory</b><a href="lab/">Decision Lab</a><a href="lab/#history">Experiment History</a><a href="lab/#inspector">Model Inspector</a><a href="tests/">Automated tests</a></div>
+    </div>
+    <p class="disclaimer">Research prototype. All customers, groups, offers, prices, costs and outcomes in MIRAYA are synthetic or illustrative. Results are hypotheses for further research, not validated customer behaviour, market forecasts or commercial advice. No operator partnership, award or deployment is implied.</p>
+  </div>
+</footer>
+<script src="assets/js/site.js" type="module"></script>
+</body>
+</html>

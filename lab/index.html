@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MIRAYA Decision Lab | مرايا</title>
+<link rel="icon" href="../assets/brand/favicon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/brand/favicon/favicon.ico" sizes="any">
+<link rel="stylesheet" href="../assets/css/miraya.css">
+<link rel="stylesheet" href="../assets/css/lab.css">
+</head>
+<body class="lab exec">
+<a class="skip" href="#view">Skip to content</a>
+<header class="lab-top">
+  <button class="btn btn-sm btn-ghost nav-toggle-lab" id="nav-toggle" aria-expanded="false" aria-controls="lab-nav">Menu</button>
+  <a class="logo" href="../" aria-label="MIRAYA AI home"><img src="../assets/brand/logo/miraya-horizontal-on-dark.svg" alt="MIRAYA AI | مرايا" height="24"></a>
+  <span class="crumb">DECISION LAB</span>
+  <span class="synthetic-badge hide-sm">Synthetic data only</span>
+  <span class="spacer"></span>
+  <span class="status" id="status" role="status" aria-live="polite">Ready.</span>
+  <div class="mode-switch hide-sm" role="group" aria-label="Interface mode">
+    <button data-action="mode:exec" aria-pressed="true">Executive</button>
+    <button data-action="mode:tech" aria-pressed="false">Technical</button>
+  </div>
+  <button class="btn btn-primary btn-sm" data-action="run" id="top-run">Run Simulation</button>
+</header>
+<div class="lab-shell">
+  <nav class="lab-nav" id="lab-nav" aria-label="Decision lab sections"></nav>
+  <main class="lab-main" id="view" tabindex="-1"><noscript><p>The Decision Lab needs JavaScript (ES modules and Web Workers).</p></noscript></main>
+</div>
+<aside class="inspector" id="inspector" hidden aria-label="Customer digital twin inspector" tabindex="-1"></aside>
+<div class="present" id="present" hidden role="dialog" aria-label="Presentation mode" aria-live="polite"></div>
+<script type="module" src="../src/ui/lab.js"></script>
+</body>
+</html>
