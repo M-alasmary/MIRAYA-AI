@@ -1,1 +1,10 @@
-{"phase":"smoke_startup","run":"smoke-v1","baseline":{"correct":101,"items":221},"verified_trained_adapter":null}
+{
+  "main_steps": 0,
+  "smoke_steps": 10,
+  "pilot_run": "pilot-v1",
+  "smoke_adapter": "C:\\Users\\User\\.miraya\\runs\\smoke-v1\\adapter",
+  "phase": "pilot",
+  "smoke_sha256": "D9F91A7697F8A5AC356B492300B0BEEB4442D4BB4A1904FA8F6572B2214C04DA",
+  "baseline_items": 221,
+  "baseline_correct": 101
+}

@@ -14,3 +14,9 @@ Complete numeric, evidence, seed, near-duplicate and bilingual review. Smoke con
 & $py -m training.miraya_llm.train --run-name smoke-v1 --max-len 1024 --max-steps 10 --limit 512 --val-limit 32 --save-steps 5 --eval-steps 10
 ```
 For an interrupted run with a valid saved checkpoint, append --resume to the same command. Verify gradient and parameter updates. Pilot and main training require full-context coverage. Integration and platform verification follow model evaluation.
+
+Pilot resume, only when the worker has stopped and a checkpoint exists:
+```powershell
+& $py -m training.miraya_llm.train --run-name pilot-v1 --max-len 2464 --limit 160 --val-limit 64 --save-steps 5 --eval-steps 10 --epochs 1 --resume
+& $py -m training.miraya_llm.validate_adapter --adapter "$env:USERPROFILE\.miraya\runs\pilot-v1\adapter"
+```
