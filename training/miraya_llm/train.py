@@ -45,6 +45,8 @@ def parse_args():
     a = p.parse_args()
     if not (8 <= a.rank <= 128 and a.alpha > 0 and 0 <= a.dropout < 0.5 and 0 < a.lr < 1e-2 and 256 <= a.max_len <= 8192 and a.grad_accum >= 1):
         p.error("hyper-parameter out of the supported range")
+    if a.run_name in ("", ".", ".."):
+        p.error("run name must identify a child of the runs directory")
     if not all(ch.isalnum() or ch in "-_." for ch in a.run_name):
         p.error("--run-name may contain only letters, digits, - _ .")
     return a
@@ -68,6 +70,9 @@ def main():
     run_dir = RUNS_DIR / a.run_name
     if run_dir.exists() and not a.resume and any(run_dir.iterdir()):
         sys.exit(f"Run directory {run_dir} already exists. Use --resume or a new --run-name (successful runs are never overwritten).")
+    last = get_last_checkpoint(str(run_dir / "checkpoints")) if a.resume and (run_dir / "checkpoints").is_dir() else None
+    if a.resume and not last:
+        sys.exit("No resumable checkpoint found for this run")
     run_dir.mkdir(parents=True, exist_ok=True)
     (run_dir / "STOP").unlink(missing_ok=True)
     random.seed(a.seed)
@@ -132,7 +137,12 @@ def main():
             ids = [b["input_ids"] + [pad] * (L - len(b["input_ids"])) for b in batch]
             lab = [b["labels"] + [-100] * (L - len(b["labels"])) for b in batch]
             att = [[1] * len(b["input_ids"]) + [0] * (L - len(b["input_ids"])) for b in batch]
-            return {"input_ids": torch.tensor(ids), "labels": torch.tensor(lab), "attention_mask": torch.tensor(att)}
+            batch_inputs = {"input_ids": torch.tensor(ids), "labels": torch.tensor(lab), "attention_mask": torch.tensor(att)}
+            # Only project positions that predict supervised tokens into the large Qwen vocabulary.
+            positions = (batch_inputs["labels"][:, 1:] != -100).any(dim=0).nonzero().flatten()
+            batch_inputs["logits_to_keep"] = positions
+            batch_inputs["shift_labels"] = batch_inputs["labels"][:, positions + 1].contiguous()
+            return batch_inputs
 
     metrics_path = run_dir / "metrics.jsonl"
 
@@ -183,7 +193,7 @@ def main():
 
     torch.cuda.reset_peak_memory_stats()
     t0 = time.time()
-    last = get_last_checkpoint(str(run_dir / "checkpoints")) if a.resume and (run_dir / "checkpoints").exists() else None
+
     result = trainer.train(resume_from_checkpoint=last)
     dur = time.time() - t0
     probe_delta = (probe.detach().float().cpu() - probe_initial).abs().max().item()
