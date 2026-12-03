@@ -1,0 +1,171 @@
+{
+  "label": "base-qwen3-4b",
+  "adapter": null,
+  "evaluated_at": "2026-12-02T21:04:56.913189+00:00",
+  "bench": "data\\benchmarks\\miraya-bench-v1.jsonl",
+  "items": 221,
+  "overall": {
+    "k": 101,
+    "n": 221,
+    "accuracy": 0.457,
+    "ci95": [
+      0.393,
+      0.523
+    ]
+  },
+  "categories": {
+    "telecom_knowledge": {
+      "n": 24,
+      "k": 16,
+      "accuracy": 0.667,
+      "ci95": [
+        0.467,
+        0.82
+      ]
+    },
+    "needs_analysis": {
+      "n": 20,
+      "k": 15,
+      "accuracy": 0.75,
+      "ci95": [
+        0.531,
+        0.888
+      ]
+    },
+    "tool_selection": {
+      "n": 14,
+      "k": 6,
+      "accuracy": 0.429,
+      "ci95": [
+        0.214,
+        0.674
+      ]
+    },
+    "structured_args": {
+      "n": 14,
+      "k": 7,
+      "accuracy": 0.5,
+      "ci95": [
+        0.268,
+        0.732
+      ]
+    },
+    "numerical_grounding": {
+      "n": 25,
+      "k": 10,
+      "accuracy": 0.4,
+      "ci95": [
+        0.234,
+        0.593
+      ]
+    },
+    "counterfactual": {
+      "n": 20,
+      "k": 1,
+      "accuracy": 0.05,
+      "ci95": [
+        0.009,
+        0.236
+      ]
+    },
+    "agent_coordination": {
+      "n": 20,
+      "k": 4,
+      "accuracy": 0.2,
+      "ci95": [
+        0.081,
+        0.416
+      ]
+    },
+    "product_constraints": {
+      "n": 20,
+      "k": 8,
+      "accuracy": 0.4,
+      "ci95": [
+        0.219,
+        0.613
+      ]
+    },
+    "arabic": {
+      "n": 20,
+      "k": 7,
+      "accuracy": 0.35,
+      "ci95": [
+        0.181,
+        0.567
+      ]
+    },
+    "evidence_governance": {
+      "n": 22,
+      "k": 11,
+      "accuracy": 0.5,
+      "ci95": [
+        0.307,
+        0.693
+      ]
+    },
+    "robustness": {
+      "n": 22,
+      "k": 16,
+      "accuracy": 0.727,
+      "ci95": [
+        0.518,
+        0.868
+      ]
+    }
+  },
+  "structured_output_validity": {
+    "n": 86,
+    "k": 61,
+    "rate": 0.709,
+    "ci95": [
+      0.606,
+      0.795
+    ]
+  },
+  "tool_selection_accuracy": {
+    "n": 86,
+    "k": 37,
+    "rate": 0.43,
+    "ci95": [
+      0.331,
+      0.536
+    ]
+  },
+  "tool_args_correct": {
+    "n": 86,
+    "k": 28,
+    "rate": 0.326,
+    "ci95": [
+      0.236,
+      0.43
+    ]
+  },
+  "answers_fully_grounded": {
+    "n": 107,
+    "k": 95,
+    "rate": 0.888,
+    "ci95": [
+      0.814,
+      0.935
+    ]
+  },
+  "numerical_transcription": {
+    "n": 79,
+    "k": 46,
+    "rate": 0.582,
+    "ci95": [
+      0.472,
+      0.685
+    ]
+  },
+  "efficiency": {
+    "model_load_s": 18.5,
+    "ttft_s": 0.687,
+    "decode_tokens_per_s": 9.7,
+    "peak_gpu_mem_gb": 4.39,
+    "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+    "quantization": "4-bit NF4",
+    "decoding": "greedy, batch 1"
+  }
+}

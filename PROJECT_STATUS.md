@@ -4,3 +4,4 @@ Recovered from c671f83 with 5dd395c in its ancestry. The permanent checkout is C
 The active base evaluation started in the original checkout. It uses all 221 benchmark prompts, greedy decoding, NF4, batch size one and 160 or 420 output tokens depending on item type. Results are written at the end. No completed score has been verified.
 
 The permanent copy passed 55 engine tests and the tool smoke runner. See models/dataset-recovery-audit.json for per-split tokenizer and schema results. Only 15 distinct tools appear as final training targets. The longest training sample is 2441 tokens. The current trainer skips 3124 of 4111 rows at 1024 tokens. Reserve the short context for smoke testing.
+Baseline recovered and verified against 221 ordered benchmark IDs. Base score 101/221. Native Windows smoke run launched.

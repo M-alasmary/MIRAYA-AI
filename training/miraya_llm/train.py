@@ -108,6 +108,8 @@ def main():
     target = ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
     lcfg = LoraConfig(r=a.rank, lora_alpha=a.alpha, lora_dropout=a.dropout, target_modules=target, bias="none", task_type="CAUSAL_LM")
     model = get_peft_model(model, lcfg)
+    probe_name, probe = next((n, p) for n, p in model.named_parameters() if "lora_B." in n and p.requires_grad)
+    probe_initial = probe.detach().float().cpu().clone()
     trainable = sum(p.numel() for p in model.parameters() if p.requires_grad)
     total = sum(p.numel() for p in model.parameters())
 
@@ -149,10 +151,10 @@ def main():
                 control.should_training_stop = True
 
     targs = TrainingArguments(output_dir=str(run_dir / "checkpoints"), per_device_train_batch_size=1, per_device_eval_batch_size=1, gradient_accumulation_steps=a.grad_accum,
-                              num_train_epochs=a.epochs, max_steps=a.max_steps, learning_rate=a.lr, lr_scheduler_type="cosine", warmup_ratio=0.05, weight_decay=0.0,
+                              num_train_epochs=a.epochs, max_steps=a.max_steps, learning_rate=a.lr, lr_scheduler_type="cosine", warmup_steps=0.05, weight_decay=0.0,
                               bf16=True, logging_steps=5, eval_strategy="steps", eval_steps=a.eval_steps, save_strategy="steps", save_steps=a.save_steps, save_total_limit=4,
-                              optim="paged_adamw_8bit", seed=a.seed, data_seed=a.seed, report_to=["tensorboard"], logging_dir=str(run_dir / "tensorboard"),
-                              gradient_checkpointing=True, gradient_checkpointing_kwargs={"use_reentrant": False}, remove_unused_columns=False, dataloader_num_workers=0, group_by_length=False)
+                              optim="paged_adamw_8bit", seed=a.seed, data_seed=a.seed, report_to=[],
+                              gradient_checkpointing=True, gradient_checkpointing_kwargs={"use_reentrant": False}, remove_unused_columns=False, dataloader_num_workers=0)
     trainer = Trainer(model=model, args=targs, train_dataset=train, eval_dataset=val, data_collator=Collator(), callbacks=[Monitor()])
 
     try:
@@ -172,12 +174,15 @@ def main():
     last = get_last_checkpoint(str(run_dir / "checkpoints")) if a.resume and (run_dir / "checkpoints").exists() else None
     result = trainer.train(resume_from_checkpoint=last)
     dur = time.time() - t0
+    probe_delta = (probe.detach().float().cpu() - probe_initial).abs().max().item()
+    if not (probe_delta > 0 and torch.isfinite(torch.tensor(probe_delta))):
+        raise RuntimeError("LoRA probe did not acquire a finite nonzero update")
     ev = trainer.evaluate()
     adapter_dir = run_dir / "adapter"
     model.save_pretrained(adapter_dir, safe_serialization=True)
     tok.save_pretrained(adapter_dir)
     stopped = (run_dir / "STOP").exists()
-    summary = {"finished_at": datetime.now(timezone.utc).isoformat(), "train_seconds": round(dur, 1), "global_steps": result.global_step, "train_loss": result.training_loss,
+    summary = {"finished_at": datetime.now(timezone.utc).isoformat(), "train_seconds": round(dur, 1), "probe": probe_name, "probe_max_abs_delta": probe_delta, "global_steps": result.global_step, "train_loss": result.training_loss,
                "final_eval_loss": ev.get("eval_loss"), "peak_gpu_mem_gb": round(torch.cuda.max_memory_allocated() / 2**30, 2), "stopped_early_by_user": stopped,
                "resumed_from": last, "adapter_dir": str(adapter_dir)}
     manifest.update(summary)

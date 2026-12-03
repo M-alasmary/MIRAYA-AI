@@ -1,1 +1,1 @@
-{"phase":"recovery","base_evaluation":"running_at_inspection","original_worker_pid":54256,"smoke_steps":0,"verified_trained_adapter":null,"dataset":"MTID-v1","base_revision":"1cfa9a7208912126459214e8b04321603b3df60c"}
+{"phase":"smoke_startup","run":"smoke-v1","baseline":{"correct":101,"items":221},"verified_trained_adapter":null}
