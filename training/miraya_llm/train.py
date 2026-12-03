@@ -10,8 +10,10 @@ Graceful stop: create the file <run_dir>/STOP — the trainer saves a checkpoint
 from __future__ import annotations
 
 import argparse
+from collections import defaultdict
 import hashlib
 import json
+import os
 import random
 import subprocess
 import sys
@@ -79,10 +81,20 @@ def main():
 
     def encode_split(name: str, limit: int | None):
         rows = load_jsonl(ds / f"{name}.jsonl")
+        rng = random.Random(a.seed)
         if name == "train":
-            random.Random(a.seed).shuffle(rows)
-        if limit:
-            rows = rows[:limit]
+            rng.shuffle(rows)
+        if limit and limit < len(rows):
+            groups = defaultdict(list)
+            for row in rows:
+                groups[(row["category"], row["language"], row["turn_type"])].append(row)
+            if limit >= len(groups):
+                chosen = [group.pop(rng.randrange(len(group))) for group in groups.values()]
+                remaining = [row for group in groups.values() for row in group]
+                rows = chosen + rng.sample(remaining, limit - len(chosen))
+                rng.shuffle(rows)
+            else:
+                rows = rng.sample(rows, limit)
         enc, dropped = [], 0
         for r in rows:
             e = encode_sample(tok, r["messages"], a.max_len)
@@ -158,7 +170,7 @@ def main():
     trainer = Trainer(model=model, args=targs, train_dataset=train, eval_dataset=val, data_collator=Collator(), callbacks=[Monitor()])
 
     try:
-        git = subprocess.run(["git", "rev-parse", "HEAD"], cwd=Path(__file__).resolve().parents[2], capture_output=True, text=True).stdout.strip()
+        git = subprocess.run([os.environ.get("MIRAYA_GIT", "git"), "rev-parse", "HEAD"], cwd=Path(__file__).resolve().parents[2], capture_output=True, text=True).stdout.strip()
     except Exception:
         git = None
     base_rev = json.loads((BASE_MODEL_DIR / "miraya_revision.json").read_text()) if (BASE_MODEL_DIR / "miraya_revision.json").exists() else {}

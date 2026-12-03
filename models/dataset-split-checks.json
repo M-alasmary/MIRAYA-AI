@@ -1,0 +1,27 @@
+{
+  "train": {
+    "rows": 4111,
+    "failures": [],
+    "observedSeeds": 988,
+    "outOfPartition": [],
+    "normalizedPromptMatchesWithTrain": 4111
+  },
+  "val": {
+    "rows": 507,
+    "failures": [],
+    "observedSeeds": 122,
+    "outOfPartition": [],
+    "normalizedPromptMatchesWithTrain": 123
+  },
+  "test": {
+    "rows": 467,
+    "failures": [],
+    "observedSeeds": 108,
+    "outOfPartition": [],
+    "normalizedPromptMatchesWithTrain": 0
+  },
+  "benchmark": {
+    "rows": 221,
+    "normalizedPromptMatchesWithTrain": []
+  }
+}

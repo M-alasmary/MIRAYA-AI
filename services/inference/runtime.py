@@ -114,8 +114,9 @@ class ModelRuntime:
                 try:
                     with torch.no_grad():
                         self.model.generate(**kw)
-                except Exception as e:  # pragma: no cover
+                except Exception as e:
                     err.append(e)
+                    streamer.end()
             t0 = time.time(); th = threading.Thread(target=run, daemon=True); th.start()
             text, ttft = "", None
             for chunk in streamer:
