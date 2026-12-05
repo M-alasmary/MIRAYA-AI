@@ -13,14 +13,14 @@
   "tests": {
     "browser_pass": 18,
     "tool_smoke_failures": 0,
-    "api_integration_pass": 1,
+    "api_integration_pass": 2,
     "engine_pass": 55
   },
   "public_release": false,
   "date": "2026-12-05",
   "remaining": "See MIRAYA_PROGRESS.md",
   "live_state": "TRAINING_STATUS.json",
-  "phase": "phase_iii_local_integration",
-  "main_last_observed_step": 39,
+  "phase": "phase_iv_lifecycle_verified",
+  "main_last_observed_step": 44,
   "release_checklist": "MIRAYA_RELEASE_CHECKLIST.md"
 }

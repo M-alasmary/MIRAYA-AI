@@ -9,3 +9,5 @@
 - [ ] Twelve functional roles, full Arabic localization and live presenter mode.
 - [ ] Population and assumption sensitivity analysis, scientific plots and additional search baselines.
 - [ ] Container runtime verification, production hosting and competition submission package.
+
+Phase IV evidence: G04 passed two API integration tests. G05 and G06 passed API cancellation and persisted interrupted-record recovery tests. Full browser and active process restart tests remain open. G14 reproduced seed 2026 exactly within the 30-run study. G20 has a local pitch and demo script. Production and full bilingual gates remain open.

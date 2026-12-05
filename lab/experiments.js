@@ -68,3 +68,16 @@ field('experiment').addEventListener('submit', event => {
 });
 field('restore').addEventListener('click', () => perform(() => observe(job.value.trim())));
 replay.addEventListener('click', () => perform(() => submit(configuration)));
+
+field('cancel').addEventListener('click', async () => {
+  if (!/^[a-f0-9]{32}$/.test(job.value)) {
+    status.textContent = 'Load an experiment before requesting cancellation.';
+    return;
+  }
+  try {
+    const run = await request('/' + job.value + '/cancel', {method:'POST'});
+    status.textContent = run.status;
+  } catch (error) {
+    status.textContent = error.message;
+  }
+});

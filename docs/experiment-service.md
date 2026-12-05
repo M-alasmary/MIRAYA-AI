@@ -15,3 +15,5 @@ For an isolated container build from the repository root:
     docker run --rm -p 127.0.0.1:8000:8000 -v miraya-state:/state -e MIRAYA_OPERATOR_TOKEN -e MIRAYA_VIEWER_TOKEN miraya-experiments
 
 The simulation container requires no GPU. The static landing page, laboratory and recorded competition demo can be hosted separately. Publish only index.html, assets, lab, src, data and demo after reviewing the data distribution rights. The recorded demo also opens directly from disk. Current release limits include single-process scheduling and shared-role credentials. Multi-user tenancy, identity-provider integration, managed database migration and production restore testing remain outstanding.
+
+Set MIRAYA_OPERATOR_TOKENS to a JSON object mapping named owners to distinct bearer tokens. Keep legacy operator/viewer credentials only for the shared workspace. Schema v2 migrates prior records to that workspace. Cancellation is idempotent, aborts publication of the final result and stops the subprocess at an observed stage boundary. Interrupted running jobs are recomputed from their saved seed and configuration.

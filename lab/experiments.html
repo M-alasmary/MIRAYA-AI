@@ -13,7 +13,7 @@
 <p><label>Customer society <select id="preset"><option value="pilgrims">Pilgrims</option><option value="tourists">Tourists</option><option value="students">Students</option><option value="gamers">Gamers</option><option value="families">Families</option><option value="small_business">Small businesses</option></select></label></p>
 <p><label>Population <select id="size"><option>100</option><option>1000</option><option>10000</option></select></label>
 <label>Seed <input type="number" min="0" max="2147483647" required id="seed" value="2026"></label></p>
-<button id="run">Run experiment</button>
+<button type="button" id="cancel">Cancel experiment</button><button id="run">Run experiment</button>
 <button type="button" id="restore">Load experiment</button>
 <button type="button" id="replay" disabled>Run again with the same configuration</button>
 </form>
@@ -24,3 +24,4 @@
 </main>
 <script type="module" src="./experiments.js"></script>
 </html>
+

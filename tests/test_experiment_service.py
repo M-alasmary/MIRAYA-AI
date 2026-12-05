@@ -1,3 +1,4 @@
+import json
 import os
 import secrets
 import tempfile
@@ -7,7 +8,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from fastapi.testclient import TestClient
-from services.api.app import app
+from services.api.app import app, write
 
 
 class ExperimentServiceTest(unittest.TestCase):
@@ -41,5 +42,33 @@ class ExperimentServiceTest(unittest.TestCase):
                 self.assertEqual(len(c.get("/experiments",headers=reader).json()),2)
 
 
+    def test_named_owner_cancellation_and_restart_recovery(self):
+        tokens = {name: secrets.token_hex() for name in ("alice", "bob")}
+        def headers(name):
+            return {"Authorization": "Bearer " + tokens[name]}
+        with tempfile.TemporaryDirectory() as directory, patch.dict(os.environ, {
+            "MIRAYA_DB": str(Path(directory)/"test.sqlite"),
+            "MIRAYA_OPERATOR_TOKENS": json.dumps(tokens)
+        }):
+            with TestClient(app) as c:
+                identifier = c.post("/experiments", headers=headers("alice"), json={"size":10000}).json()["id"]
+                self.assertEqual(c.get("/experiments/"+identifier, headers=headers("bob")).status_code,404)
+                self.assertEqual(c.post("/experiments/"+identifier+"/cancel", headers=headers("bob")).status_code,404)
+                path = "/experiments/"+identifier+"/cancel"
+                for _ in range(2):
+                    self.assertIn(c.post(path, headers=headers("alice")).json()["status"], ("cancelled","cancel_requested"))
+            write("INSERT INTO experiments(id,config,owner,status) VALUES(?,?,?,'running')", ("interrupted","{}", "alice"))
+            with TestClient(app) as c:
+                for _ in range(100):
+                    result = c.get("/experiments/interrupted",headers=headers("alice")).json()
+                    if result["status"] == "complete":
+                        break
+                    time.sleep(.1)
+                self.assertEqual(result["status"],"complete")
+                canceled = c.get("/experiments/"+identifier,headers=headers("alice")).json()
+                self.assertEqual(canceled["status"],"cancelled")
+                self.assertIsNone(canceled["result"])
+
 if __name__=="__main__":
     unittest.main()
+
