@@ -19,3 +19,4 @@ Repository C:\Projects\MIRAYA-AI. Preliminary recovery 71ba5c1. Training workflo
 
 Phase III added the same-origin persistent experiment page and repeated Pilgrim optimization across seeds 2026–2055. Mean paired hypervolume difference was +0.17133, with a 95% paired t interval of +0.12023 to +0.22244. This is a synthetic optimization metric. See MIRAYA_RELEASE_CHECKLIST.md for open release gates.
 Phase IV verified migration to schema v2, named-owner isolation, cancellation and recovery from a persisted interrupted record. Training reached at least step 44 of 514 during inspection.
+Live monitoring verified step 59/514, checkpoint 50 persisted and adapter hashed. At 23:35:20 Riyadh available RAM was 85 MiB. Browser and container verification deferred during memory pressure. Read-only snapshot: scripts/monitor-training.ps1. Pass -Record to append an event.
