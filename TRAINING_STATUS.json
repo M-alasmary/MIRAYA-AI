@@ -1,23 +1,24 @@
 {
-  "main_steps": 0,
+  "main_steps": 62,
   "smoke_steps": 10,
   "pilot_run": "pilot-v1",
   "smoke_adapter": "C:\\Users\\User\\.miraya\\runs\\smoke-v1\\adapter",
-  "phase": "main_training",
+  "phase": "paused_by_user",
   "smoke_sha256": "D9F91A7697F8A5AC356B492300B0BEEB4442D4BB4A1904FA8F6572B2214C04DA",
   "baseline_items": 221,
   "baseline_correct": 101,
-  "updated_at": "2026-12-05T20:07:31.836542+00:00",
+  "updated_at": "2026-12-05T23:43:57.694893+03:00",
   "pilot": {
     "steps": 20,
     "adapter": "C:\\Users\\User\\.miraya\\runs\\pilot-v1\\adapter",
     "sha256": "fc527a8a6e8e18b44409d48db6f551cff07ed2d7fafe8bffdd32eed11687158b",
     "val_loss": 0.7083149552345276
   },
-  "current_command": "C:\\Users\\User\\.miraya\\venv\\Scripts\\python.exe -m training.miraya_llm.train --run-name main-v1 --max-len 2464 --epochs 1 --save-steps 25 --eval-steps 100 --val-limit 507 --resume",
+  "current_command": null,
   "pilot_validation": {
     "exact": 12,
     "schema_valid": 22,
     "total": 27
-  }
+  },
+  "latest_checkpoint": "C:\\Users\\User\\.miraya\\runs\\main-v1\\checkpoints\\checkpoint-62"
 }
