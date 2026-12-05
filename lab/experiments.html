@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../assets/css/miraya.css">
+<title>Persistent experiments · MIRAYA</title>
+<main style="max-width:56rem;margin:auto;padding:2rem">
+<a href="./">Decision Lab</a>
+<h1>Persistent experiments</h1>
+<p>Run a synthetic telecom experiment and recover its results by ID.</p>
+<form id="experiment">
+<p><label>Service credential <input type="password" id="credential" required autocomplete="off"></label></p>
+<p><label>Customer society <select id="preset"><option value="pilgrims">Pilgrims</option><option value="tourists">Tourists</option><option value="students">Students</option><option value="gamers">Gamers</option><option value="families">Families</option><option value="small_business">Small businesses</option></select></label></p>
+<p><label>Population <select id="size"><option>100</option><option>1000</option><option>10000</option></select></label>
+<label>Seed <input type="number" min="0" max="2147483647" required id="seed" value="2026"></label></p>
+<button id="run">Run experiment</button>
+<button type="button" id="restore">Load experiment</button>
+<button type="button" id="replay" disabled>Run again with the same configuration</button>
+</form>
+<p><label>Experiment ID <input id="job" maxlength="32"></label></p>
+<p id="status" role="status"></p>
+<a id="report" hidden download="miraya-experiment.md">Download report</a>
+<pre id="result" style="white-space:pre-wrap"></pre>
+</main>
+<script type="module" src="./experiments.js"></script>
+</html>

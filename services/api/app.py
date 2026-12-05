@@ -143,3 +143,29 @@ def detail(key:str,access=Depends(role)):
     if row["result"]:
         row["result"]=json.loads(row["result"])
     return row
+
+# Expose only browser assets alongside the API. Keep training files and state private.
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
+
+
+@app.get("/", include_in_schema=False)
+def landing():
+    return FileResponse(REPO / "index.html")
+
+
+for directory in ("assets", "lab", "src", "demo"):
+    if (REPO / directory).is_dir():
+        app.mount("/" + directory, StaticFiles(directory=REPO / directory, html=True), name=directory)
+
+
+@app.get("/data/{name}", include_in_schema=False)
+def browser_data(name: str):
+    if name not in {"catalog.js","presets.js","research-fixtures.js","scenarios.js","sources.js"}:
+        raise HTTPException(404)
+    return FileResponse(REPO / "data" / name, media_type="text/javascript")
+
+
+@app.get("/data/knowledge/corpus.js", include_in_schema=False)
+def browser_corpus():
+    return FileResponse(REPO / "data/knowledge/corpus.js", media_type="text/javascript")

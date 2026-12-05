@@ -16,3 +16,5 @@ Keep MIM inference separate from the deterministic CPU experiment process. Prese
 
 ## Recovery
 Repository C:\Projects\MIRAYA-AI. Preliminary recovery 71ba5c1. Training workflow bce5e94. Pre-change checkpoint f01d9ac. After interruption check worker processes before running the continuation module from NEXT_STEPS.md. The continuation module verifies pilot predictions, resumes the saved optimizer checkpoint and runs the final held-out evaluation. Inspect main_training.err and TRAINING_STATUS.json. Installation, API contracts, backup and single-worker container instructions are in docs/experiment-service.md.
+
+Phase III added the same-origin persistent experiment page and repeated Pilgrim optimization across seeds 2026–2055. Mean paired hypervolume difference was +0.17133, with a 95% paired t interval of +0.12023 to +0.22244. This is a synthetic optimization metric. See MIRAYA_RELEASE_CHECKLIST.md for open release gates.

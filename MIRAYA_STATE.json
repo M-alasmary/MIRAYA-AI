@@ -20,5 +20,7 @@
   "date": "2026-12-05",
   "remaining": "See MIRAYA_PROGRESS.md",
   "live_state": "TRAINING_STATUS.json",
-  "phase": "main_training_and_local_release_verification"
+  "phase": "phase_iii_local_integration",
+  "main_last_observed_step": 39,
+  "release_checklist": "MIRAYA_RELEASE_CHECKLIST.md"
 }

@@ -1,0 +1,225 @@
+{
+  "preset": "pilgrims",
+  "size": 100,
+  "metric": "within-run normalized adoption–contribution hypervolume",
+  "meanDifference": 0.17133333333333337,
+  "medianDifference": 0.14215000000000005,
+  "sdDifference": 0.13686706697737228,
+  "pairedT95Interval": [
+    0.1202263216613719,
+    0.22244034500529483
+  ],
+  "pairedStandardizedDifference": 1.2518229338666202,
+  "runs": [
+    {
+      "seed": 2026,
+      "nsga2": 0.8643,
+      "randomSearch": 0.8447,
+      "evaluations": 208,
+      "hash": "2a40436e"
+    },
+    {
+      "seed": 2027,
+      "nsga2": 0.8871,
+      "randomSearch": 0.8527,
+      "evaluations": 192,
+      "hash": "3f0d4584"
+    },
+    {
+      "seed": 2028,
+      "nsga2": 0.9661,
+      "randomSearch": 0.6913,
+      "evaluations": 196,
+      "hash": "d96a1906"
+    },
+    {
+      "seed": 2029,
+      "nsga2": 0.9462,
+      "randomSearch": 0.7958,
+      "evaluations": 193,
+      "hash": "a00925af"
+    },
+    {
+      "seed": 2030,
+      "nsga2": 0.9391,
+      "randomSearch": 0.7533,
+      "evaluations": 170,
+      "hash": "98dbed93"
+    },
+    {
+      "seed": 2031,
+      "nsga2": 0.7227,
+      "randomSearch": 0.5888,
+      "evaluations": 194,
+      "hash": "6343e352"
+    },
+    {
+      "seed": 2032,
+      "nsga2": 0.7431,
+      "randomSearch": 0.765,
+      "evaluations": 183,
+      "hash": "89e50bca"
+    },
+    {
+      "seed": 2033,
+      "nsga2": 0.7316,
+      "randomSearch": 0.7058,
+      "evaluations": 205,
+      "hash": "195ca9e9"
+    },
+    {
+      "seed": 2034,
+      "nsga2": 0.8705,
+      "randomSearch": 0.371,
+      "evaluations": 206,
+      "hash": "8ed16a69"
+    },
+    {
+      "seed": 2035,
+      "nsga2": 0.9666,
+      "randomSearch": 0.8503,
+      "evaluations": 214,
+      "hash": "56f3da9a"
+    },
+    {
+      "seed": 2036,
+      "nsga2": 0.5705,
+      "randomSearch": 0.3228,
+      "evaluations": 210,
+      "hash": "414845c3"
+    },
+    {
+      "seed": 2037,
+      "nsga2": 0.8655,
+      "randomSearch": 0.4791,
+      "evaluations": 205,
+      "hash": "d77a0985"
+    },
+    {
+      "seed": 2038,
+      "nsga2": 0.9494,
+      "randomSearch": 0.6926,
+      "evaluations": 210,
+      "hash": "819b1236"
+    },
+    {
+      "seed": 2039,
+      "nsga2": 0.628,
+      "randomSearch": 0.629,
+      "evaluations": 202,
+      "hash": "9f60a315"
+    },
+    {
+      "seed": 2040,
+      "nsga2": 0.9574,
+      "randomSearch": 0.6692,
+      "evaluations": 195,
+      "hash": "ecce956d"
+    },
+    {
+      "seed": 2041,
+      "nsga2": 0.8986,
+      "randomSearch": 0.4904,
+      "evaluations": 191,
+      "hash": "03c217ed"
+    },
+    {
+      "seed": 2042,
+      "nsga2": 0.7309,
+      "randomSearch": 0.5623,
+      "evaluations": 198,
+      "hash": "51187013"
+    },
+    {
+      "seed": 2043,
+      "nsga2": 0.8323,
+      "randomSearch": 0.7603,
+      "evaluations": 209,
+      "hash": "6002d95b"
+    },
+    {
+      "seed": 2044,
+      "nsga2": 0.8914,
+      "randomSearch": 0.5556,
+      "evaluations": 212,
+      "hash": "c41f5572"
+    },
+    {
+      "seed": 2045,
+      "nsga2": 0.7812,
+      "randomSearch": 0.6485,
+      "evaluations": 227,
+      "hash": "b39dbc7e"
+    },
+    {
+      "seed": 2046,
+      "nsga2": 0.8521,
+      "randomSearch": 0.6934,
+      "evaluations": 199,
+      "hash": "7c903961"
+    },
+    {
+      "seed": 2047,
+      "nsga2": 0.9309,
+      "randomSearch": 0.8779,
+      "evaluations": 196,
+      "hash": "febeecef"
+    },
+    {
+      "seed": 2048,
+      "nsga2": 0.8775,
+      "randomSearch": 0.8154,
+      "evaluations": 216,
+      "hash": "5d4b07bf"
+    },
+    {
+      "seed": 2049,
+      "nsga2": 0.8702,
+      "randomSearch": 0.8273,
+      "evaluations": 209,
+      "hash": "b0dab1db"
+    },
+    {
+      "seed": 2050,
+      "nsga2": 0.9707,
+      "randomSearch": 0.7196,
+      "evaluations": 228,
+      "hash": "7503550d"
+    },
+    {
+      "seed": 2051,
+      "nsga2": 0.8969,
+      "randomSearch": 0.8561,
+      "evaluations": 198,
+      "hash": "c5cb7e4d"
+    },
+    {
+      "seed": 2052,
+      "nsga2": 0.9489,
+      "randomSearch": 0.7171,
+      "evaluations": 204,
+      "hash": "b3819f8a"
+    },
+    {
+      "seed": 2053,
+      "nsga2": 0.7846,
+      "randomSearch": 0.4078,
+      "evaluations": 186,
+      "hash": "55951788"
+    },
+    {
+      "seed": 2054,
+      "nsga2": 0.8292,
+      "randomSearch": 0.7511,
+      "evaluations": 207,
+      "hash": "caedd103"
+    },
+    {
+      "seed": 2055,
+      "nsga2": 0.9351,
+      "randomSearch": 0.8044,
+      "evaluations": 213,
+      "hash": "01d34797"
+    }
+  ]
+}

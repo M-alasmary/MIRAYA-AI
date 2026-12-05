@@ -18,6 +18,11 @@ class ExperimentServiceTest(unittest.TestCase):
             op={"Authorization":"Bearer "+os.environ["MIRAYA_OPERATOR_TOKEN"]}
             reader={"Authorization":"Bearer "+os.environ["MIRAYA_VIEWER_TOKEN"]}
             with TestClient(app) as c:
+                self.assertEqual(c.get("/").status_code,200)
+                self.assertIn("Run experiment", c.get("/lab/experiments.html").text)
+                self.assertEqual(c.get("/lab/experiments.js").status_code,200)
+                self.assertEqual(c.get("/data/catalog.js").status_code,200)
+                self.assertEqual(c.get("/data/benchmarks/miraya-bench-v1.jsonl").status_code,404)
                 self.assertEqual(c.get("/experiments").status_code,401)
                 self.assertEqual(c.post("/experiments",headers=reader,json={}).status_code,403)
                 self.assertEqual(c.post("/experiments",headers=op,json={"size":999999999}).status_code,422)
