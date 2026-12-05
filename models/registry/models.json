@@ -1,0 +1,24 @@
+{
+  "models": [
+    {
+      "license": "Apache-2.0",
+      "base_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "id": "base",
+      "name": "Qwen3-4B"
+    },
+    {
+      "dataset": "MTID-v1",
+      "name": "MIRAYA Intelligence Model — MIM (pilot)",
+      "sha256": "fc527a8a6e8e18b44409d48db6f551cff07ed2d7fafe8bffdd32eed11687158b",
+      "validation": {
+        "exact": 12,
+        "schema_valid": 22,
+        "total": 27
+      },
+      "adapter_path": "C:\\Users\\User\\.miraya\\runs\\pilot-v1\\adapter",
+      "id": "mim-pilot-v1",
+      "release_status": "pilot only"
+    }
+  ],
+  "active": "base"
+}

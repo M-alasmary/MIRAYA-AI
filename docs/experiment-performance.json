@@ -1,0 +1,23 @@
+[
+  {
+    "size": 100,
+    "elapsed_ms": 564.7461000000001,
+    "core_hash": "2a40436e",
+    "seed": 2026,
+    "decision": "HOLD FOR CUSTOMER VALIDATION"
+  },
+  {
+    "size": 1000,
+    "elapsed_ms": 2304.5595000000003,
+    "core_hash": "669f1d3d",
+    "seed": 2026,
+    "decision": "HOLD FOR CUSTOMER VALIDATION"
+  },
+  {
+    "size": 10000,
+    "elapsed_ms": 4316.2445,
+    "core_hash": "33e192d1",
+    "seed": 2026,
+    "decision": "HOLD FOR CUSTOMER VALIDATION"
+  }
+]

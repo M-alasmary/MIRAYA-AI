@@ -1,0 +1,24 @@
+{
+  "pilot": {
+    "calls": 27,
+    "schema_valid": 22,
+    "exact": 12
+  },
+  "main_resumed_from": 25,
+  "baseline": {
+    "correct": 101,
+    "items": 221
+  },
+  "project": "C:\\Projects\\MIRAYA-AI",
+  "tests": {
+    "browser_pass": 18,
+    "tool_smoke_failures": 0,
+    "api_integration_pass": 1,
+    "engine_pass": 55
+  },
+  "public_release": false,
+  "date": "2026-12-05",
+  "remaining": "See MIRAYA_PROGRESS.md",
+  "live_state": "TRAINING_STATUS.json",
+  "phase": "main_training_and_local_release_verification"
+}

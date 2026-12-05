@@ -41,3 +41,5 @@ docker run -p 8080:80 miraya-ai
 ## Environment
 
 No environment variables or secrets are required (see `.env.example`).
+
+The static instructions above describe Phase I. For the persistent simulation backend, see [experiment-service.md](experiment-service.md).
