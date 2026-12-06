@@ -3,7 +3,7 @@
 ## Frozen model and verified artifacts
 MIM-1 is frozen at 514/514 optimization steps; no training process was started. The recorded final benchmark remains unchanged: base Qwen3-4B 101/221 (45.7%, 95% CI 39.3–52.3); MIM-1 168/221 (76.0%, 95% CI 70.0–81.2); +30.3 percentage points, +66.3% relative. Raw held-out metrics: schema 79/86 (91.9%), selection 81/86 (94.2%), arguments 73/86 (84.9%), Arabic 16/20 (80%), evidence governance 12/22 (54.5%). These are synthetic benchmark measures only. The adapter hash is `cb445e988c06e4c1e520e66ee44834a61052b2ac643b3f8b2723b535ca5a8d06`; path `%USERPROFILE%\\.miraya\\runs\\main-v1\\adapter`.
 
-The permanent checkout `C:\Projects\MIRAYA-AI` preserves the Phase I commit `5dd395c`, Phase II checkpoint `c671f83` in its ancestry, Git history, and original assets; the original temporary checkout remains untouched. The copy and repository were previously verified independent of the temporary path. Recovery commits: `00b1e1a` (implementation and artifacts), `951a4de` (presentation source), `8be25f3` (verified delivery scope).
+The permanent checkout `C:\Projects\MIRAYA-AI` preserves the Phase I commit `5dd395c`, Phase II checkpoint `c671f83` in its ancestry, Git history, and original assets; the original temporary checkout remains untouched. The copy and repository were previously verified independent of the temporary path. Recovery commits: `00b1e1a` (implementation and artifacts), `951a4de` (presentation source), `8be25f3` (verified delivery scope), `92e5a9f` (remaining enterprise gaps).
 
 ## Completed implementation
 - Active model registry uses the saved MIM-1 adapter; historical/base entries and original evaluation files are preserved.
@@ -28,5 +28,6 @@ The permanent checkout `C:\Projects\MIRAYA-AI` preserves the Phase I commit `5dd
 
 ## Project scope and limits
 This implements a working prototype slice, not the full Project 195 platform. There are no full department-specific dashboards, multi-user enterprise approvals/RBAC, customer outcome ingestion, Competition Mode, customer validation, partnership, production security certification, revenue, ROI or measured commercial outcomes. The new chat endpoint is request/response rather than streamed and has no API cancellation route. Department assessments and cost estimates are operator-entered; budget is illustrative. The full Arabic product localization and broader backend/knowledge platform remain incomplete. See `docs/enterprise-feature-parity.md`.
+
 
 
