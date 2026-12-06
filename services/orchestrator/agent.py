@@ -73,12 +73,14 @@ class Orchestrator:
             return e
         t0 = time.time()
         user_text = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]", " ", str(user_text))[:2000]
+        official_requested = bool(re.search(r"\b(official source|official sources|cite|citation|citations|source registry|CST|GASTAT|ITU|GSMA|SDAIA|Vision 2030)\b", user_text, re.I))
         msgs = [{"role": "system", "content": self.sys}] + list(history or []) + [{"role": "user", "content": user_text}]
         ev("start", session=session, user=user_text)
         tool_errors, steps, tool_results_text = 0, 0, [user_text] + [m.get("content", "") for m in (history or [])]
         used_sim = any(m.get("role") == "tool" for m in (history or []))
         gen = gen or {}
         final = None
+        official_sources = {}
         while steps < MAX_STEPS:
             if run.cancel.is_set():
                 ev("cancelled"); return {"run_id": run.run_id, "status": "cancelled", "events": run.events}
@@ -127,12 +129,22 @@ class Orchestrator:
                     break
                 continue
             view = json.dumps(r["model_view"], ensure_ascii=False)
+            if name == "search_knowledge":
+                for source in r["result"].get("results", []):
+                    if source.get("evidence_class") == "EXTERNAL_CONTEXT" and source.get("url"):
+                        official_sources[source["source_id"]] = {"title": source.get("title"), "url": source["url"]}
             tool_results_text.append(view)
             used_sim = used_sim or name in SIM_TOOLS
             ev("tool_result", step=steps, tool=name, agent=r.get("agent"), ok=True, result=r["result"] if name != "export_experiment" else {k: v for k, v in r["result"].items() if k != "_content"}, seconds=round(time.time() - t1, 3))
             msgs.append({"role": "tool", "content": view, "_digest": json.dumps(r["digest"], ensure_ascii=False)})
         if final is None:
             final = "I could not complete this request within the agent's safety limits. Please rephrase or narrow the request." if not lang_hint == "ar" else "تعذّر إكمال الطلب ضمن حدود الأمان للوكيل. يرجى إعادة الصياغة أو تضييق الطلب."
+        if official_requested and not official_sources:
+            final = "I could not retrieve a matching official source, so I withheld a source-based answer. Try naming a source from the registry (for example CST or GASTAT)."
+            ev("source_answer_withheld", reason="no_official_source_retrieved")
+        elif official_requested and not any(source_id in final for source_id in official_sources):
+            citations = "\n\nSources: " + "; ".join(f"{source_id} — {source['title']} — {source['url']}" for source_id, source in official_sources.items())
+            final += citations
         governed, report = self.govern(final, tool_results_text, used_sim, user_text)
         ev("final", text=governed, governance=report, steps=steps)
         msgs.append({"role": "assistant", "content": governed})
@@ -157,8 +169,9 @@ class Orchestrator:
             report["hold_enforced"] = True
             out += (f"\n\nحالة الأدلة: «{HOLD_AR}» — نتائج محاكاة اصطناعية فقط.") if arabic else f"\n\nEvidence status: {HOLD_EN} — synthetic simulation results only."
         if ungrounded:
-            out += ("\n\n(تدقيق آلي: أرقام غير موجودة في نتائج الأدوات: " + ", ".join(ungrounded) + ")") if arabic else \
-                   "\n\n(Automatic audit: numbers not found in tool results: " + ", ".join(ungrounded) + ")"
+            report["response_withheld"] = True
+            out = ("حُجبت الإجابة لأن بعض الأرقام لم يمكن التحقق منها عبر نتائج الأدوات. أعد صياغة السؤال أو راجع المصدر المسترجع مباشرة.") if arabic else \
+                  "I withheld the response because some numbers could not be verified against tool results. Please narrow the request or inspect the retrieved source directly."
         return out, report
 
     def cancel(self, run_id: str) -> bool:

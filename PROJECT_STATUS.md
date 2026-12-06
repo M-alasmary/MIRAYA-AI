@@ -1,8 +1,29 @@
-# Phase II recovery
-Recovered from c671f83 with 5dd395c in its ancestry. The permanent checkout is C:\Projects\MIRAYA-AI. All 335 original files matched by SHA-256 immediately after copying, including the independent .git directory. Git fsck passed. The original remains in place.
+# MIRAYA recovery and implementation status — 2026-12-07
 
-The active base evaluation started in the original checkout. It uses all 221 benchmark prompts, greedy decoding, NF4, batch size one and 160 or 420 output tokens depending on item type. Results are written at the end. No completed score has been verified.
+## Frozen model and verified artifacts
+MIM-1 is frozen at 514/514 optimization steps; no training process was started. The recorded final benchmark remains unchanged: base Qwen3-4B 101/221 (45.7%, 95% CI 39.3–52.3); MIM-1 168/221 (76.0%, 95% CI 70.0–81.2); +30.3 percentage points, +66.3% relative. Raw held-out metrics: schema 79/86 (91.9%), selection 81/86 (94.2%), arguments 73/86 (84.9%), Arabic 16/20 (80%), evidence governance 12/22 (54.5%). These are synthetic benchmark measures only. The adapter hash is `cb445e988c06e4c1e520e66ee44834a61052b2ac643b3f8b2723b535ca5a8d06`; path `%USERPROFILE%\\.miraya\\runs\\main-v1\\adapter`.
 
-The permanent copy passed 55 engine tests and the tool smoke runner. See models/dataset-recovery-audit.json for per-split tokenizer and schema results. Only 15 distinct tools appear as final training targets. The longest training sample is 2441 tokens. The current trainer skips 3124 of 4111 rows at 1024 tokens. Reserve the short context for smoke testing.
-Baseline recovered and verified against 221 ordered benchmark IDs. Base score 101/221. Native Windows smoke run launched.
-Smoke completed 10 updates, loss 1.0363, validation loss 0.5118 (19 short rows), peak allocated 6.34 GiB. Pilot launched at 2464 tokens with 160 training and 64 validation rows.
+The permanent checkout `C:\Projects\MIRAYA-AI` preserves the Phase I commit `5dd395c`, Phase II checkpoint `c671f83` in its ancestry, Git history, and original assets; the original temporary checkout remains untouched. The copy and repository were previously verified independent of the temporary path.\n\n## Completed implementation
+- Active model registry uses the saved MIM-1 adapter; historical/base entries and original evaluation files are preserved.
+- Local MIM-1 loaded successfully after API restart on the RTX 4070 SUPER using 4-bit NF4 (2.62 GiB allocated). A live tool call retrieved and cited official source `SRC-CST-1`; response governance reported grounded. `/ai/status` reports `training: frozen`.
+- Numerical grounding safeguard now withholds model responses when numeric claims are not supported by tool results. Explicit official-source requests rank only the official-source registry; if none is retrieved, a source-based answer is withheld. Existing allowlists, argument schemas, bounded orchestration and deterministic fallback remain.
+- FastAPI/SQLite persist linked experiments, Opportunity Passports, 8 departmental reviews, a halala-reconciled research budget, gated/rationale-bearing executive decisions, audit entries and customer outcome plans. Hajj/Umrah owns the draft outcome plan.
+- Existing Decision Lab and Node simulation engine remain authoritative and accessible; Enterprise Boardroom is linked into the app.
+- Model card is current; historical behavioral model card retained.
+- Live synthetic demonstration: experiment `0cedd202d19943d6b46210a962319086`, passport `b08fe0d49f684c43aa8db4b12f143413`; 100 synthetic pilgrim agents, seed 20261207; full existing engine workflow ran. 8 reviews, illustrative SAR 8,000 budget, executive HOLD, draft plan with 4 measures, and 12 audit records persisted. This is not customer validation or real funding.
+
+## Verification actually executed
+- Node engine: 55 passed, 0 failed.
+- In-browser Chromium harness: 55 passed, 0 failed, 1.78 seconds.
+- Python API and governance tests: 8 passed; Python compilation passed.
+- Live MIM-1 inference: adapter loaded; `search_knowledge` executed; official `SRC-CST-1` cited; governance marked the response grounded; training still frozen.
+- Live Core simulation-to-enterprise workflow completed and persistent record read back.
+- PPTX finalized and imported using Artifact Tool: 20 slides, 20 non-empty notes parts, 16:9; layout and geometry checks had zero findings. SHA-256 `0d79241c65aa9e19ed35ac5f5e223402f8587677914ce98292b41d4b35b73bb5`.
+- Runtime resources at check: RTX 4070 SUPER, 4,208 MiB VRAM used; Windows RAM 15.3/31.8 GiB available; C: had 262.6 GiB free at final check.
+
+## Presentation package
+`outputs/competition/pptx/MIRAYA_Telethon_2026_verified.pptx` is an editable, Canva-importable alternative with 20 slides, authentic Decision Lab and Enterprise Boardroom screenshots, appendix, 20 note sections and a 15-part 5:45 pitch. Supporting files: timed script, business case, Judge Q&A, exact official dual-scorecard assessment, persisted demonstration record and screenshots. A separate Canva-native deck generation is not verified complete; an attempted job poll failed because the Canva connector did not accept the returned continuation token. Do not represent a Canva-native copy as complete.
+
+## Project scope and limits
+This implements a working prototype slice, not the full Project 195 platform. There are no full department-specific dashboards, multi-user enterprise approvals/RBAC, customer outcome ingestion, Competition Mode, customer validation, partnership, production security certification, revenue, ROI or measured commercial outcomes. Department assessments and cost estimates are operator-entered; budget is illustrative. The full Arabic product localization and broader backend/knowledge platform remain incomplete. See `docs/enterprise-feature-parity.md`.
+

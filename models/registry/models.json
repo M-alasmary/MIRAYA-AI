@@ -18,7 +18,44 @@
       "adapter_path": "C:\\Users\\User\\.miraya\\runs\\pilot-v1\\adapter",
       "id": "mim-pilot-v1",
       "release_status": "pilot only"
+    },
+    {
+      "id": "miraya-mim-1",
+      "name": "MIRAYA Intelligence Model 1",
+      "base_model": "Qwen/Qwen3-4B",
+      "base_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "dataset": "MTID-v1",
+      "adapter_path": "C:\\Users\\User\\.miraya\\runs\\main-v1\\adapter",
+      "adapter_sha256": "cb445e988c06e4c1e520e66ee44834a61052b2ac643b3f8b2723b535ca5a8d06",
+      "training_steps": 514,
+      "benchmark": "MIRAYA-Bench v1 (221 held-out items)",
+      "benchmark_accuracy": {
+        "correct": 168,
+        "total": 221,
+        "rate": 0.76,
+        "ci95": [
+          0.7,
+          0.812
+        ]
+      },
+      "structured_output_validity": {
+        "correct": 79,
+        "total": 86,
+        "rate": 0.919
+      },
+      "tool_selection_accuracy": {
+        "correct": 81,
+        "total": 86,
+        "rate": 0.942
+      },
+      "tool_args_correct": {
+        "correct": 73,
+        "total": 86,
+        "rate": 0.849
+      },
+      "release_status": "frozen; local inference; controlled orchestrator required",
+      "license": "Apache-2.0 base; adapter terms follow dataset and base model terms"
     }
   ],
-  "active": "base"
+  "active": "miraya-mim-1"
 }

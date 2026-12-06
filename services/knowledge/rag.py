@@ -53,13 +53,19 @@ class KnowledgeBase:
     def search(self, query: str, top_k: int = 3) -> list[dict]:
         q = _tok(query)
         bm = self.bm25.get_scores(q)
-        rank_bm = sorted(range(len(self.chunks)), key=lambda i: -bm[i])
+        official_request = bool(re.search(r"\b(official|cite|citation|citations|source registry|CST|GASTAT|ITU|GSMA|SDAIA|Vision 2030)\b", query, re.I))
+        explicit_source = re.search(r"\bSRC-[A-Z0-9-]+\b", query, re.I)
+        allowed = [i for i, c in enumerate(self.chunks)
+                   if (not official_request or c["collection"] == "official")
+                   and (not explicit_source or c["id"].upper().startswith(explicit_source.group(0).upper() + "-"))]
+        rank_bm = sorted(allowed, key=lambda i: -bm[i])
         fused = {i: 1 / (60 + r) for r, i in enumerate(rank_bm[:50])}
         if self.encoder is not None:
             import numpy as np
             qv = self.encoder.encode(["query: " + query], normalize_embeddings=True)[0]
             sims = np.asarray(self.emb) @ qv
-            for r, i in enumerate(np.argsort(-sims)[:50]):
+            dense_rank = [int(i) for i in np.argsort(-sims) if int(i) in set(allowed)][:50]
+            for r, i in enumerate(dense_rank):
                 fused[int(i)] = fused.get(int(i), 0) + 1 / (60 + r)
         best = sorted(fused, key=lambda i: -fused[i])[:top_k]
         return [dict(self.chunks[i], score=round(fused[i], 5)) for i in best]

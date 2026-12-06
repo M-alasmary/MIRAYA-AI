@@ -3,11 +3,13 @@
   "smoke_steps": 10,
   "pilot_run": "pilot-v1",
   "smoke_adapter": "C:\\Users\\User\\.miraya\\runs\\smoke-v1\\adapter",
-  "phase": "paused_by_user",
+  "phase": "main_evaluated",
+  "training_frozen": true,
+  "freeze_reason": "User-directed freeze after verified MIM-1 evaluation; no further training authorized.",
   "smoke_sha256": "D9F91A7697F8A5AC356B492300B0BEEB4442D4BB4A1904FA8F6572B2214C04DA",
   "baseline_items": 221,
   "baseline_correct": 101,
-  "updated_at": "2026-12-05T23:43:57.694893+03:00",
+  "updated_at": "2026-12-06T18:17:18.330754+00:00",
   "pilot": {
     "steps": 20,
     "adapter": "C:\\Users\\User\\.miraya\\runs\\pilot-v1\\adapter",
@@ -20,5 +22,20 @@
     "schema_valid": 22,
     "total": 27
   },
-  "latest_checkpoint": "C:\\Users\\User\\.miraya\\runs\\main-v1\\checkpoints\\checkpoint-62"
+  "latest_checkpoint": "C:\\Users\\User\\.miraya\\runs\\main-v1\\checkpoints\\checkpoint-62",
+  "main": {
+    "steps": 514,
+    "adapter": "C:\\Users\\User\\.miraya\\runs\\main-v1\\adapter",
+    "sha256": "cb445e988c06e4c1e520e66ee44834a61052b2ac643b3f8b2723b535ca5a8d06",
+    "val_loss": 0.02179466001689434
+  },
+  "final_benchmark": {
+    "k": 168,
+    "n": 221,
+    "accuracy": 0.76,
+    "ci95": [
+      0.7,
+      0.812
+    ]
+  }
 }

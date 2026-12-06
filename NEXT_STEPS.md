@@ -1,28 +1,18 @@
-# Restart from permanent storage
-In PowerShell:
-```powershell
-Set-Location C:\Projects\MIRAYA-AI
-$py = "$env:USERPROFILE\.miraya\venv\Scripts\python.exe"
-Get-CimInstance Win32_Process | Where-Object CommandLine -match 'training\.miraya_llm\.evaluate'
-```
-Collect the original run's summary and outputs after completion. Verify all 221 IDs, category counts and recomputed totals. If the original run exits without usable output, the original evaluator has no persisted item checkpoint. Reproduce from the permanent checkout:
-```powershell
-& $py -m training.miraya_llm.evaluate --label base-qwen3-4b
-```
-Complete numeric, evidence, seed, near-duplicate and bilingual review. Smoke configuration after validation:
-```powershell
-& $py -m training.miraya_llm.train --run-name smoke-v1 --max-len 1024 --max-steps 10 --limit 512 --val-limit 32 --save-steps 5 --eval-steps 10
-```
-For an interrupted run with a valid saved checkpoint, append --resume to the same command. Verify gradient and parameter updates. Pilot and main training require full-context coverage. Integration and platform verification follow model evaluation.
+# Next steps
 
-Pilot resume, only when the worker has stopped and a checkpoint exists:
+1. Complete the remaining enterprise scope from `docs/enterprise-feature-parity.md`: separate department dashboards, cost-center master data, multi-user approvals/RBAC, outcome ingestion, and Competition Mode.
+2. Finish final slide render and speaker-note review; PPTX import/layout checks have passed, but native PowerPoint rendering was not run.
+3. Create/verify the Canva-native version through a fresh Canva create job (the last generation's continuation token was rejected). The local editable PPTX already serves as the Canva-importable alternative.
+4. Capture a final Boardroom screenshot with the persisted demo record and no credentials visible.
+5. Record the recovery checkpoint commit and checksum manifest. Keep `.netlify/` local credentials untracked.
+6. Maintain the MIM-1 training freeze unless the user explicitly unfreezes it.
+
+## Restart the local API (PowerShell)
 ```powershell
-& $py -m training.miraya_llm.train --run-name pilot-v1 --max-len 2464 --limit 160 --val-limit 64 --save-steps 5 --eval-steps 10 --epochs 1 --resume
-& $py -m training.miraya_llm.validate_adapter --adapter "$env:USERPROFILE\.miraya\runs\pilot-v1\adapter"
+cd C:\Projects\MIRAYA-AI
+$env:MIRAYA_DB = Join-Path $env:USERPROFILE '.miraya\enterprise-demo.sqlite'
+$env:MIRAYA_OPERATOR_TOKEN = 'set-a-local-operator-token'
+& "$env:USERPROFILE\.miraya\venv\Scripts\python.exe" -m uvicorn services.api.app:app --host 127.0.0.1 --port 8000
 ```
 
-The sequential training worker was launched with:
-```powershell
-& $py -m training.miraya_llm.continue_run --pilot-pid 24364
-```
-Check TRAINING_STATUS.json and the current worker process before starting anything. Once the pilot is complete, invoke the same module without --pilot-pid if the continuation worker has exited. The main run uses all 4111 rows, 2464 tokens, one epoch, and checkpoints every 25 updates. The workflow verifies the pilot and runs bilingual validation before starting the main epoch. It then evaluates the saved main adapter once on the frozen benchmark.
+The base model, Python virtual environment and adapter remain in `%USERPROFILE%\.miraya\`; avoid downloading duplicate weights. Training remains frozen.

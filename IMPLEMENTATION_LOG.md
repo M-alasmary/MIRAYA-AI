@@ -1,7 +1,21 @@
-# Implementation log
-2026-12-02 — Preserved original checkout and shared model cache. Compared file hashes, ran git fsck, engine tests and tool smoke tests from the permanent checkout. Verified Python 3.12.10, torch 2.11.0+cu128, bitsandbytes 0.50.2, transformers 5.25.1 and peft 0.22.0. The baseline worker held approximately 8.64 GiB dedicated GPU memory. Available system RAM was 16.4 GiB. Validated every final supervised tool call against the Node schema and decoded the official-template target with zero mismatches. No exact training-prompt overlap with the benchmark, including after digit normalization. No shared episode IDs between train and validation or train and test.
-Verified baseline outputs and corrected three unsupported Transformers training arguments. Added direct LoRA weight-change measurement.
-Smoke step 5 saved optimizer state and adapter. Loss 1.2901, gradient norm 2.1263. Rechecked all split validators and observed seed ranges. After numeric normalization 123 validation prompts match training templates, versus zero test or benchmark matches. Pilot sampling now represents every observed category/language/turn group when the limit permits.
-Smoke adapter_model.safetensors SHA-256 D9F91A7697F8A5AC356B492300B0BEEB4442D4BB4A1904FA8F6572B2214C04DA. Maximum absolute change in monitored LoRA B tensor was 0.0005033475. Saved checkpoints 5 and 10.
-Pilot reached checkpoint 5 with finite loss 1.6029 and nonzero gradients. Prepared supervised-position-only vocabulary projection for main training. Verified compact versus full projection on a small Qwen3 causal LM with PEFT: equal cross-entropy and all LoRA gradients within torch.testing tolerances. The continuation worker serializes GPU use and validates each model milestone.
-2026-12-05: resumed checkpoint 25, registered pilot, added tested persistent simulation service and bilingual recorded replay. See MIRAYA_PROGRESS.md.
+# Implementation log — 2026-12-07
+
+## Recovery + enterprise workflow
+- Preserved original base/MIM-1 benchmark artifacts and selected the already-trained adapter in the model registry. Added explicit `training_frozen` status; no train job launched.
+- Added persistent outcome plan storage and `PUT /opportunities/{key}/outcome-plan`, which requires prior decision and limits held opportunities to a draft plan.
+- Added Boardroom UI to author/read the cohort, hypothesis, measures, threshold, duration and plan status.
+- Executed real Node-engine simulation via local API (synthetic 100-pilgrim society, seed 20261207); persisted 8 departmental reviews, reconciled SAR 8,000 budget, executive hold, draft plan, and audit trail.
+- Reconciled current model card; retained behavioral historical card.
+- Produced 20-slide editable PPTX with 20 notes and 5:45 timed pitch. Validator receipt: `outputs/competition/.build/MIRAYA_Telethon_2026_verified.validation.json`.
+
+## Files modified/added in this milestone
+`services/api/app.py`, `services/api/test_enterprise_workflow.py`, `lab/enterprise.html`, `lab/enterprise.js`, `models/registry/models.json`, `TRAINING_STATUS.json`, `docs/model-card.md`, `docs/model-card-behavioral-v1.md`, `docs/enterprise-feature-parity.md`, `PROJECT_STATUS.md`, `NEXT_STEPS.md`, `IMPLEMENTATION_LOG.md`, `outputs/competition/`.
+
+## Final test delta
+Pending rerun after final outcome-plan code. See PROJECT_STATUS after updating.
+
+## Additional reliability and retrieval work
+- Changed the final-answer grounding check to withhold (not merely annotate) unsupported numeric claims.
+- Explicit official-source requests now restrict retrieval to the official source registry; exact `SRC-*` references constrain hits. A source-based answer is withheld when no official source was retrieved; citations are appended from retrieved registry metadata.
+- Live post-restart MIM-1 verification called `search_knowledge`, returned `SRC-CST-1` with the official CST URL, and deterministic governance marked the result grounded. Training remained frozen.
+- Added API outcome-plan tests and explicit governance/retrieval tests. Final executed suites: 55 Node, 55 browser, 8 Python.
