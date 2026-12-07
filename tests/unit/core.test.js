@@ -76,6 +76,18 @@ test(G, 'Presets embody genuinely different assumptions', () => {
   const pil = generatePopulation({ preset: 'pilgrims', size: 200, seed: 1 }), stu = generatePopulation({ preset: 'students', size: 200, seed: 1 });
   assert(pil.meta.context === 'traveler' && stu.meta.context === 'resident'); assert(stu.twins.every((t) => t.existingPlan) && pil.twins.every((t) => !t.existingPlan));
 });
+test(G, 'Saudi data-informed preset samples published digital marginals independently and reproducibly', () => {
+  const a=generatePopulation({preset:'saudi_general_consumers',size:10000,seed:2026});
+  const b=generatePopulation({preset:'saudi_general_consumers',size:10000,seed:2026});
+  assert.equal(a.meta.cohortHash,b.meta.cohortHash);
+  assert.equal(a.meta.officialDigitalProfile.sourceDatasetId,'DS03');
+  for(const [key,target] of Object.entries(a.meta.officialDigitalProfile.independentMarginals)) {
+    const rate=a.twins.filter(t=>t.digitalProfile[key]).length/a.twins.length;
+    assert(Math.abs(rate-target)<0.02,`${key}: expected ${target}, observed ${rate}`);
+  }
+  const original=generatePopulation({preset:'pilgrims',size:10000,seed:2026});
+  assert(original.twins.every(t=>!Object.hasOwn(t,'digitalProfile')),'existing presets retain their original twin schema');
+});
 test(G, 'Group configuration: overriding mean group size changes group structure', () => {
   const a = summarizePopulation(generatePopulation({ preset: 'pilgrims', size: 1000, seed: 8 })), b = summarizePopulation(generatePopulation({ preset: 'pilgrims', size: 1000, seed: 8, overrides: { groupSizeMean: 12 } }));
   assert(b.groupSize.mean > a.groupSize.mean, 'larger groups expected');

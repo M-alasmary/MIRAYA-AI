@@ -1,0 +1,47 @@
+{
+  "id": "DS04",
+  "title": "Saudi Internet Report 2025 Regional Internet Penetration Indicators",
+  "title_ar": "مؤشرات انتشار استخدام الإنترنت حسب المنطقة 2025",
+  "publisher": "Communications, Space and Technology Commission (CST)",
+  "source_url": "https://www.cst.gov.sa/en/knowledge-center/reports/saudi-internet-report-25-dashboard",
+  "direct_download_url": "https://www.cst.gov.sa/en/knowledge-center/reports/saudi-internet-report-25-dashboard",
+  "publication_date": "2026",
+  "reporting_period": "2025",
+  "retrieval_date": "2026-12-07",
+  "license": "CST website terms; verify reuse terms",
+  "file_format": "Official dashboard statistical extract; CSV",
+  "record_count": 13,
+  "column_definitions": {
+    "dataset_id": "dataset id",
+    "indicator": "indicator",
+    "value": "value",
+    "unit": "unit",
+    "population_denominator": "population denominator",
+    "reporting_period": "reporting period",
+    "geography": "geography",
+    "source_table": "source table",
+    "notes": "notes"
+  },
+  "measurement_units": [
+    "% of population"
+  ],
+  "population_denominator": "Region-specific population denominator as defined in CST report",
+  "geographic_coverage": "13 Saudi administrative regions",
+  "missing_values": [],
+  "data_quality_assessment": "13 regional values directly reported on CST Saudi Internet Report 2025 page; values kept as reported.",
+  "limitations": "The CST dashboard is JS-rendered to this retrieval client; regional indicator is internet penetration only, not household access or coverage. Some reported values show exactly 100% and should be read as rounded source statistics.",
+  "assigned_departments": [
+    "customer_experience",
+    "network",
+    "marketing",
+    "data_science",
+    "executive"
+  ],
+  "supported_simulation_configurations": [
+    "regional_customer_populations",
+    "saudi_general_consumers"
+  ],
+  "normalized_file": "04_regional_ict.csv",
+  "language": "en",
+  "normalized_sha256": "995c6fd25109ae50a816b86a510fef8074606f559d52ea9592038d82dc02759e"
+}

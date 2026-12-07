@@ -1,0 +1,54 @@
+{
+  "id": "DS07",
+  "title": "Hajj Statistics Publication 2025",
+  "title_ar": "نشرة إحصاءات الحج 2025",
+  "publisher": "General Authority for Statistics (GASTAT)",
+  "source_url": "https://www.stats.gov.sa/documents/20117/2435281/Hajj%2BStatistics%2BPublication%2B2025EN%2B%281%29.pdf/cd9c6a52-fe82-4f4e-69ed-edb60f6ea11c",
+  "direct_download_url": "https://www.stats.gov.sa/documents/20117/2435281/Hajj%2BStatistics%2BPublication%2B2025EN%2B%281%29.pdf/cd9c6a52-fe82-4f4e-69ed-edb60f6ea11c",
+  "publication_date": "2025",
+  "reporting_period": "2025 / 1446H",
+  "retrieval_date": "2026-12-07",
+  "license": "GASTAT terms of use; confirm reuse terms for redistribution",
+  "file_format": "PDF source; CSV extract",
+  "record_count": 7,
+  "column_definitions": {
+    "dataset_id": "dataset id",
+    "indicator": "indicator",
+    "value": "value",
+    "unit": "unit",
+    "population_denominator": "population denominator",
+    "reporting_period": "reporting period",
+    "geography": "geography",
+    "source_table": "source table",
+    "notes": "notes"
+  },
+  "measurement_units": [
+    "nationalities (approximately)",
+    "pilgrims",
+    "workers"
+  ],
+  "population_denominator": "Administrative counts; denominator stated per indicator",
+  "geographic_coverage": "Hajj within the Kingdom; arrival via all entry points",
+  "raw_file": "gastat_hajj_statistics_2025.pdf",
+  "missing_values": [],
+  "data_quality_assessment": "Official administrative statistics from Ministry of Interior records, as described by GASTAT.",
+  "limitations": "Annual snapshot; no individual-level records. Secondary DataSaudi page showed conflicting figures; not merged. The published text has an internal inconsistency in Makkah Route figures; those values are excluded.",
+  "assigned_departments": [
+    "hajj_umrah",
+    "finance",
+    "network",
+    "product",
+    "marketing",
+    "executive",
+    "data_science"
+  ],
+  "supported_simulation_configurations": [
+    "international_pilgrims",
+    "domestic_pilgrims",
+    "pilgrim_arrivals"
+  ],
+  "normalized_file": "07_pilgrim_population.csv",
+  "language": "en",
+  "normalized_sha256": "533064c4be6e6f7b2acf9b145fddbc2ae52d4d07fdcc3da71858feb0831a1b54",
+  "raw_sha256": "e2c5f678e6ee51f12901136420efa0c64f13db90c4d6e078e8a937ff32ae5a25"
+}

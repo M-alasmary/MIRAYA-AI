@@ -1,0 +1,110 @@
+﻿dataset_id,indicator,value,unit,population_denominator,reporting_period,geography,source_table,notes,provider
+DS01,CSAT,83,%,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,stc
+DS01,CSAT,80,%,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Mobily
+DS01,CSAT,79,%,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Zain
+DS01,CSAT,79,%,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam
+DS01,CSAT,72,%,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,GO Telecom
+DS01,CSAT,87,%,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Beyond ONE
+DS01,CSAT,85,%,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Lebara
+DS01,CSAT,73,%,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Red Bull Mobile
+DS01,CSAT,78,%,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam Mobile
+DS01,NPS,71,points,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,stc
+DS01,NPS,64,points,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Mobily
+DS01,NPS,68,points,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Zain
+DS01,NPS,44,points,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam
+DS01,NPS,39,points,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,GO Telecom
+DS01,NPS,69,points,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Beyond ONE
+DS01,NPS,71,points,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Lebara
+DS01,NPS,40,points,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Red Bull Mobile
+DS01,NPS,58,points,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam Mobile
+DS01,CES,87,%,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,stc
+DS01,CES,85,%,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Mobily
+DS01,CES,87,%,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Zain
+DS01,CES,78,%,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam
+DS01,CES,77,%,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,GO Telecom
+DS01,CES,86,%,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Beyond ONE
+DS01,CES,87,%,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Lebara
+DS01,CES,81,%,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Red Bull Mobile
+DS01,CES,84,%,provider survey respondents in applicable service classes,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam Mobile
+DS01,Escalated complaints to CST,5,"complaints / 100,000 subscriptions",subscriptions for each provider as defined by CST,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,stc
+DS01,Escalated complaints to CST,10,"complaints / 100,000 subscriptions",subscriptions for each provider as defined by CST,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Mobily
+DS01,Escalated complaints to CST,27,"complaints / 100,000 subscriptions",subscriptions for each provider as defined by CST,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Zain
+DS01,Escalated complaints to CST,231,"complaints / 100,000 subscriptions",subscriptions for each provider as defined by CST,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam
+DS01,Escalated complaints to CST,21,"complaints / 100,000 subscriptions",subscriptions for each provider as defined by CST,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,GO Telecom
+DS01,Escalated complaints to CST,3,"complaints / 100,000 subscriptions",subscriptions for each provider as defined by CST,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Beyond ONE
+DS01,Escalated complaints to CST,2,"complaints / 100,000 subscriptions",subscriptions for each provider as defined by CST,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Lebara
+DS01,Escalated complaints to CST,18,"complaints / 100,000 subscriptions",subscriptions for each provider as defined by CST,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Red Bull Mobile
+DS01,Escalated complaints to CST,33,"complaints / 100,000 subscriptions",subscriptions for each provider as defined by CST,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam Mobile
+DS01,Branch satisfaction,82,%,respondents using applicable provider branch channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,stc
+DS01,Branch satisfaction,81,%,respondents using applicable provider branch channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Mobily
+DS01,Branch satisfaction,84,%,respondents using applicable provider branch channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Zain
+DS01,Branch satisfaction,71,%,respondents using applicable provider branch channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam
+DS01,Branch satisfaction,68,%,respondents using applicable provider branch channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,GO Telecom
+DS01,Branch satisfaction,74,%,respondents using applicable provider branch channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Beyond ONE
+DS01,Branch satisfaction,77,%,respondents using applicable provider branch channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Lebara
+DS01,Branch satisfaction,73,%,respondents using applicable provider branch channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Red Bull Mobile
+DS01,Branch satisfaction,73,%,respondents using applicable provider branch channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam Mobile
+DS01,Call-center satisfaction,77,%,respondents using applicable provider call-center channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,stc
+DS01,Call-center satisfaction,79,%,respondents using applicable provider call-center channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Mobily
+DS01,Call-center satisfaction,77,%,respondents using applicable provider call-center channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Zain
+DS01,Call-center satisfaction,65,%,respondents using applicable provider call-center channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam
+DS01,Call-center satisfaction,70,%,respondents using applicable provider call-center channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,GO Telecom
+DS01,Call-center satisfaction,81,%,respondents using applicable provider call-center channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Beyond ONE
+DS01,Call-center satisfaction,77,%,respondents using applicable provider call-center channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Lebara
+DS01,Call-center satisfaction,66,%,respondents using applicable provider call-center channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Red Bull Mobile
+DS01,Call-center satisfaction,71,%,respondents using applicable provider call-center channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam Mobile
+DS01,Digital-channel satisfaction,81,%,respondents using applicable provider digital channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,stc
+DS01,Digital-channel satisfaction,79,%,respondents using applicable provider digital channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Mobily
+DS01,Digital-channel satisfaction,80,%,respondents using applicable provider digital channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Zain
+DS01,Digital-channel satisfaction,73,%,respondents using applicable provider digital channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam
+DS01,Digital-channel satisfaction,73,%,respondents using applicable provider digital channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,GO Telecom
+DS01,Digital-channel satisfaction,81,%,respondents using applicable provider digital channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Beyond ONE
+DS01,Digital-channel satisfaction,79,%,respondents using applicable provider digital channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Lebara
+DS01,Digital-channel satisfaction,67,%,respondents using applicable provider digital channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Red Bull Mobile
+DS01,Digital-channel satisfaction,75,%,respondents using applicable provider digital channel,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam Mobile
+DS01,Service quality — Mobile voice,81,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,stc
+DS01,Service quality — Dedicated data,76,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,stc
+DS01,Service quality — Bundled services,82,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,stc
+DS01,Service quality — Fixed broadband,71,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,stc
+DS01,Service quality — Mobile voice,80,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Mobily
+DS01,Service quality — Dedicated data,79,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Mobily
+DS01,Service quality — Bundled services,81,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Mobily
+DS01,Service quality — Fixed broadband,79,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Mobily
+DS01,Service quality — Mobile voice,79,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Zain
+DS01,Service quality — Dedicated data,80,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Zain
+DS01,Service quality — Bundled services,79,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Zain
+DS01,Service quality — Fixed broadband,73,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Zain
+DS01,Service quality — Bundled services,70,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam
+DS01,Service quality — Fixed broadband,68,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam
+DS01,Service quality — Fixed broadband,58,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,GO Telecom
+DS01,Service quality — Mobile voice,79,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Beyond ONE
+DS01,Service quality — Dedicated data,79,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Beyond ONE
+DS01,Service quality — Bundled services,77,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Beyond ONE
+DS01,Service quality — Bundled services,75,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Lebara
+DS01,Service quality — Bundled services,65,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Red Bull Mobile
+DS01,Service quality — Mobile voice,73,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam Mobile
+DS01,Service quality — Dedicated data,60,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam Mobile
+DS01,Service quality — Bundled services,70,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam Mobile
+DS01,Value for money — Mobile voice,75,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,stc
+DS01,Value for money — Dedicated data,72,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,stc
+DS01,Value for money — Bundled services,78,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,stc
+DS01,Value for money — Fixed broadband,71,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,stc
+DS01,Value for money — Mobile voice,78,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Mobily
+DS01,Value for money — Dedicated data,78,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Mobily
+DS01,Value for money — Bundled services,80,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Mobily
+DS01,Value for money — Fixed broadband,71,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Mobily
+DS01,Value for money — Mobile voice,78,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Zain
+DS01,Value for money — Dedicated data,80,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Zain
+DS01,Value for money — Bundled services,82,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Zain
+DS01,Value for money — Fixed broadband,78,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Zain
+DS01,Value for money — Bundled services,85,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam
+DS01,Value for money — Fixed broadband,69,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam
+DS01,Value for money — Fixed broadband,71,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,GO Telecom
+DS01,Value for money — Mobile voice,81,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Beyond ONE
+DS01,Value for money — Dedicated data,83,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Beyond ONE
+DS01,Value for money — Bundled services,82,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Beyond ONE
+DS01,Value for money — Bundled services,82,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Lebara
+DS01,Value for money — Bundled services,81,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Red Bull Mobile
+DS01,Value for money — Mobile voice,88,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam Mobile
+DS01,Value for money — Dedicated data,87,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam Mobile
+DS01,Value for money — Bundled services,88,%,provider survey respondents in applicable service class,2025,Kingdom of Saudi Arabia,Official CST CX Index 2025 indexed report content,,Salam Mobile

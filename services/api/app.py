@@ -5,6 +5,7 @@ import os
 import secrets
 import sqlite3
 import uuid
+import csv
 from contextlib import asynccontextmanager, closing
 from pathlib import Path
 from typing import Literal
@@ -36,7 +37,7 @@ def query(sql, params=()):
 
 class Experiment(BaseModel):
     model_config = ConfigDict(extra="forbid")
-    preset: Literal["pilgrims","tourists","students","gamers","families","small_business"] = "pilgrims"
+    preset: Literal["pilgrims","tourists","students","gamers","families","small_business","saudi_general_consumers"] = "pilgrims"
     size: Literal[100,500,1000,5000,10000] = 100
     seed: int = Field(default=2026,ge=0,le=2147483647)
 
@@ -44,8 +45,9 @@ class Experiment(BaseModel):
 DEPARTMENTS = {
     "hajj_umrah": "Hajj & Umrah Services", "finance": "Finance", "accounting": "Accounting",
     "network": "Network", "product": "Product", "customer_experience": "Customer Experience",
-    "compliance": "Compliance", "executive": "Executive Boardroom",
+    "compliance": "Legal & Compliance", "executive": "Executive Boardroom",
 }
+DATA_DESTINATIONS = {**DEPARTMENTS, "marketing": "Marketing & Commercial", "data_science": "Data Science & AI"}
 
 class PassportCreate(BaseModel):
     model_config = ConfigDict(extra="forbid")
@@ -169,10 +171,22 @@ async def lifespan(app):
             CREATE TABLE IF NOT EXISTS ai_audit(id INTEGER PRIMARY KEY AUTOINCREMENT, event_type TEXT NOT NULL, tool_name TEXT, valid INTEGER, created INTEGER NOT NULL DEFAULT(unixepoch()));
             CREATE TABLE IF NOT EXISTS opportunity_audit(id INTEGER PRIMARY KEY AUTOINCREMENT, opportunity_id TEXT NOT NULL, actor TEXT NOT NULL, action TEXT NOT NULL, detail_json TEXT NOT NULL, created INTEGER NOT NULL DEFAULT(unixepoch()));
             CREATE TABLE IF NOT EXISTS customer_outcome_plans(opportunity_id TEXT PRIMARY KEY, owner_department TEXT NOT NULL, cohort TEXT NOT NULL, hypothesis TEXT NOT NULL, measures_json TEXT NOT NULL, success_threshold TEXT NOT NULL, duration_days INTEGER NOT NULL, status TEXT NOT NULL, updated INTEGER NOT NULL DEFAULT(unixepoch()), FOREIGN KEY(opportunity_id) REFERENCES opportunities(id));
+            CREATE TABLE IF NOT EXISTS dataset_intelligence_routes(dataset_id TEXT NOT NULL, department TEXT NOT NULL, source_url TEXT NOT NULL, title TEXT NOT NULL, payload_json TEXT NOT NULL, routed_at INTEGER NOT NULL DEFAULT(unixepoch()), PRIMARY KEY(dataset_id,department));
         """)
         opp_cols={column[1] for column in db.execute("PRAGMA table_info(opportunities)")}
         if "evidence_type" not in opp_cols: db.execute("ALTER TABLE opportunities ADD COLUMN evidence_type TEXT NOT NULL DEFAULT 'research_hypothesis'")
         db.execute("UPDATE experiments SET status='recovering',stage=NULL WHERE status='running'")
+        manifest_path = REPO / "data/saudi-open-data/manifests/dataset_manifest.json"
+        if manifest_path.exists():
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            db.execute("DELETE FROM dataset_intelligence_routes")
+            for dataset in manifest.get("datasets", []):
+                for department in dataset.get("assigned_departments", []):
+                    if department not in DATA_DESTINATIONS: continue
+                    payload = {"dataset_id":dataset["id"],"normalized_file":dataset["normalized_file"],"reporting_period":dataset.get("reporting_period"),
+                               "geographic_coverage":dataset.get("geographic_coverage"),"limitations":dataset.get("limitations"),"evidence_class":"OFFICIAL_STATISTICAL_EXTRACT"}
+                    db.execute("INSERT INTO dataset_intelligence_routes(dataset_id,department,source_url,title,payload_json) VALUES(?,?,?,?,?)",
+                               (dataset["id"],department,dataset["source_url"],dataset["title"],json.dumps(payload,ensure_ascii=False)))
     task=asyncio.create_task(worker())
     try:
         yield
@@ -183,6 +197,40 @@ async def lifespan(app):
 
 app=FastAPI(title="MIRAYA Experiment Service",lifespan=lifespan)
 _assistant = None
+
+@app.get("/saudi-data/catalog")
+def saudi_data_catalog(access=Depends(role)):
+    """Official manifest plus persistent, explainable department route counts."""
+    path=REPO/"data/saudi-open-data/manifests/dataset_manifest.json"
+    if not path.exists(): return {"datasets":[],"status":"unavailable"}
+    manifest=json.loads(path.read_text(encoding="utf-8"))
+    routes=query("SELECT dataset_id,department,source_url,title,routed_at,payload_json FROM dataset_intelligence_routes ORDER BY dataset_id,department")
+    for r in routes:
+        r["department_name"]=DATA_DESTINATIONS.get(r["department"],r["department"])
+        r["metadata"]=json.loads(r.pop("payload_json"))
+    return {"datasets":manifest.get("datasets",[]),"acquisition_status":manifest.get("acquisition_status"),"routes":routes}
+
+@app.get("/saudi-data/routes")
+def saudi_data_routes():
+    routes=query("SELECT dataset_id,department,source_url,title,routed_at,payload_json FROM dataset_intelligence_routes ORDER BY dataset_id,department")
+    for item in routes:
+        item["department_name"]=DATA_DESTINATIONS.get(item["department"],item["department"])
+        item["metadata"]=json.loads(item.pop("payload_json"))
+    return {"routes":routes,"destinations":DATA_DESTINATIONS}
+
+@app.get("/saudi-data/{dataset_id}")
+def saudi_data_rows(dataset_id:str,access=Depends(role)):
+    """Read-only, schema-selected CSV rows from the official-data registry."""
+    path=REPO/"data/saudi-open-data/manifests/dataset_manifest.json"
+    if not path.exists(): raise HTTPException(404,"Saudi dataset registry unavailable")
+    manifest=json.loads(path.read_text(encoding="utf-8"))
+    dataset=next((d for d in manifest.get("datasets",[]) if d.get("id")==dataset_id),None)
+    if dataset is None: raise HTTPException(404,"Saudi dataset not found")
+    file_name=dataset.get("normalized_file","")
+    if Path(file_name).name!=file_name or not file_name.endswith(".csv"): raise HTTPException(500,"Invalid dataset registry entry")
+    csv_path=REPO/"data/saudi-open-data/processed"/file_name
+    with csv_path.open(encoding="utf-8-sig",newline="") as f: rows=list(csv.DictReader(f))
+    return {"dataset":dataset,"rows":rows,"read_only":True,"evidence_class":"OFFICIAL_STATISTICAL_EXTRACT"}
 
 def assistant_service():
     """Load MIM-1 on demand; the pre-existing deterministic application remains available on failure."""
@@ -352,7 +400,7 @@ def landing():
     return FileResponse(REPO / "index.html")
 
 
-for directory in ("assets", "lab", "src", "demo"):
+for directory in ("assets", "lab", "src", "demo", "data/saudi-open-data"):
     if (REPO / directory).is_dir():
         app.mount("/" + directory, StaticFiles(directory=REPO / directory, html=True), name=directory)
 

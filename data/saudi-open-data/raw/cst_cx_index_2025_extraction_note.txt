@@ -1,0 +1,5 @@
+Official source: https://www.cst.gov.sa/knowledge-center/reports/cx-index-2025
+Title: Telecom User Experience Indicators Report (CX Index 2025)
+Publisher: CST
+Reporting period: field surveys during 2025; official publication dated 12 July 2026.
+The normalized CSV values are transcribed from indexed official report page content. Direct HTTP page retrieval returned a generic CST shell, so this note is provenance only and is not the original report. NA service/provider combinations are left absent. See processed/01_customer_experience.csv and metadata/DS01.json.

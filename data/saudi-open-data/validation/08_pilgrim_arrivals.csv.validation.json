@@ -1,0 +1,15 @@
+{
+  "dataset_id": "DS08",
+  "normalized_file": "08_pilgrim_arrivals.csv",
+  "records": 6,
+  "exact_duplicates": 0,
+  "missing_by_column": {
+    "notes": 6
+  },
+  "provenance_fields": "pass",
+  "cross_field_checks": "pass",
+  "source_hash_check": "pass",
+  "errors": [],
+  "status": "pass",
+  "checked_on": "2026-12-07"
+}

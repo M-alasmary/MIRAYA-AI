@@ -1,0 +1,51 @@
+{
+  "id": "DS09",
+  "title": "Household Income and Consumption Expenditure Survey Publication 2023",
+  "title_ar": "نشرة إحصاءات دخل وإنفاق الأسرة 2023",
+  "publisher": "General Authority for Statistics (GASTAT)",
+  "source_url": "https://www.stats.gov.sa/documents/20117/0/Household%2BIncome%2Band%2BConsumption%2BExpenditure%2BSurvey23%2BEN.pdf/c289343c-4af7-7f49-a8c5-9d8c56a91586",
+  "direct_download_url": "https://www.stats.gov.sa/documents/20117/0/Household%2BIncome%2Band%2BConsumption%2BExpenditure%2BSurvey23%2BEN.pdf/c289343c-4af7-7f49-a8c5-9d8c56a91586",
+  "publication_date": "2024",
+  "reporting_period": "2023",
+  "retrieval_date": "2026-12-07",
+  "license": "GASTAT terms of use; confirm reuse terms for redistribution",
+  "file_format": "PDF source; CSV extract",
+  "record_count": 7,
+  "column_definitions": {
+    "dataset_id": "dataset id",
+    "indicator": "indicator",
+    "value": "value",
+    "unit": "unit",
+    "population_denominator": "population denominator",
+    "reporting_period": "reporting period",
+    "geography": "geography",
+    "source_table": "source table",
+    "notes": "notes"
+  },
+  "measurement_units": [
+    "% of household final monetary consumption expenditure",
+    "SAR / household / month",
+    "households"
+  ],
+  "population_denominator": "Households in the 2023 survey unless otherwise stated",
+  "geographic_coverage": "Kingdom of Saudi Arabia",
+  "raw_file": "gastat_household_income_expenditure_2023.pdf",
+  "missing_values": [],
+  "data_quality_assessment": "Published national-level survey estimates; sample size and economic concepts documented by GASTAT.",
+  "limitations": "Not provider revenues or costs. Information and communication category is broader than telecom. Regional income/expenditure breakdown not included in this extract.",
+  "assigned_departments": [
+    "finance",
+    "accounting",
+    "product",
+    "data_science",
+    "executive"
+  ],
+  "supported_simulation_configurations": [
+    "affordability_constrained",
+    "saudi_general_consumers"
+  ],
+  "normalized_file": "09_household_expenditure.csv",
+  "language": "en",
+  "normalized_sha256": "5828668130e33aac302b3dfd0a99fc70c7a90148a0ff22727ce7bd1f18314b4c",
+  "raw_sha256": "fa56f8a23f27f4f9df5d12ee147fbd415179e3102ec6047b080d40828997a884"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "DS01",
+  "title": "Telecommunications User Experience Indicators CX Index 2025",
+  "title_ar": "تقرير مؤشرات تجربة المستخدمين في قطاع الاتصالات CX Index 2025",
+  "publisher": "Communications, Space and Technology Commission (CST)",
+  "source_url": "https://www.cst.gov.sa/knowledge-center/reports/cx-index-2025",
+  "direct_download_url": null,
+  "publication_date": "2026-07-12",
+  "reporting_period": "Field surveys during 2025",
+  "retrieval_date": "2026-12-07",
+  "license": "CST website terms; verify reuse terms",
+  "file_format": "Official indexed report content; normalized CSV extract",
+  "record_count": 109,
+  "column_definitions": {
+    "dataset_id": "dataset id",
+    "indicator": "indicator",
+    "value": "value",
+    "unit": "unit",
+    "population_denominator": "population denominator",
+    "reporting_period": "reporting period",
+    "geography": "geography",
+    "source_table": "source table",
+    "notes": "notes",
+    "provider": "provider"
+  },
+  "measurement_units": [
+    "%",
+    "complaints / 100,000 subscriptions",
+    "points"
+  ],
+  "population_denominator": "Indicator- and service-specific survey respondents or subscriptions, stated per row",
+  "geographic_coverage": "Kingdom of Saudi Arabia; nine providers stated by CST",
+  "missing_values": [
+    "Channel and service-class figures shown as NA by the report are omitted, not imputed"
+  ],
+  "data_quality_assessment": "Provider-level core indicators, channels, service quality and value-for-money values transcribed from CST official indexed report content; provider and service-class labels retained.",
+  "limitations": "The official page's underlying downloadable file was not retrievable through direct HTTP and the saved generic shell is not the report. This extract uses content indexed from CST's official report page. Provider aggregates may cover different applicable service classes; do not treat channel/user denominators as identical. Missing NA cells are not imputed.",
+  "assigned_departments": [
+    "customer_experience",
+    "product",
+    "marketing",
+    "compliance",
+    "executive",
+    "data_science"
+  ],
+  "supported_simulation_configurations": [
+    "customer_experience_benchmarking"
+  ],
+  "normalized_file": "01_customer_experience.csv",
+  "language": "en",
+  "normalized_sha256": "dd6665dc6873caefbd4a091fb7e5ede368b57b8b031f93100c6c324312f07de5"
+}

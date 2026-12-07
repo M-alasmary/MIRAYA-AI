@@ -1,0 +1,8 @@
+﻿dataset_id,indicator,value,unit,population_denominator,reporting_period,geography,source_table,notes
+DS09,Average monthly household disposable income,11839,SAR / household / month,Households in 2023 survey,2023,Kingdom of Saudi Arabia,Published indicator,
+DS09,Average monthly household consumption expenditure,10884,SAR / household / month,Households in 2023 survey,2023,Kingdom of Saudi Arabia,Published indicator,
+DS09,Average monthly household final monetary consumption expenditure,9426,SAR / household / month,Households in 2023 survey,2023,Kingdom of Saudi Arabia,Published indicator,
+DS09,Saudi average monthly household disposable income,18056,SAR / household / month,Saudi households in 2023 survey,2023,Kingdom of Saudi Arabia,Published indicator,
+DS09,Non-Saudi average monthly household disposable income,5428,SAR / household / month,Non-Saudi households in 2023 survey,2023,Kingdom of Saudi Arabia,Published indicator,
+DS09,Information and communication share of household final monetary consumption expenditure,5.1,% of household final monetary consumption expenditure,Households in 2023 survey,2023,Kingdom of Saudi Arabia,Published indicator,Published COICOP category; not telecom-only spend.
+DS09,Household survey sample size,122325,households,Households sampled from Saudi Census 2022 frame,2023,Kingdom of Saudi Arabia,Published indicator,

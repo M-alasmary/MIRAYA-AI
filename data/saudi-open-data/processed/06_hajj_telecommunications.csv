@@ -1,0 +1,12 @@
+﻿dataset_id,indicator,value,unit,population_denominator,reporting_period,geography,source_table,notes
+DS06,Voice calls during Hajj season,181.2,million calls,Local and international calls in Makkah and Holy Sites,2025 / 1446H,Kingdom of Saudi Arabia,CST Hajj season telecom indicators,CST source reports over 181.2 million; value stored as the published lower-bound figure.
+DS06,Average daily mobile data consumption per user,1259,MB / user / day,Users during Hajj season; CST source denominator,2025 / 1446H,Kingdom of Saudi Arabia,CST Hajj season telecom indicators,
+DS06,Mobile internet speed during Hajj season,297,Mbps,CST network performance measure during Hajj season,2025 / 1446H,Kingdom of Saudi Arabia,CST Hajj season telecom indicators,
+DS06,Mobile internet speed increase versus previous Hajj,32,%,CST network performance measure versus previous Hajj season,2025 / 1446H,Kingdom of Saudi Arabia,CST Hajj season telecom indicators,
+DS06,Local calls on Eid al-Adha,19.1,million calls,Calls in Makkah and Holy Sites on 7 June 2025,2025-06-07,Kingdom of Saudi Arabia,CST Eid al-Adha Hajj indicators,
+DS06,International calls on Eid al-Adha,3.2,million calls,Calls in Makkah and Holy Sites on 7 June 2025,2025-06-07,Kingdom of Saudi Arabia,CST Eid al-Adha Hajj indicators,
+DS06,Mobile internet download speed on Eid al-Adha,299,Mbps,CST measure in Makkah and Holy Sites,2025-06-07,Kingdom of Saudi Arabia,CST Eid al-Adha Hajj indicators,
+DS06,Daily data consumption per capita on Eid al-Adha,1229,MB / person / day,CST measure in Makkah and Holy Sites,2025-06-07,Kingdom of Saudi Arabia,CST Eid al-Adha Hajj indicators,
+DS06,"5G coverage in Makkah, Madinah and Holy Sites",99,% coverage,CST reported coverage in named locations,2025 Hajj preparations,Kingdom of Saudi Arabia,CST Hajj preparations,Preparation-period reported indicator.
+DS06,"4G coverage in Makkah, Madinah and Holy Sites",>99,% coverage,CST reported coverage in named locations,2025 Hajj preparations,Kingdom of Saudi Arabia,CST Hajj preparations,"CST wording is exceeded 99%; preserved as string lower-bound, not converted to exactly 99%."
+DS06,"Wi-Fi access points across Makkah, Madinah and Holy Sites",10500,access points (more than),CST preparations across named locations,2025 Hajj preparations,Kingdom of Saudi Arabia,CST Hajj preparations,"CST reports more than 10,500; preserved as lower-bound description."

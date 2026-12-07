@@ -67,6 +67,22 @@ class EnterpriseWorkflowTests(unittest.TestCase):
         viewer={"Authorization":"Bearer test-viewer"}
         self.assertEqual(self.client.post(f"/opportunities/from-experiment/{self.experiment}",headers=viewer,json={"title":"A valid title","customer_evidence":"Sufficiently long evidence."}).status_code,403)
 
+    def test_saudi_dataset_catalog_rows_and_persistent_routing(self):
+        catalog=self.client.get("/saudi-data/catalog",headers=self.headers)
+        self.assertEqual(catalog.status_code,200)
+        self.assertEqual(catalog.json()["acquisition_status"]["normalized_tables"],10)
+        self.assertEqual(catalog.json()["acquisition_status"]["distinct_official_source_products"],8)
+        routes=self.client.get("/saudi-data/routes")
+        self.assertEqual(routes.status_code,200)
+        self.assertTrue(any(x["department"]=="marketing" for x in routes.json()["routes"]))
+        self.assertTrue(any(x["department"]=="data_science" for x in routes.json()["routes"]))
+        self.assertEqual(self.client.get("/saudi-data/DS03").status_code,401)
+        rows=self.client.get("/saudi-data/DS03",headers=self.headers)
+        self.assertEqual(rows.status_code,200)
+        self.assertEqual(len(rows.json()["rows"]),17)
+        self.assertTrue(rows.json()["read_only"])
+        self.assertEqual(self.client.get("/saudi-data/unknown",headers=self.headers).status_code,404)
+
     def test_outcome_plan_requires_decision_and_persists_measures(self):
         p=self.create(); key=p["id"]
         payload={"owner_department":"hajj_umrah","cohort":"Consenting research participants","hypothesis":"Multilingual onboarding may improve comprehension.","measures":["activation","comprehension"],"success_threshold":"Pre-register with study owner","duration_days":30,"status":"draft"}

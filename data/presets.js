@@ -125,4 +125,33 @@ export const PRESETS = {
   },
 };
 
+// A Saudi national reference configuration. Only these explicitly named
+// digital-use marginals come from GASTAT 2025. They are sampled independently:
+// no age, gender, income, region or household correlations are inferred.
+// All other customer, budget, group, language and choice parameters remain
+// illustrative assumptions inherited from the existing family research preset.
+const saudi = JSON.parse(JSON.stringify(PRESETS.families));
+Object.assign(saudi, {
+  id: 'saudi_general_consumers',
+  label: 'Saudi General Consumers · official digital-use margins',
+  labelAr: 'المستهلكون في السعودية · مؤشرات الاستخدام الرقمية الرسمية',
+  segment: 'saudi_general_consumer',
+  description: 'Synthetic national research cohort with independent GASTAT 2025 digital-use marginals. All non-digital traits remain illustrative assumptions.',
+  markets: [{ id: 'saudi_national', label: 'Saudi national reference (equal geographic weighting not asserted)', weight: 1,
+    langs: { ar: 0.85, en: 0.15 }, budgetMedian: 90, esimRate: 0.5, literacyMean: 0.7 }],
+  // Scenario assumptions only; official public distributions were not acquired.
+  group: { ...PRESETS.families.group, sizeMean: 3.6 },
+  data: { ...PRESETS.families.data, dailyMedianGB: 1.5 },
+  officialDigitalProfile: {
+    sourceDatasetId: 'DS03', reportingPeriod: '2025', population: 'individuals aged 15–74',
+    independentMarginals: {
+      internetUse: 0.990, homeInternetUse: 0.987, internetOnTheMove: 0.487,
+      dailyInternetUse: 0.968, mobilePhoneInternetUse: 0.984,
+      onlineVideoUse: 0.794, internetGaming: 0.115,
+      socialMediaUseAmongInternetUsers: 0.962, onlinePurchasing: 0.710,
+    },
+  },
+});
+PRESETS.saudi_general_consumers = saudi;
+
 export const PRESET_LIST = Object.values(PRESETS).map((p) => ({ id: p.id, label: p.label, labelAr: p.labelAr, context: p.context, description: p.description }));

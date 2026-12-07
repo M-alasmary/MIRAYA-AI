@@ -1,0 +1,159 @@
+{
+  "checked_on": "2026-12-07",
+  "datasets": 10,
+  "passed": 10,
+  "failed": 0,
+  "status": "pass",
+  "reports": [
+    {
+      "dataset_id": "DS03",
+      "normalized_file": "03_ict_behavior.csv",
+      "records": 17,
+      "exact_duplicates": 0,
+      "missing_by_column": {
+        "notes": 17
+      },
+      "provenance_fields": "pass",
+      "cross_field_checks": "pass",
+      "source_hash_check": "pass",
+      "errors": [],
+      "status": "pass",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "dataset_id": "DS02",
+      "normalized_file": "02_internet_usage.csv",
+      "records": 19,
+      "exact_duplicates": 0,
+      "missing_by_column": {
+        "notes": 19
+      },
+      "provenance_fields": "pass",
+      "cross_field_checks": "pass",
+      "source_hash_check": "pass",
+      "errors": [],
+      "status": "pass",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "dataset_id": "DS01",
+      "normalized_file": "01_customer_experience.csv",
+      "records": 109,
+      "exact_duplicates": 0,
+      "missing_by_column": {
+        "notes": 109
+      },
+      "provenance_fields": "pass",
+      "cross_field_checks": "pass",
+      "source_hash_check": "pass",
+      "errors": [],
+      "status": "pass",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "dataset_id": "DS07",
+      "normalized_file": "07_pilgrim_population.csv",
+      "records": 7,
+      "exact_duplicates": 0,
+      "missing_by_column": {
+        "notes": 6
+      },
+      "provenance_fields": "pass",
+      "cross_field_checks": "pass",
+      "source_hash_check": "pass",
+      "errors": [],
+      "status": "pass",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "dataset_id": "DS08",
+      "normalized_file": "08_pilgrim_arrivals.csv",
+      "records": 6,
+      "exact_duplicates": 0,
+      "missing_by_column": {
+        "notes": 6
+      },
+      "provenance_fields": "pass",
+      "cross_field_checks": "pass",
+      "source_hash_check": "pass",
+      "errors": [],
+      "status": "pass",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "dataset_id": "DS06",
+      "normalized_file": "06_hajj_telecommunications.csv",
+      "records": 11,
+      "exact_duplicates": 0,
+      "missing_by_column": {
+        "notes": 7
+      },
+      "provenance_fields": "pass",
+      "cross_field_checks": "pass",
+      "source_hash_check": "pass",
+      "errors": [],
+      "status": "pass",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "dataset_id": "DS09",
+      "normalized_file": "09_household_expenditure.csv",
+      "records": 7,
+      "exact_duplicates": 0,
+      "missing_by_column": {
+        "notes": 6
+      },
+      "provenance_fields": "pass",
+      "cross_field_checks": "pass",
+      "source_hash_check": "pass",
+      "errors": [],
+      "status": "pass",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "dataset_id": "DS10",
+      "normalized_file": "10_regulatory_violations.csv",
+      "records": 14,
+      "exact_duplicates": 0,
+      "missing_by_column": {
+        "notes": 14
+      },
+      "provenance_fields": "pass",
+      "cross_field_checks": "pass",
+      "source_hash_check": "pass",
+      "errors": [],
+      "status": "pass",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "dataset_id": "DS04",
+      "normalized_file": "04_regional_ict.csv",
+      "records": 13,
+      "exact_duplicates": 0,
+      "missing_by_column": {
+        "notes": 13
+      },
+      "provenance_fields": "pass",
+      "cross_field_checks": "pass",
+      "source_hash_check": "pass",
+      "errors": [],
+      "status": "pass",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "dataset_id": "DS05",
+      "normalized_file": "05_network_performance.csv",
+      "records": 15,
+      "exact_duplicates": 0,
+      "missing_by_column": {
+        "notes": 15
+      },
+      "provenance_fields": "pass",
+      "cross_field_checks": "pass",
+      "source_hash_check": "pass",
+      "errors": [],
+      "status": "pass",
+      "checked_on": "2026-12-07"
+    }
+  ]
+}

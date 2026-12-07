@@ -119,6 +119,8 @@ export function generatePopulation(cfg) {
         roamingDailySAR: market.roamingDailySAR || 0,
         device, esimCapable,
         digitalLiteracy: round(literacy, 3),
+        ...(p.officialDigitalProfile ? { digitalProfile: Object.fromEntries(Object.entries(p.officialDigitalProfile.independentMarginals)
+          .map(([indicator, rate]) => [indicator, pop.bernoulli(rate)])) } : {}),
         accessibilityNeed: pop.bernoulli(p.accessibilityByAge[ageBand] ?? 0.05),
         supportPref: literacy < 0.4 ? 'in_person' : literacy < 0.7 ? 'hotline' : 'digital',
         brandLoyalty: round(clamp(pop.betaMean(p.brandLoyaltyMean, 6), 0, 1), 3),
@@ -156,13 +158,14 @@ export function generatePopulation(cfg) {
       dailyDemandGB: round(members.reduce((s, i) => s + twins[i].dailyDataGB, 0), 3),
       sharedBudget: round(tot, 2), synthetic: true });
   }
-  const cohortHash = hashValue(twins.map((t) => [t.id, t.budget, t.dailyDataGB, t.lang, t.tripDays, t.esimCapable, t.groupId]));
+  const cohortHash = hashValue(twins.map((t) => [t.id, t.budget, t.dailyDataGB, t.lang, t.tripDays, t.esimCapable, t.groupId, ...(t.digitalProfile ? [t.digitalProfile] : [])]));
   return {
     twins, groups,
     meta: {
       generator: POPULATION_VERSION, preset: p.id, presetLabel: p.label, segment: p.segment, context: p.context,
       size: N, seed: cfg.seed, overrides: cfg.overrides || {}, cohortHash, synthetic: true, naming: p.naming, catalog: p.catalog,
       assumptions: describeAssumptions(p),
+      officialDigitalProfile: p.officialDigitalProfile || null,
     },
   };
 }
@@ -175,7 +178,7 @@ export function describeAssumptions(p) {
     `Daily data demand: log-normal, median ${p.data.dailyMedianGB} GB, log-sd ${p.data.sigma}; older twins use ~25% less.`,
     `Budget: log-normal around market median, log-sd ${p.budget.sigma}${p.context === 'traveler' ? '; scaled with trip length' : ''}.`,
     `Price sensitivity mean ${p.priceSensMean}, falling with relative budget. Reliability preference mean ${p.reliabilityPrefMean}.`,
-    'All values are illustrative assumptions for hypothesis exploration — not measured customer statistics.',
+    p.officialDigitalProfile ? `Independent official digital-use marginals from ${p.officialDigitalProfile.sourceDatasetId} (${p.officialDigitalProfile.reportingPeriod}, ${p.officialDigitalProfile.population}) are sampled independently per field; no cross-indicator correlation is inferred.` : 'All values are illustrative assumptions for hypothesis exploration — not measured customer statistics.',
   ];
 }
 
@@ -185,6 +188,7 @@ export function summarizePopulation(popl) {
   const by = (key) => { const m = {}; for (const t of twins) m[t[key]] = (m[t[key]] || 0) + 1; return m; };
   const budgets = twins.map((t) => t.budget), data = twins.map((t) => t.dailyDataGB);
   const gs = groups.map((g) => g.size);
+  const digitalKeys = Object.keys(twins[0]?.digitalProfile || {});
   return {
     n: twins.length, groups: groups.length,
     markets: by('market'), languages: by('lang'), ageBands: by('ageBand'), devices: by('device'), spendingBands: by('spendingBand'),
@@ -193,6 +197,7 @@ export function summarizePopulation(popl) {
     lowLiteracyShare: round(mean(twins.map((t) => (t.digitalLiteracy < 0.4 ? 1 : 0))), 3),
     budget: { p10: round(quantile(budgets, 0.1), 1), p50: round(quantile(budgets, 0.5), 1), p90: round(quantile(budgets, 0.9), 1), mean: round(mean(budgets), 1) },
     dailyData: { p10: round(quantile(data, 0.1), 2), p50: round(quantile(data, 0.5), 2), p90: round(quantile(data, 0.9), 2) },
+    ...(digitalKeys.length ? { officialDigitalProfile: Object.fromEntries(digitalKeys.map((k) => [k, round(mean(twins.map((t) => t.digitalProfile[k] ? 1 : 0)), 3)])) } : {}),
     tripDays: { p25: quantile(twins.map((t) => t.tripDays), 0.25), p50: quantile(twins.map((t) => t.tripDays), 0.5), p75: quantile(twins.map((t) => t.tripDays), 0.75) },
     groupSize: { mean: round(mean(gs), 2), p50: quantile(gs, 0.5), p75: quantile(gs, 0.75), max: Math.max(...gs), soloShare: round(gs.filter((s) => s === 1).length / gs.length, 3) },
   };

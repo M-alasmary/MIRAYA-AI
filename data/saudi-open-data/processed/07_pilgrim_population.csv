@@ -1,0 +1,8 @@
+﻿dataset_id,indicator,value,unit,population_denominator,reporting_period,geography,source_table,notes
+DS07,Total pilgrims,1673230,pilgrims,All pilgrims recorded for Hajj 1446H/2025,2025 / 1446H,Kingdom of Saudi Arabia,Published indicator,
+DS07,External pilgrims,1506576,pilgrims,All pilgrims recorded for Hajj 1446H/2025,2025 / 1446H,Kingdom of Saudi Arabia,Published indicator,
+DS07,Internal pilgrims,166654,pilgrims,All pilgrims recorded for Hajj 1446H/2025,2025 / 1446H,Kingdom of Saudi Arabia,Published indicator,
+DS07,Male pilgrims,877841,pilgrims,All pilgrims recorded for Hajj 1446H/2025,2025 / 1446H,Kingdom of Saudi Arabia,Published indicator,
+DS07,Female pilgrims,795389,pilgrims,All pilgrims recorded for Hajj 1446H/2025,2025 / 1446H,Kingdom of Saudi Arabia,Published indicator,
+DS07,Nationalities represented,171,nationalities (approximately),External pilgrims recorded,2025 / 1446H,Kingdom of Saudi Arabia,Published indicator,Publication says approximately 171.
+DS07,Workers in Hajj season,420070,workers,"Public, private and security sectors in holy sites",2025 / 1446H,Kingdom of Saudi Arabia,Published indicator,

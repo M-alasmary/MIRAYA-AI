@@ -38,3 +38,9 @@ The official Business and Technical scorecards are separate 100-point scales. Th
 
 ## What would change the evidence status?
 An appropriately consented study with pre-agreed measures for activation, comprehension, support and accessibility, plus documented business, finance, accounting, network, product and governance review.
+
+## What Saudi official data are included?
+The Observatory has ten normalized topic tables representing eight distinct official source products. Three GASTAT publications are preserved as raw PDFs; some CST material is sourced from official indexed report content because direct report downloads were inaccessible. Provider-level CST CX values are transcribed from its official indexed report. The CST violations extract is limited to its indexed summary. All tables carry source and reporting-period context and are research evidence, not customer records.
+
+## Has the data validated the Pilgrim Connect opportunity?
+No. GASTAT records 1,673,230 pilgrims in 2025 and CST reports seasonal mobile usage/performance aggregates. They help define a research context and synthetic scenario; they do not demonstrate need, adoption, attainable revenue or a forecast. A consented customer study is still required.

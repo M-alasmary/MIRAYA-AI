@@ -1,0 +1,530 @@
+{
+  "schema_version": "1.0",
+  "project": "MIRAYA Saudi Open Data",
+  "retrieval_date": "2026-12-07",
+  "datasets": [
+    {
+      "id": "DS03",
+      "title": "ICT Access and Usage Statistics by Households and Individuals 2025",
+      "title_ar": "إحصاءات النفاذ إلى تقنية المعلومات والاتصالات واستخدامها للأسر والأفراد 2025",
+      "publisher": "General Authority for Statistics (GASTAT)",
+      "source_url": "https://www.stats.gov.sa/documents/20117/2435267/ICT%2BAccess%2Band%2BUsage%2B2025-EN.pdf/d91fc7dd-2f2e-ee1a-248c-c8f38102ef01?t=1767603674645",
+      "direct_download_url": "https://www.stats.gov.sa/documents/20117/2435267/ICT%2BAccess%2Band%2BUsage%2B2025-EN.pdf/d91fc7dd-2f2e-ee1a-248c-c8f38102ef01?t=1767603674645",
+      "publication_date": "2026-01-05",
+      "reporting_period": "2025",
+      "retrieval_date": "2026-12-07",
+      "license": "GASTAT terms of use; confirm reuse terms for redistribution",
+      "file_format": "PDF source; CSV extract",
+      "record_count": 17,
+      "column_definitions": {
+        "dataset_id": "dataset id",
+        "indicator": "indicator",
+        "value": "value",
+        "unit": "unit",
+        "population_denominator": "population denominator",
+        "reporting_period": "reporting period",
+        "geography": "geography",
+        "source_table": "source table",
+        "notes": "notes"
+      },
+      "measurement_units": [
+        "% of Saudi individuals",
+        "% of female individuals",
+        "% of individuals",
+        "% of internet users",
+        "% of male individuals",
+        "% of non-Saudi individuals"
+      ],
+      "population_denominator": "Varies by indicator; explicitly recorded per row",
+      "geographic_coverage": "Kingdom of Saudi Arabia; national aggregates in the extracted publication summary",
+      "raw_file": "gastat_ict_access_usage_2025.pdf",
+      "missing_values": [],
+      "data_quality_assessment": "Values transcribed from official GASTAT 2025 publication text; denominator preserved by indicator.",
+      "limitations": "This extract represents only values explicitly stated in the publication summary; it is not the full downloadable tables workbook. Percentages have different denominators as indicated.",
+      "assigned_departments": [
+        "customer_experience",
+        "product",
+        "marketing",
+        "data_science",
+        "network"
+      ],
+      "supported_simulation_configurations": [
+        "saudi_general_consumers",
+        "heavy_mobile_internet_users",
+        "gamers",
+        "digital_shoppers"
+      ],
+      "normalized_file": "03_ict_behavior.csv",
+      "language": "en",
+      "normalized_sha256": "e2d018a60cf90b2e9dbb85783f48869c5f6fce720dcc1a577914029955525ff9",
+      "raw_sha256": "afe627c5251b825b74609885bea036f3f60516aa38132dee9e310bb91f48a4e3"
+    },
+    {
+      "id": "DS02",
+      "title": "Saudi Internet Report 2025",
+      "title_ar": "إنترنت السعودية 2025",
+      "publisher": "Communications, Space and Technology Commission (CST)",
+      "source_url": "https://www.cst.gov.sa/en/knowledge-center/reports/saudi-internet-report-25-dashboard",
+      "direct_download_url": null,
+      "publication_date": "2026",
+      "reporting_period": "2025",
+      "retrieval_date": "2026-12-07",
+      "license": "CST website terms; verify reuse terms",
+      "file_format": "Official dashboard and report statistical extract; CSV",
+      "record_count": 19,
+      "column_definitions": {
+        "dataset_id": "dataset id",
+        "indicator": "indicator",
+        "value": "value",
+        "unit": "unit",
+        "population_denominator": "population denominator",
+        "reporting_period": "reporting period",
+        "geography": "geography",
+        "source_table": "source table",
+        "notes": "notes"
+      },
+      "measurement_units": [
+        "% of age group",
+        "% of internet users",
+        "% of population",
+        "GB / person / month",
+        "Mbps",
+        "ms"
+      ],
+      "population_denominator": "Varies; stated per indicator. Speed measures based on Ookla Speedtest Intelligence data.",
+      "geographic_coverage": "Kingdom of Saudi Arabia; regional table available in source for specified indicators",
+      "missing_values": [],
+      "data_quality_assessment": "Values transcribed from CST 2025 report/dashboard; exact periods and units are preserved. Internal arithmetic for daily-use groups sums to 100%.",
+      "limitations": "The dashboard source page is JS-rendered. Aggregate values are not individual-level behavior. The 53GB definition is CST's reported per-person monthly average; do not infer a user-level distribution.",
+      "assigned_departments": [
+        "customer_experience",
+        "network",
+        "product",
+        "marketing",
+        "data_science",
+        "executive"
+      ],
+      "supported_simulation_configurations": [
+        "saudi_general_consumers",
+        "heavy_mobile_internet_users",
+        "digital_shoppers"
+      ],
+      "normalized_file": "02_internet_usage.csv",
+      "language": "en",
+      "normalized_sha256": "4e752fd3a7c728a60d827427225a297059895e6bdf59f96259872fb1b18fe768"
+    },
+    {
+      "id": "DS01",
+      "title": "Telecommunications User Experience Indicators CX Index 2025",
+      "title_ar": "تقرير مؤشرات تجربة المستخدمين في قطاع الاتصالات CX Index 2025",
+      "publisher": "Communications, Space and Technology Commission (CST)",
+      "source_url": "https://www.cst.gov.sa/knowledge-center/reports/cx-index-2025",
+      "direct_download_url": null,
+      "publication_date": "2026-07-12",
+      "reporting_period": "Field surveys during 2025",
+      "retrieval_date": "2026-12-07",
+      "license": "CST website terms; verify reuse terms",
+      "file_format": "Official indexed report content; normalized CSV extract",
+      "record_count": 109,
+      "column_definitions": {
+        "dataset_id": "dataset id",
+        "indicator": "indicator",
+        "value": "value",
+        "unit": "unit",
+        "population_denominator": "population denominator",
+        "reporting_period": "reporting period",
+        "geography": "geography",
+        "source_table": "source table",
+        "notes": "notes",
+        "provider": "provider"
+      },
+      "measurement_units": [
+        "%",
+        "complaints / 100,000 subscriptions",
+        "points"
+      ],
+      "population_denominator": "Indicator- and service-specific survey respondents or subscriptions, stated per row",
+      "geographic_coverage": "Kingdom of Saudi Arabia; nine providers stated by CST",
+      "missing_values": [
+        "Channel and service-class figures shown as NA by the report are omitted, not imputed"
+      ],
+      "data_quality_assessment": "Provider-level core indicators, channels, service quality and value-for-money values transcribed from CST official indexed report content; provider and service-class labels retained.",
+      "limitations": "The official page's underlying downloadable file was not retrievable through direct HTTP and the saved generic shell is not the report. This extract uses content indexed from CST's official report page. Provider aggregates may cover different applicable service classes; do not treat channel/user denominators as identical. Missing NA cells are not imputed.",
+      "assigned_departments": [
+        "customer_experience",
+        "product",
+        "marketing",
+        "compliance",
+        "executive",
+        "data_science"
+      ],
+      "supported_simulation_configurations": [
+        "customer_experience_benchmarking"
+      ],
+      "normalized_file": "01_customer_experience.csv",
+      "language": "en",
+      "normalized_sha256": "dd6665dc6873caefbd4a091fb7e5ede368b57b8b031f93100c6c324312f07de5"
+    },
+    {
+      "id": "DS07",
+      "title": "Hajj Statistics Publication 2025",
+      "title_ar": "نشرة إحصاءات الحج 2025",
+      "publisher": "General Authority for Statistics (GASTAT)",
+      "source_url": "https://www.stats.gov.sa/documents/20117/2435281/Hajj%2BStatistics%2BPublication%2B2025EN%2B%281%29.pdf/cd9c6a52-fe82-4f4e-69ed-edb60f6ea11c",
+      "direct_download_url": "https://www.stats.gov.sa/documents/20117/2435281/Hajj%2BStatistics%2BPublication%2B2025EN%2B%281%29.pdf/cd9c6a52-fe82-4f4e-69ed-edb60f6ea11c",
+      "publication_date": "2025",
+      "reporting_period": "2025 / 1446H",
+      "retrieval_date": "2026-12-07",
+      "license": "GASTAT terms of use; confirm reuse terms for redistribution",
+      "file_format": "PDF source; CSV extract",
+      "record_count": 7,
+      "column_definitions": {
+        "dataset_id": "dataset id",
+        "indicator": "indicator",
+        "value": "value",
+        "unit": "unit",
+        "population_denominator": "population denominator",
+        "reporting_period": "reporting period",
+        "geography": "geography",
+        "source_table": "source table",
+        "notes": "notes"
+      },
+      "measurement_units": [
+        "nationalities (approximately)",
+        "pilgrims",
+        "workers"
+      ],
+      "population_denominator": "Administrative counts; denominator stated per indicator",
+      "geographic_coverage": "Hajj within the Kingdom; arrival via all entry points",
+      "raw_file": "gastat_hajj_statistics_2025.pdf",
+      "missing_values": [],
+      "data_quality_assessment": "Official administrative statistics from Ministry of Interior records, as described by GASTAT.",
+      "limitations": "Annual snapshot; no individual-level records. Secondary DataSaudi page showed conflicting figures; not merged. The published text has an internal inconsistency in Makkah Route figures; those values are excluded.",
+      "assigned_departments": [
+        "hajj_umrah",
+        "finance",
+        "network",
+        "product",
+        "marketing",
+        "executive",
+        "data_science"
+      ],
+      "supported_simulation_configurations": [
+        "international_pilgrims",
+        "domestic_pilgrims",
+        "pilgrim_arrivals"
+      ],
+      "normalized_file": "07_pilgrim_population.csv",
+      "language": "en",
+      "normalized_sha256": "533064c4be6e6f7b2acf9b145fddbc2ae52d4d07fdcc3da71858feb0831a1b54",
+      "raw_sha256": "e2c5f678e6ee51f12901136420efa0c64f13db90c4d6e078e8a937ff32ae5a25"
+    },
+    {
+      "id": "DS08",
+      "title": "International Pilgrims by Method of Arrival (from Hajj Statistics Publication 2025)",
+      "title_ar": "الحجاج القادمون من الخارج حسب منفذ الوصول",
+      "publisher": "General Authority for Statistics (GASTAT)",
+      "source_url": "https://www.stats.gov.sa/documents/20117/2435281/Hajj%2BStatistics%2BPublication%2B2025EN%2B%281%29.pdf/cd9c6a52-fe82-4f4e-69ed-edb60f6ea11c",
+      "direct_download_url": "https://www.stats.gov.sa/documents/20117/2435281/Hajj%2BStatistics%2BPublication%2B2025EN%2B%281%29.pdf/cd9c6a52-fe82-4f4e-69ed-edb60f6ea11c",
+      "publication_date": "2025",
+      "reporting_period": "2025 / 1446H",
+      "retrieval_date": "2026-12-07",
+      "license": "GASTAT terms of use; confirm reuse terms for redistribution",
+      "file_format": "PDF source; CSV extract",
+      "record_count": 6,
+      "column_definitions": {
+        "dataset_id": "dataset id",
+        "indicator": "indicator",
+        "value": "value",
+        "unit": "unit",
+        "population_denominator": "population denominator",
+        "reporting_period": "reporting period",
+        "geography": "geography",
+        "source_table": "source table",
+        "notes": "notes"
+      },
+      "measurement_units": [
+        "% of external pilgrims",
+        "pilgrims"
+      ],
+      "population_denominator": "External pilgrims only",
+      "geographic_coverage": "Entry ports to the Kingdom",
+      "raw_file": "gastat_hajj_statistics_2025.pdf",
+      "missing_values": [],
+      "data_quality_assessment": "Counts and percentages are published in the same official GASTAT publication; counts sum to 1,506,576.",
+      "limitations": "A distinct statistical table within the same publication, not counted as another original downloaded file. Annual; no origin-country breakdown in this extract.",
+      "assigned_departments": [
+        "hajj_umrah",
+        "network",
+        "product",
+        "marketing",
+        "finance"
+      ],
+      "supported_simulation_configurations": [
+        "international_pilgrims",
+        "pilgrim_arrivals"
+      ],
+      "normalized_file": "08_pilgrim_arrivals.csv",
+      "language": "en",
+      "normalized_sha256": "8f9c6add97cf2ed9811429f1ec57e415b97819e05656d4d356001eca4e72f7ae",
+      "raw_sha256": "e2c5f678e6ee51f12901136420efa0c64f13db90c4d6e078e8a937ff32ae5a25"
+    },
+    {
+      "id": "DS06",
+      "title": "Hajj Season Telecommunications Indicators 2025",
+      "title_ar": "مؤشرات الاتصالات خلال موسم الحج 2025",
+      "publisher": "Communications, Space and Technology Commission (CST)",
+      "source_url": "https://www.cst.gov.sa/en/media-center/news/N2025060801",
+      "direct_download_url": null,
+      "publication_date": "2025-06-08",
+      "reporting_period": "Hajj 1446H / 2025 and Eid al-Adha date-specific measures",
+      "retrieval_date": "2026-12-07",
+      "license": "CST website terms; verify reuse terms",
+      "file_format": "Official CST statistical news releases; CSV extract",
+      "record_count": 11,
+      "column_definitions": {
+        "dataset_id": "dataset id",
+        "indicator": "indicator",
+        "value": "value",
+        "unit": "unit",
+        "population_denominator": "population denominator",
+        "reporting_period": "reporting period",
+        "geography": "geography",
+        "source_table": "source table",
+        "notes": "notes"
+      },
+      "measurement_units": [
+        "%",
+        "% coverage",
+        "MB / person / day",
+        "MB / user / day",
+        "Mbps",
+        "access points (more than)",
+        "million calls"
+      ],
+      "population_denominator": "Different event scopes; stated per row",
+      "geographic_coverage": "Makkah, Madinah and Holy Sites where specified",
+      "missing_values": [],
+      "data_quality_assessment": "Direct source records include season-wide, Eid date-specific, and pre-event readiness measures. Distinct periods/scopes kept separate.",
+      "limitations": "Do not sum overlapping call or data indicators across measures. The Eid subset and seasonal whole-period numbers are different scopes. User average and coverage denominators are source-defined.",
+      "assigned_departments": [
+        "hajj_umrah",
+        "network",
+        "finance",
+        "product",
+        "executive"
+      ],
+      "supported_simulation_configurations": [
+        "international_pilgrims",
+        "domestic_pilgrims",
+        "hajj_peak_demand"
+      ],
+      "normalized_file": "06_hajj_telecommunications.csv",
+      "language": "en",
+      "normalized_sha256": "4315339b4f97c5ed27173bc282e526f680f9d59a6ba9c221cab561f038e1991d"
+    },
+    {
+      "id": "DS09",
+      "title": "Household Income and Consumption Expenditure Survey Publication 2023",
+      "title_ar": "نشرة إحصاءات دخل وإنفاق الأسرة 2023",
+      "publisher": "General Authority for Statistics (GASTAT)",
+      "source_url": "https://www.stats.gov.sa/documents/20117/0/Household%2BIncome%2Band%2BConsumption%2BExpenditure%2BSurvey23%2BEN.pdf/c289343c-4af7-7f49-a8c5-9d8c56a91586",
+      "direct_download_url": "https://www.stats.gov.sa/documents/20117/0/Household%2BIncome%2Band%2BConsumption%2BExpenditure%2BSurvey23%2BEN.pdf/c289343c-4af7-7f49-a8c5-9d8c56a91586",
+      "publication_date": "2024",
+      "reporting_period": "2023",
+      "retrieval_date": "2026-12-07",
+      "license": "GASTAT terms of use; confirm reuse terms for redistribution",
+      "file_format": "PDF source; CSV extract",
+      "record_count": 7,
+      "column_definitions": {
+        "dataset_id": "dataset id",
+        "indicator": "indicator",
+        "value": "value",
+        "unit": "unit",
+        "population_denominator": "population denominator",
+        "reporting_period": "reporting period",
+        "geography": "geography",
+        "source_table": "source table",
+        "notes": "notes"
+      },
+      "measurement_units": [
+        "% of household final monetary consumption expenditure",
+        "SAR / household / month",
+        "households"
+      ],
+      "population_denominator": "Households in the 2023 survey unless otherwise stated",
+      "geographic_coverage": "Kingdom of Saudi Arabia",
+      "raw_file": "gastat_household_income_expenditure_2023.pdf",
+      "missing_values": [],
+      "data_quality_assessment": "Published national-level survey estimates; sample size and economic concepts documented by GASTAT.",
+      "limitations": "Not provider revenues or costs. Information and communication category is broader than telecom. Regional income/expenditure breakdown not included in this extract.",
+      "assigned_departments": [
+        "finance",
+        "accounting",
+        "product",
+        "data_science",
+        "executive"
+      ],
+      "supported_simulation_configurations": [
+        "affordability_constrained",
+        "saudi_general_consumers"
+      ],
+      "normalized_file": "09_household_expenditure.csv",
+      "language": "en",
+      "normalized_sha256": "5828668130e33aac302b3dfd0a99fc70c7a90148a0ff22727ce7bd1f18314b4c",
+      "raw_sha256": "fa56f8a23f27f4f9df5d12ee147fbd415179e3102ec6047b080d40828997a884"
+    },
+    {
+      "id": "DS10",
+      "title": "Telecom Act Violations Committee Annual Report 2025",
+      "title_ar": "التقرير السنوي للجان النظر في مخالفات نظام الاتصالات 2025",
+      "publisher": "Communications, Space and Technology Commission (CST)",
+      "source_url": "https://www.cst.gov.sa/en/knowledge-center/reports/telecom-violations-committee-report-25",
+      "direct_download_url": null,
+      "publication_date": "2026-05-17",
+      "reporting_period": "2025",
+      "retrieval_date": "2026-12-07",
+      "license": "CST website terms of use; verify reuse terms",
+      "file_format": "Official HTML report summary; CSV extract",
+      "record_count": 14,
+      "column_definitions": {
+        "dataset_id": "dataset id",
+        "indicator": "indicator",
+        "value": "value",
+        "unit": "unit",
+        "population_denominator": "population denominator",
+        "reporting_period": "reporting period",
+        "geography": "geography",
+        "source_table": "source table",
+        "notes": "notes"
+      },
+      "measurement_units": [
+        "SAR",
+        "cases",
+        "decisions"
+      ],
+      "population_denominator": "Committee cases/decisions; denominator stated per row",
+      "geographic_coverage": "Kingdom of Saudi Arabia",
+      "missing_values": [],
+      "data_quality_assessment": "Values transcribed from CST's official report summary including category table.",
+      "limitations": "The CST report URL serves a generic page shell to direct HTTP retrieval in this environment; source was verified via the official CST indexed report page. Fine totals and published-decision subsets have different scopes. This extract is summary-level.",
+      "assigned_departments": [
+        "compliance",
+        "customer_experience",
+        "network",
+        "executive",
+        "data_science"
+      ],
+      "supported_simulation_configurations": [],
+      "normalized_file": "10_regulatory_violations.csv",
+      "language": "en",
+      "normalized_sha256": "6b62f2f6630c13c6f291cd209fcf76b1610fa2ff19cacec9006d8811c06601fc"
+    },
+    {
+      "id": "DS04",
+      "title": "Saudi Internet Report 2025 Regional Internet Penetration Indicators",
+      "title_ar": "مؤشرات انتشار استخدام الإنترنت حسب المنطقة 2025",
+      "publisher": "Communications, Space and Technology Commission (CST)",
+      "source_url": "https://www.cst.gov.sa/en/knowledge-center/reports/saudi-internet-report-25-dashboard",
+      "direct_download_url": "https://www.cst.gov.sa/en/knowledge-center/reports/saudi-internet-report-25-dashboard",
+      "publication_date": "2026",
+      "reporting_period": "2025",
+      "retrieval_date": "2026-12-07",
+      "license": "CST website terms; verify reuse terms",
+      "file_format": "Official dashboard statistical extract; CSV",
+      "record_count": 13,
+      "column_definitions": {
+        "dataset_id": "dataset id",
+        "indicator": "indicator",
+        "value": "value",
+        "unit": "unit",
+        "population_denominator": "population denominator",
+        "reporting_period": "reporting period",
+        "geography": "geography",
+        "source_table": "source table",
+        "notes": "notes"
+      },
+      "measurement_units": [
+        "% of population"
+      ],
+      "population_denominator": "Region-specific population denominator as defined in CST report",
+      "geographic_coverage": "13 Saudi administrative regions",
+      "missing_values": [],
+      "data_quality_assessment": "13 regional values directly reported on CST Saudi Internet Report 2025 page; values kept as reported.",
+      "limitations": "The CST dashboard is JS-rendered to this retrieval client; regional indicator is internet penetration only, not household access or coverage. Some reported values show exactly 100% and should be read as rounded source statistics.",
+      "assigned_departments": [
+        "customer_experience",
+        "network",
+        "marketing",
+        "data_science",
+        "executive"
+      ],
+      "supported_simulation_configurations": [
+        "regional_customer_populations",
+        "saudi_general_consumers"
+      ],
+      "normalized_file": "04_regional_ict.csv",
+      "language": "en",
+      "normalized_sha256": "995c6fd25109ae50a816b86a510fef8074606f559d52ea9592038d82dc02759e"
+    },
+    {
+      "id": "DS05",
+      "title": "Meqyas and Saudi Internet Report Network Performance Indicators",
+      "title_ar": "مؤشرات أداء الشبكات من مقياس وإنترنت السعودية",
+      "publisher": "Communications, Space and Technology Commission (CST)",
+      "source_url": "https://www.cst.gov.sa/en/knowledge-center/reports/meqyas-dashboard",
+      "direct_download_url": "https://www.cst.gov.sa/en/knowledge-center/reports/meqyas-dashboard",
+      "publication_date": "2026",
+      "reporting_period": "2025 mobile/fixed national values and First Half 2026 service values; period recorded per row",
+      "retrieval_date": "2026-12-07",
+      "license": "CST and Ookla source terms; verify reuse terms",
+      "file_format": "Official report/dashboard statistical extracts; CSV",
+      "record_count": 15,
+      "column_definitions": {
+        "dataset_id": "dataset id",
+        "indicator": "indicator",
+        "value": "value",
+        "unit": "unit",
+        "population_denominator": "population denominator",
+        "reporting_period": "reporting period",
+        "geography": "geography",
+        "source_table": "source table",
+        "notes": "notes"
+      },
+      "measurement_units": [
+        "Mbps",
+        "ms"
+      ],
+      "population_denominator": "Speedtest/Meqyas measurement observations; scope noted per row",
+      "geographic_coverage": "Kingdom of Saudi Arabia; national values only",
+      "missing_values": [],
+      "data_quality_assessment": "Official CST report and Meqyas dashboard figures; 2025 and 2026 periods retained separately.",
+      "limitations": "This snapshot mixes separately labeled periods and cannot be treated as a single time-series point. No operator-specific results or region-level performance were available in captured text. Ookla methodology was adjusted in 2025; source specifies Speedtest Intelligence.",
+      "assigned_departments": [
+        "network",
+        "customer_experience",
+        "product",
+        "data_science",
+        "executive"
+      ],
+      "supported_simulation_configurations": [
+        "fixed_broadband_customers",
+        "regional_customer_populations",
+        "hajj_peak_demand"
+      ],
+      "normalized_file": "05_network_performance.csv",
+      "language": "en",
+      "normalized_sha256": "3eb1e837a10b24ea07bbbaf99833240968f89507496668143329fe4552f3bb9f"
+    }
+  ],
+  "acquisition_status": {
+    "normalized_tables": 10,
+    "distinct_official_source_products": 8,
+    "target_minimum": 8,
+    "target_maximum": 10,
+    "verified_downloadable_publications": 3,
+    "statistical_extract_products": 7,
+    "not_yet_acquired": [],
+    "notes": "Ten normalized topic tables represent eight distinct official source products. DS07/DS08 are distinct tables from one GASTAT Hajj publication. DS02 and DS04 are topic tables from the Saudi Internet Report source; DS05 is the distinct Meqyas product. Three downloadable GASTAT publications are retained as raw PDF assets. The CST CX Index is extracted from indexed content of its official report page; the underlying file was not retrievable and its generic page shell is retained only as a failed file request. The Hajj source is an official-page extract. The violations URL returned a generic page shell; its processed values reflect the official indexed report summary. No unsupported values are fabricated."
+  }
+}

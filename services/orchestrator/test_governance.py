@@ -38,6 +38,17 @@ class GovernanceTests(unittest.TestCase):
         self.assertIn("could not retrieve a matching official source",result["answer"])
         self.assertIn("source_answer_withheld",[event["type"] for event in result["events"]])
 
+    def test_saudi_statistical_retrieval_keeps_source_period_denominator_and_value(self):
+        kb=KnowledgeBase()
+        hits=kb.search("CST Hajj mobile data consumption per user",5)
+        row=next((x for x in hits if x.get("dataset_id")=="DS06"),None)
+        self.assertIsNotNone(row)
+        self.assertIn("1259",row["text"])
+        self.assertIn("2025 / 1446H",row["text"])
+        self.assertIn("Users during Hajj season",row["text"])
+        self.assertTrue(row["url"].startswith("https://www.cst.gov.sa/"))
+        self.assertEqual(row["evidence_class"],"OFFICIAL_STATISTICAL_EXTRACT")
+
 
 if __name__ == "__main__":
     unittest.main()

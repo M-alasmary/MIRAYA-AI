@@ -55,3 +55,10 @@ Raw model benchmark scores are reported separately from application safeguards. 
 ## Model registry
 
 The machine-readable registry is `models/registry/models.json`. It retains the base model and earlier pilot model and selects MIM-1 for the existing local inference runtime. Model and adapter files remain under `%USERPROFILE%\.miraya\`; evaluation JSON and JSONL output artifacts remain in `models/evaluations/`.
+
+
+## Saudi official-data retrieval integration (2026-12-07)
+
+MIM-1 remains selected for local inference and strictly frozen; no new fine-tuning or adapter mutation occurred for this integration. The read-only knowledge index now includes row-level records from ten normalized Saudi topic CSV tables representing eight distinct official source products. Dataset hits preserve source URL, publisher, reporting period, unit and population denominator. Authenticated `/saudi-data/catalog` and `/saudi-data/{dataset_id}` endpoints expose the manifest and read-only rows; the department route registry is persisted in SQLite. Retrieval uses the existing allowlisted `search_knowledge` tool and remains subordinate to deterministic tool/schema validation and numerical grounding.
+
+The dataset extracts are not part of MTID-v1 and have not been used to train MIM-1. GASTAT 2025 digital-use marginals are independently sampled in a separately named synthetic Saudi reference preset; no individual-level correlations are asserted. Other population characteristics remain illustrative. Some CST sources were only available as rendered/indexed summaries. The CX provider scores were subsequently transcribed from CST official indexed report content; the source file itself was not downloaded. Operator-level Meqyas results remain absent. The CST violations report URL yielded a generic shell, and the shell is not treated as report data. The CST CX Index table is sourced from indexed official report content; it is an extracted CSV, not the original PDF. See the [Saudi data acquisition notes](../data/saudi-open-data/README.md) and current manifest.

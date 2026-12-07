@@ -1,0 +1,50 @@
+{
+  "id": "DS08",
+  "title": "International Pilgrims by Method of Arrival (from Hajj Statistics Publication 2025)",
+  "title_ar": "الحجاج القادمون من الخارج حسب منفذ الوصول",
+  "publisher": "General Authority for Statistics (GASTAT)",
+  "source_url": "https://www.stats.gov.sa/documents/20117/2435281/Hajj%2BStatistics%2BPublication%2B2025EN%2B%281%29.pdf/cd9c6a52-fe82-4f4e-69ed-edb60f6ea11c",
+  "direct_download_url": "https://www.stats.gov.sa/documents/20117/2435281/Hajj%2BStatistics%2BPublication%2B2025EN%2B%281%29.pdf/cd9c6a52-fe82-4f4e-69ed-edb60f6ea11c",
+  "publication_date": "2025",
+  "reporting_period": "2025 / 1446H",
+  "retrieval_date": "2026-12-07",
+  "license": "GASTAT terms of use; confirm reuse terms for redistribution",
+  "file_format": "PDF source; CSV extract",
+  "record_count": 6,
+  "column_definitions": {
+    "dataset_id": "dataset id",
+    "indicator": "indicator",
+    "value": "value",
+    "unit": "unit",
+    "population_denominator": "population denominator",
+    "reporting_period": "reporting period",
+    "geography": "geography",
+    "source_table": "source table",
+    "notes": "notes"
+  },
+  "measurement_units": [
+    "% of external pilgrims",
+    "pilgrims"
+  ],
+  "population_denominator": "External pilgrims only",
+  "geographic_coverage": "Entry ports to the Kingdom",
+  "raw_file": "gastat_hajj_statistics_2025.pdf",
+  "missing_values": [],
+  "data_quality_assessment": "Counts and percentages are published in the same official GASTAT publication; counts sum to 1,506,576.",
+  "limitations": "A distinct statistical table within the same publication, not counted as another original downloaded file. Annual; no origin-country breakdown in this extract.",
+  "assigned_departments": [
+    "hajj_umrah",
+    "network",
+    "product",
+    "marketing",
+    "finance"
+  ],
+  "supported_simulation_configurations": [
+    "international_pilgrims",
+    "pilgrim_arrivals"
+  ],
+  "normalized_file": "08_pilgrim_arrivals.csv",
+  "language": "en",
+  "normalized_sha256": "8f9c6add97cf2ed9811429f1ec57e415b97819e05656d4d356001eca4e72f7ae",
+  "raw_sha256": "e2c5f678e6ee51f12901136420efa0c64f13db90c4d6e078e8a937ff32ae5a25"
+}

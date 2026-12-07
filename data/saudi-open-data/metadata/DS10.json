@@ -1,0 +1,46 @@
+{
+  "id": "DS10",
+  "title": "Telecom Act Violations Committee Annual Report 2025",
+  "title_ar": "التقرير السنوي للجان النظر في مخالفات نظام الاتصالات 2025",
+  "publisher": "Communications, Space and Technology Commission (CST)",
+  "source_url": "https://www.cst.gov.sa/en/knowledge-center/reports/telecom-violations-committee-report-25",
+  "direct_download_url": null,
+  "publication_date": "2026-05-17",
+  "reporting_period": "2025",
+  "retrieval_date": "2026-12-07",
+  "license": "CST website terms of use; verify reuse terms",
+  "file_format": "Official HTML report summary; CSV extract",
+  "record_count": 14,
+  "column_definitions": {
+    "dataset_id": "dataset id",
+    "indicator": "indicator",
+    "value": "value",
+    "unit": "unit",
+    "population_denominator": "population denominator",
+    "reporting_period": "reporting period",
+    "geography": "geography",
+    "source_table": "source table",
+    "notes": "notes"
+  },
+  "measurement_units": [
+    "SAR",
+    "cases",
+    "decisions"
+  ],
+  "population_denominator": "Committee cases/decisions; denominator stated per row",
+  "geographic_coverage": "Kingdom of Saudi Arabia",
+  "missing_values": [],
+  "data_quality_assessment": "Values transcribed from CST's official report summary including category table.",
+  "limitations": "The CST report URL serves a generic page shell to direct HTTP retrieval in this environment; source was verified via the official CST indexed report page. Fine totals and published-decision subsets have different scopes. This extract is summary-level.",
+  "assigned_departments": [
+    "compliance",
+    "customer_experience",
+    "network",
+    "executive",
+    "data_science"
+  ],
+  "supported_simulation_configurations": [],
+  "normalized_file": "10_regulatory_violations.csv",
+  "language": "en",
+  "normalized_sha256": "6b62f2f6630c13c6f291cd209fcf76b1610fa2ff19cacec9006d8811c06601fc"
+}

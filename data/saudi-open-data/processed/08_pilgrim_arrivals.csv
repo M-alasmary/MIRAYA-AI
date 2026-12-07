@@ -1,0 +1,7 @@
+﻿dataset_id,indicator,value,unit,population_denominator,reporting_period,geography,source_table,notes
+DS08,International pilgrims arriving by air,1435017,pilgrims,External pilgrims,2025 / 1446H,Kingdom of Saudi Arabia,External pilgrims by method of arrival,
+DS08,International pilgrims arriving by land,66465,pilgrims,External pilgrims,2025 / 1446H,Kingdom of Saudi Arabia,External pilgrims by method of arrival,
+DS08,International pilgrims arriving by sea,5094,pilgrims,External pilgrims,2025 / 1446H,Kingdom of Saudi Arabia,External pilgrims by method of arrival,
+DS08,Air arrival share,95.3,% of external pilgrims,External pilgrims,2025 / 1446H,Kingdom of Saudi Arabia,External pilgrims by method of arrival,
+DS08,Land arrival share,4.4,% of external pilgrims,External pilgrims,2025 / 1446H,Kingdom of Saudi Arabia,External pilgrims by method of arrival,
+DS08,Sea arrival share,0.3,% of external pilgrims,External pilgrims,2025 / 1446H,Kingdom of Saudi Arabia,External pilgrims by method of arrival,

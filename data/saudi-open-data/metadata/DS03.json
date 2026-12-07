@@ -1,0 +1,56 @@
+{
+  "id": "DS03",
+  "title": "ICT Access and Usage Statistics by Households and Individuals 2025",
+  "title_ar": "إحصاءات النفاذ إلى تقنية المعلومات والاتصالات واستخدامها للأسر والأفراد 2025",
+  "publisher": "General Authority for Statistics (GASTAT)",
+  "source_url": "https://www.stats.gov.sa/documents/20117/2435267/ICT%2BAccess%2Band%2BUsage%2B2025-EN.pdf/d91fc7dd-2f2e-ee1a-248c-c8f38102ef01?t=1767603674645",
+  "direct_download_url": "https://www.stats.gov.sa/documents/20117/2435267/ICT%2BAccess%2Band%2BUsage%2B2025-EN.pdf/d91fc7dd-2f2e-ee1a-248c-c8f38102ef01?t=1767603674645",
+  "publication_date": "2026-01-05",
+  "reporting_period": "2025",
+  "retrieval_date": "2026-12-07",
+  "license": "GASTAT terms of use; confirm reuse terms for redistribution",
+  "file_format": "PDF source; CSV extract",
+  "record_count": 17,
+  "column_definitions": {
+    "dataset_id": "dataset id",
+    "indicator": "indicator",
+    "value": "value",
+    "unit": "unit",
+    "population_denominator": "population denominator",
+    "reporting_period": "reporting period",
+    "geography": "geography",
+    "source_table": "source table",
+    "notes": "notes"
+  },
+  "measurement_units": [
+    "% of Saudi individuals",
+    "% of female individuals",
+    "% of individuals",
+    "% of internet users",
+    "% of male individuals",
+    "% of non-Saudi individuals"
+  ],
+  "population_denominator": "Varies by indicator; explicitly recorded per row",
+  "geographic_coverage": "Kingdom of Saudi Arabia; national aggregates in the extracted publication summary",
+  "raw_file": "gastat_ict_access_usage_2025.pdf",
+  "missing_values": [],
+  "data_quality_assessment": "Values transcribed from official GASTAT 2025 publication text; denominator preserved by indicator.",
+  "limitations": "This extract represents only values explicitly stated in the publication summary; it is not the full downloadable tables workbook. Percentages have different denominators as indicated.",
+  "assigned_departments": [
+    "customer_experience",
+    "product",
+    "marketing",
+    "data_science",
+    "network"
+  ],
+  "supported_simulation_configurations": [
+    "saudi_general_consumers",
+    "heavy_mobile_internet_users",
+    "gamers",
+    "digital_shoppers"
+  ],
+  "normalized_file": "03_ict_behavior.csv",
+  "language": "en",
+  "normalized_sha256": "e2d018a60cf90b2e9dbb85783f48869c5f6fce720dcc1a577914029955525ff9",
+  "raw_sha256": "afe627c5251b825b74609885bea036f3f60516aa38132dee9e310bb91f48a4e3"
+}

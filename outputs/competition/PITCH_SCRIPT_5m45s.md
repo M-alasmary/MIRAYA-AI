@@ -52,7 +52,7 @@ In the live inference check, MIM-1 called knowledge search. The system validated
 
 ## 13 · Saudi pilot
 
-The first adoption path is a scoped research pilot around Hajj and Umrah connectivity: one question, consenting pilgrim groups, multilingual onboarding comparisons, and agreed measures for activation, comprehension, support and accessibility. No partner or interview is claimed today.
+Official context sharpens the Hajj research question: GASTAT records 1,673,230 pilgrims in 2025, while CST reports 1,259 MB of daily mobile data per user during the Hajj season. Those separate aggregate sources calibrate a synthetic research cohort; they do not establish a product opportunity. Our next step is a consented, multilingual pilot with pre-agreed measures. No partner or interview is claimed today.
 
 ## 14 · Business case
 

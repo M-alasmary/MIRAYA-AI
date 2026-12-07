@@ -46,6 +46,27 @@ class KnowledgeBase:
                 if len(body) > 80:
                     title = body.splitlines()[0].lstrip("# ").strip()
                     out.append({"id": f"DOC-{md.stem}-{len(out)}", "title": title, "text": body[:1200], "lang": "en", "collection": "miraya_docs", "publisher": "MIRAYA documentation", "evidence_class": "INTERNAL_DOCUMENTATION"})
+        # Normalized official statistical extracts are read-only and carry row-level
+        # provenance. Never promote unsupported interpretations to official facts.
+        import csv
+        manifest_path = REPO / "data/saudi-open-data/manifests/dataset_manifest.json"
+        if manifest_path.exists():
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            for dataset in manifest.get("datasets", []):
+                csv_path = REPO / "data/saudi-open-data/processed" / dataset["normalized_file"]
+                if not csv_path.exists():
+                    continue
+                with csv_path.open(encoding="utf-8-sig", newline="") as fh:
+                    for rownum, row in enumerate(csv.DictReader(fh), start=1):
+                        # Each individual published measure is searchable and cites
+                        # its source, period, unit and population denominator.
+                        text = "; ".join(f"{k}: {v}" for k, v in row.items() if v not in (None, ""))
+                        out.append({"id": f"{dataset['id']}-R{rownum:04d}", "title": dataset["title"], "text": text,
+                                    "lang": dataset.get("language", "en"), "collection": "saudi_open_data",
+                                    "publisher": dataset["publisher"], "url": dataset["source_url"],
+                                    "evidence_class": "OFFICIAL_STATISTICAL_EXTRACT",
+                                    "dataset_id": dataset["id"], "reporting_period": dataset.get("reporting_period"),
+                                    "license": dataset.get("license"), "row": rownum})
         for c in out:
             c["text"] = _sanitize(c["text"])
         return out
@@ -53,10 +74,11 @@ class KnowledgeBase:
     def search(self, query: str, top_k: int = 3) -> list[dict]:
         q = _tok(query)
         bm = self.bm25.get_scores(q)
-        official_request = bool(re.search(r"\b(official|cite|citation|citations|source registry|CST|GASTAT|ITU|GSMA|SDAIA|Vision 2030)\b", query, re.I))
+        registry_request = bool(re.search(r"\b(official source|official sources|source registry|ITU|GSMA|SDAIA|Vision 2030)\b", query, re.I))
+        official_request = registry_request or bool(re.search(r"\b(official|cite|citation|citations|CST|GASTAT|Saudi data|Saudi statistics)\b|(?:\u0627\u0644\u0645\u0635\u062f\u0631|\u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u0633\u0639\u0648\u062f\u064a\u0629|\u0647\u062c\u0629|\u062d\u0627\u062c)", query, re.I))
         explicit_source = re.search(r"\bSRC-[A-Z0-9-]+\b", query, re.I)
         allowed = [i for i, c in enumerate(self.chunks)
-                   if (not official_request or c["collection"] == "official")
+                   if (not official_request or c["collection"] in (("official",) if registry_request else ("official", "saudi_open_data")))
                    and (not explicit_source or c["id"].upper().startswith(explicit_source.group(0).upper() + "-"))]
         rank_bm = sorted(allowed, key=lambda i: -bm[i])
         fused = {i: 1 / (60 + r) for r, i in enumerate(rank_bm[:50])}

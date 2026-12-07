@@ -1,0 +1,15 @@
+{
+  "dataset_id": "DS02",
+  "normalized_file": "02_internet_usage.csv",
+  "records": 19,
+  "exact_duplicates": 0,
+  "missing_by_column": {
+    "notes": 19
+  },
+  "provenance_fields": "pass",
+  "cross_field_checks": "pass",
+  "source_hash_check": "pass",
+  "errors": [],
+  "status": "pass",
+  "checked_on": "2026-12-07"
+}

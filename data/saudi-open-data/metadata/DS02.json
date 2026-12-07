@@ -1,0 +1,54 @@
+{
+  "id": "DS02",
+  "title": "Saudi Internet Report 2025",
+  "title_ar": "إنترنت السعودية 2025",
+  "publisher": "Communications, Space and Technology Commission (CST)",
+  "source_url": "https://www.cst.gov.sa/en/knowledge-center/reports/saudi-internet-report-25-dashboard",
+  "direct_download_url": null,
+  "publication_date": "2026",
+  "reporting_period": "2025",
+  "retrieval_date": "2026-12-07",
+  "license": "CST website terms; verify reuse terms",
+  "file_format": "Official dashboard and report statistical extract; CSV",
+  "record_count": 19,
+  "column_definitions": {
+    "dataset_id": "dataset id",
+    "indicator": "indicator",
+    "value": "value",
+    "unit": "unit",
+    "population_denominator": "population denominator",
+    "reporting_period": "reporting period",
+    "geography": "geography",
+    "source_table": "source table",
+    "notes": "notes"
+  },
+  "measurement_units": [
+    "% of age group",
+    "% of internet users",
+    "% of population",
+    "GB / person / month",
+    "Mbps",
+    "ms"
+  ],
+  "population_denominator": "Varies; stated per indicator. Speed measures based on Ookla Speedtest Intelligence data.",
+  "geographic_coverage": "Kingdom of Saudi Arabia; regional table available in source for specified indicators",
+  "missing_values": [],
+  "data_quality_assessment": "Values transcribed from CST 2025 report/dashboard; exact periods and units are preserved. Internal arithmetic for daily-use groups sums to 100%.",
+  "limitations": "The dashboard source page is JS-rendered. Aggregate values are not individual-level behavior. The 53GB definition is CST's reported per-person monthly average; do not infer a user-level distribution.",
+  "assigned_departments": [
+    "customer_experience",
+    "network",
+    "product",
+    "marketing",
+    "data_science",
+    "executive"
+  ],
+  "supported_simulation_configurations": [
+    "saudi_general_consumers",
+    "heavy_mobile_internet_users",
+    "digital_shoppers"
+  ],
+  "normalized_file": "02_internet_usage.csv",
+  "language": "en",
+  "normalized_sha256": "4e752fd3a7c728a60d827427225a297059895e6bdf59f96259872fb1b18fe768"
+}

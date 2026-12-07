@@ -161,6 +161,7 @@ export function viewWorld(app) {
   const bars = (obj, map = (k) => k) => hbars(Object.entries(obj).sort((a, b) => b[1] - a[1]).map(([k, v]) => ({ label: map(k), value: v / sm.n })), { fmt: (v) => pct(v) });
   const budgets = P.twins.map((t) => t.budget), data = P.twins.map((t) => t.dailyDataGB), gsz = P.groups.map((g) => g.size);
   const seg = s.segmentation;
+  const digitalCalibration = sm.officialDigitalProfile ? `<div class="card" style="margin-top:16px"><h3>Official digital-use margins · ${esc(P.meta.officialDigitalProfile.sourceDatasetId)} · ${P.meta.officialDigitalProfile.reportingPeriod}</h3><p class="sub">Independent aggregate targets from GASTAT, sampled independently in this synthetic society. No individual correlations are inferred. Values below are the seeded sample rates.</p>${table(['Indicator', { label: 'Synthetic sample', num: true }, { label: 'Official target', num: true }], Object.entries(sm.officialDigitalProfile).map(([k,v]) => [k.replace(/([A-Z])/g,' $1').replace(/^./,x=>x.toUpperCase()), pct(v), pct(P.meta.officialDigitalProfile.independentMarginals[k])]))}<p class="tiny faint"><a href="/data/saudi-open-data/processed/03_ict_behavior.csv" target="_blank" rel="noopener noreferrer">Open normalized GASTAT CSV</a> · <a href="/data/saudi-open-data/manifests/dataset_manifest.json" target="_blank" rel="noopener noreferrer">DS03 source manifest</a> · 15–74 years · 2025. Remaining population, budget and choice assumptions are illustrative.</p></div>` : '';
   return `${head('WORLD — Autonomous Customer Society Engine', 'Every twin below is a synthetic customer with its own budget, data demand, device, language, literacy, group and behaviour. Click any square to inspect the decision.', synth)}
   <div class="grid g4" style="margin-bottom:16px">
     ${kpi('Twins / groups', `${num(sm.n)} / ${num(sm.groups)}`, `${pct(sm.groupSize.soloShare)} of units solo`)}
@@ -184,6 +185,7 @@ export function viewWorld(app) {
     <div class="card"><h3>Daily data demand</h3>${histogramChart({ bins: histogram(data, 14, 0, Math.min(Math.max(...data), 12)), caption: 'Daily data demand per twin (GB, synthetic)', xFmt: (v) => v.toFixed(1), color: PALETTE[1] })}</div>
     <div class="card"><h3>Group size</h3>${histogramChart({ bins: histogram(gsz, Math.min(16, Math.max(...gsz)), 0.5, Math.max(...gsz) + 0.5), caption: 'Members per group (synthetic)', xFmt: (v) => Math.round(v + 0.5), color: PALETTE[2] })}</div>
   </div>
+  ${digitalCalibration}
   <div class="grid g2" style="margin-top:16px">
     <div class="card"><h3>Explainable segmentation</h3><p class="sub">${esc(seg.method)} · k = ${seg.k} · ${seg.iterations} iterations · inertia ${seg.inertia} · ${num(seg.sampled)} twins</p>
       ${table(['Cluster', { label: 'Share', num: true }, 'Most distinctive features (z-score)'], seg.clusters.map((c) => [c.label, pct(c.share), c.distinctive.map((d) => `${d.feature.replace(/_/g, ' ')} ${d.z > 0 ? '+' : ''}${d.z}`).join(', ')]))}

@@ -25,3 +25,20 @@ The supplied Telethon PDF has two separate scorecards, each out of 100. This pro
 Business Viability and Technical Feasibility need the most evidence. This is a research prototype, not a finished enterprise platform. Customer validation, cost evidence, production hardening, full Arabic localization and independent security/accessibility review remain open. No criterion is numerically self-scored.
 
 **Source:** Telethon Judgement Criteria PDF supplied with this project. Maximum scores above are transcribed; qualitative evidence notes are not judge marks.
+
+
+## Saudi evidence mapping (qualitative only; no marks awarded)
+
+| Dataset/source product | Relevant criteria | Evidence contribution and boundary |
+|---|---|---|
+| CST CX Index 2025 | Customer Value, Problem Fit, Usefulness | Provides provider-level CSAT, NPS, CES, complaint escalation, branch, call-center, digital, service-quality and value metrics from official indexed report content; the source PDF file was not retrieved. |
+| CST Saudi Internet Report 2025 | Viability, Customer Value, Market Potential, Problem Fit | National usage, penetration and internet behavior frame segments; aggregate measures do not establish demand for a product. |
+| GASTAT ICT access/use 2025 | Customer Value, Innovation, Usefulness | Published digital-use marginals inform one seeded synthetic scenario only; individual relationships are not inferred. |
+| CST regional Internet Report indicators | Market Potential, Technical Feasibility | Regional penetration indicators inform research coverage; not household access or network-quality data. |
+| CST Meqyas/network indicators | Technical Feasibility, Usefulness | Reported national performance helps define network scenarios; operator-level and regional comparisons unavailable. |
+| CST Hajj telecom releases | Problem Fit, Technical Feasibility, Customer Value | Seasonal traffic context for Pilgrim Connect; distinct seasonal and Eid scopes remain separate. |
+| GASTAT Hajj totals and arrival mode | Market Potential, Problem Fit, Usefulness | Official market context and synthetic cohort scenario; annual aggregate totals are not addressable market or telecom subscriptions. |
+| GASTAT household income/expenditure 2023 | Business Viability, Customer Value | Broad household affordability context; communication spending is not telecom-only or provider revenue. |
+| CST violations 2025 | Technical Feasibility, Usefulness | Governance and customer-protection context; regulatory decisions are not customer complaint incidence. The acquired data is summary-level. |
+
+The scorecards remain separate: Business (35/25/25/15) and Technical (30/25/20/25). The internal 195/200 readiness objective is not the organizer scoring methodology. These dataset mappings do not imply points or independently validated business/customer evidence.

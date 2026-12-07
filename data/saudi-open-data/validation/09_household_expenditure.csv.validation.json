@@ -1,0 +1,15 @@
+{
+  "dataset_id": "DS09",
+  "normalized_file": "09_household_expenditure.csv",
+  "records": 7,
+  "exact_duplicates": 0,
+  "missing_by_column": {
+    "notes": 6
+  },
+  "provenance_fields": "pass",
+  "cross_field_checks": "pass",
+  "source_hash_check": "pass",
+  "errors": [],
+  "status": "pass",
+  "checked_on": "2026-12-07"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "DS06",
+  "title": "Hajj Season Telecommunications Indicators 2025",
+  "title_ar": "مؤشرات الاتصالات خلال موسم الحج 2025",
+  "publisher": "Communications, Space and Technology Commission (CST)",
+  "source_url": "https://www.cst.gov.sa/en/media-center/news/N2025060801",
+  "direct_download_url": null,
+  "publication_date": "2025-06-08",
+  "reporting_period": "Hajj 1446H / 2025 and Eid al-Adha date-specific measures",
+  "retrieval_date": "2026-12-07",
+  "license": "CST website terms; verify reuse terms",
+  "file_format": "Official CST statistical news releases; CSV extract",
+  "record_count": 11,
+  "column_definitions": {
+    "dataset_id": "dataset id",
+    "indicator": "indicator",
+    "value": "value",
+    "unit": "unit",
+    "population_denominator": "population denominator",
+    "reporting_period": "reporting period",
+    "geography": "geography",
+    "source_table": "source table",
+    "notes": "notes"
+  },
+  "measurement_units": [
+    "%",
+    "% coverage",
+    "MB / person / day",
+    "MB / user / day",
+    "Mbps",
+    "access points (more than)",
+    "million calls"
+  ],
+  "population_denominator": "Different event scopes; stated per row",
+  "geographic_coverage": "Makkah, Madinah and Holy Sites where specified",
+  "missing_values": [],
+  "data_quality_assessment": "Direct source records include season-wide, Eid date-specific, and pre-event readiness measures. Distinct periods/scopes kept separate.",
+  "limitations": "Do not sum overlapping call or data indicators across measures. The Eid subset and seasonal whole-period numbers are different scopes. User average and coverage denominators are source-defined.",
+  "assigned_departments": [
+    "hajj_umrah",
+    "network",
+    "finance",
+    "product",
+    "executive"
+  ],
+  "supported_simulation_configurations": [
+    "international_pilgrims",
+    "domestic_pilgrims",
+    "hajj_peak_demand"
+  ],
+  "normalized_file": "06_hajj_telecommunications.csv",
+  "language": "en",
+  "normalized_sha256": "4315339b4f97c5ed27173bc282e526f680f9d59a6ba9c221cab561f038e1991d"
+}

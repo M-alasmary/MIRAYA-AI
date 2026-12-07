@@ -1,0 +1,49 @@
+{
+  "id": "DS05",
+  "title": "Meqyas and Saudi Internet Report Network Performance Indicators",
+  "title_ar": "مؤشرات أداء الشبكات من مقياس وإنترنت السعودية",
+  "publisher": "Communications, Space and Technology Commission (CST)",
+  "source_url": "https://www.cst.gov.sa/en/knowledge-center/reports/meqyas-dashboard",
+  "direct_download_url": "https://www.cst.gov.sa/en/knowledge-center/reports/meqyas-dashboard",
+  "publication_date": "2026",
+  "reporting_period": "2025 mobile/fixed national values and First Half 2026 service values; period recorded per row",
+  "retrieval_date": "2026-12-07",
+  "license": "CST and Ookla source terms; verify reuse terms",
+  "file_format": "Official report/dashboard statistical extracts; CSV",
+  "record_count": 15,
+  "column_definitions": {
+    "dataset_id": "dataset id",
+    "indicator": "indicator",
+    "value": "value",
+    "unit": "unit",
+    "population_denominator": "population denominator",
+    "reporting_period": "reporting period",
+    "geography": "geography",
+    "source_table": "source table",
+    "notes": "notes"
+  },
+  "measurement_units": [
+    "Mbps",
+    "ms"
+  ],
+  "population_denominator": "Speedtest/Meqyas measurement observations; scope noted per row",
+  "geographic_coverage": "Kingdom of Saudi Arabia; national values only",
+  "missing_values": [],
+  "data_quality_assessment": "Official CST report and Meqyas dashboard figures; 2025 and 2026 periods retained separately.",
+  "limitations": "This snapshot mixes separately labeled periods and cannot be treated as a single time-series point. No operator-specific results or region-level performance were available in captured text. Ookla methodology was adjusted in 2025; source specifies Speedtest Intelligence.",
+  "assigned_departments": [
+    "network",
+    "customer_experience",
+    "product",
+    "data_science",
+    "executive"
+  ],
+  "supported_simulation_configurations": [
+    "fixed_broadband_customers",
+    "regional_customer_populations",
+    "hajj_peak_demand"
+  ],
+  "normalized_file": "05_network_performance.csv",
+  "language": "en",
+  "normalized_sha256": "3eb1e837a10b24ea07bbbaf99833240968f89507496668143329fe4552f3bb9f"
+}

@@ -1,0 +1,15 @@
+{
+  "dataset_id": "DS03",
+  "normalized_file": "03_ict_behavior.csv",
+  "records": 17,
+  "exact_duplicates": 0,
+  "missing_by_column": {
+    "notes": 17
+  },
+  "provenance_fields": "pass",
+  "cross_field_checks": "pass",
+  "source_hash_check": "pass",
+  "errors": [],
+  "status": "pass",
+  "checked_on": "2026-12-07"
+}
