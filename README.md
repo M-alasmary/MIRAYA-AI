@@ -1,5 +1,6 @@
 # MIRAYA AI | مرايا
-
+https://drive.google.com/drive/folders/1qfC1vFuBc6D9ye8bmgTPPK4KeHFVWqJP?usp=drive_link
+https://miraya1.netlify.app/
 **Autonomous Customer Societies & Self-Evolving Telecom Innovation**
 *Discover the Unspoken. Engineer the Future.* · اكتشف ما لم يُقَل، وابتكر ما لم يوجد بعد.
 
